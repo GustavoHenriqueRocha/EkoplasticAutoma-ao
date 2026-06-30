@@ -1,0 +1,18 @@
+{"ts":"2026-05-26T23:58:59.728Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-26T23:59:05.597Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-27T00:00:05.961Z","level":"INFO","source":"sessao","msg":"Aberta sessão #71 (retorno)","extra":null}
+{"ts":"2026-05-27T00:00:05.975Z","level":"INFO","source":"print","msg":"Imprimindo T0000009 (retorno, Pesagem #1) → \"ZDesigner GC420t (EPL)\"","extra":{"codigo":"P1","fornecedor":"Cristal Master","peso":20.7,"lote":"S/L"}}
+{"ts":"2026-05-27T00:00:06.953Z","level":"DEBUG","source":"print","msg":"ps> Arquivo:    C:\\Users\\USURIO~2\\AppData\\Local\\Temp\\mp_etq_1779840005982.epl","extra":null}
+{"ts":"2026-05-27T00:00:06.959Z","level":"DEBUG","source":"print","msg":"ps> Tamanho:    424 bytes","extra":null}
+{"ts":"2026-05-27T00:00:06.965Z","level":"DEBUG","source":"print","msg":"ps> Impressora: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-27T00:00:06.972Z","level":"DEBUG","source":"print","msg":"ps> Enviando RAW...","extra":null}
+{"ts":"2026-05-27T00:00:06.978Z","level":"DEBUG","source":"print","msg":"ps> [OK] Enviado com sucesso!","extra":null}
+{"ts":"2026-05-27T00:00:06.984Z","level":"DEBUG","source":"print","msg":"ps> Verifique a impressora.","extra":null}
+{"ts":"2026-05-27T00:00:06.999Z","level":"INFO","source":"print","msg":"T0000009 impresso em 978ms e persistido","extra":null}
+{"ts":"2026-05-27T00:00:14.714Z","level":"INFO","source":"sessao","msg":"Cancelada #71","extra":null}
+{"ts":"2026-05-27T00:59:28.818Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-27T00:59:32.242Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-27T01:07:17.912Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-27T01:07:20.737Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-27T01:20:26.902Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-27T01:20:28.886Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}

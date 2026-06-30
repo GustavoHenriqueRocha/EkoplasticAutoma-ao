@@ -1,0 +1,85 @@
+[2026-06-09T22:47:15.643Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-06-09T22:47:15.742Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:47:15.746Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-01T05:55:24.841Z)
+[2026-06-09T22:47:15.773Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-09T22:47:15.789Z] [INFO] [bling] Renovando access_token...
+[2026-06-09T22:47:15.806Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-09T22:47:15.820Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:47:16.185Z] [WARN] [bling] Renovação automática falhou | {"erro":"HTTP 400 — refresh_token expirado"}
+[2026-06-09T22:47:20.806Z] [INFO] [print] Impressora ATIVA: 4BARCODE 4B-2074B
+[2026-06-09T22:47:25.831Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:47:25.836Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:47:35.850Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:47:35.861Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:47:37.134Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-09T22:47:45.873Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:47:45.876Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:47:55.881Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:47:55.885Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:48:10.268Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-06-09T22:48:10.511Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:48:10.545Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-01T05:55:24.841Z)
+[2026-06-09T22:48:10.609Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-09T22:48:10.665Z] [INFO] [bling] Renovando access_token...
+[2026-06-09T22:48:10.682Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-09T22:48:10.696Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:48:11.235Z] [WARN] [bling] Renovação automática falhou | {"erro":"HTTP 400 — refresh_token expirado"}
+[2026-06-09T22:48:13.310Z] [INFO] [print] Impressora ATIVA: 4BARCODE 4B-2074B
+[2026-06-09T22:48:20.700Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:48:20.724Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:48:30.761Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:48:30.780Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:48:40.805Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:48:40.810Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:48:50.817Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:48:50.823Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:49:00.833Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:49:00.836Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:49:10.840Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:49:10.844Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:49:20.854Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:49:20.856Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:49:30.870Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:49:30.874Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:49:40.887Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:49:40.888Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:49:50.890Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:49:50.892Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:50:00.894Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:50:00.895Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:50:10.906Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:50:10.907Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:50:20.923Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:50:20.924Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:50:30.934Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:50:30.935Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:50:40.942Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:50:40.943Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:50:50.959Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:50:50.960Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:51:00.976Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:51:00.977Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:51:11.002Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:51:11.054Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:51:21.097Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:51:21.098Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:51:31.114Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:51:31.115Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:51:41.137Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:51:41.169Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:51:51.208Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:51:51.209Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:52:01.211Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:52:01.212Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:52:11.225Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:52:11.226Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:52:21.246Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:52:21.255Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:52:31.274Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:52:31.275Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:52:41.279Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:52:41.280Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:52:51.287Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:52:51.288Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-09T22:53:01.291Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-09T22:53:01.293Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}

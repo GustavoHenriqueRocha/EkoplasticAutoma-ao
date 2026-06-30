@@ -1,0 +1,7 @@
+{"ts":"2026-06-10T11:00:29.678Z","level":"INFO","source":"print","msg":"enviar_raw.ps1 antigo encontrado — backup em enviar_raw.ps1.bak e atualizado para o método raw comprovado","extra":null}
+{"ts":"2026-06-10T11:00:29.750Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-10T11:00:36.616Z","level":"INFO","source":"print","msg":"Impressora ATIVA: 4BARCODE 4B-2074B","extra":null}
+{"ts":"2026-06-10T11:07:16.615Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-10T11:07:19.642Z","level":"INFO","source":"print","msg":"Impressora ATIVA: 4BARCODE 4B-2074B","extra":null}
+{"ts":"2026-06-10T14:54:03.358Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-10T14:54:11.004Z","level":"INFO","source":"print","msg":"Impressora ATIVA: 4BARCODE 4B-2074B","extra":null}

@@ -1,0 +1,434 @@
+[2026-06-22T04:38:26.198Z] [INFO] [print] Imprimindo E0000084 (extrusao, Bobina #4) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":538,"lote":"EXT-C1"}
+[2026-06-22T04:38:27.731Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-22T04:38:27.760Z] [INFO] [print] E0000084 impresso em 1533ms e persistido
+[2026-06-22T05:05:46.314Z] [INFO] [print] Imprimindo E0000085 (extrusao, Bobina #5) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":632,"lote":"EXT-C1"}
+[2026-06-22T05:05:47.674Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-22T05:05:47.687Z] [INFO] [print] E0000085 impresso em 1360ms e persistido
+[2026-06-22T07:18:31.600Z] [INFO] [print] Imprimindo E0000086 (extrusao, Bobina #6) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":655,"lote":"EXT-C1"}
+[2026-06-22T07:18:33.930Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-22T07:18:33.947Z] [INFO] [print] E0000086 impresso em 2330ms e persistido
+[2026-06-22T07:20:46.279Z] [INFO] [db] Backup diário salvo: etiquetas-20260622.db
+[2026-06-22T08:43:24.994Z] [INFO] [print] Imprimindo E0000087 (extrusao, Bobina #7) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":568,"lote":"EXT-C1"}
+[2026-06-22T08:43:26.415Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-22T08:43:26.433Z] [INFO] [print] E0000087 impresso em 1421ms e persistido
+[2026-06-22T08:57:09.578Z] [INFO] [print] Imprimindo E0000088 (extrusao, Bobina #8) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":358.5,"lote":"EXT-C1"}
+[2026-06-22T08:57:10.871Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-22T08:57:10.886Z] [INFO] [print] E0000088 impresso em 1294ms e persistido
+[2026-06-22T08:57:22.728Z] [INFO] [sessao] Finalizando #30785 | {"kg":4311.5,"etiquetas":8,"pendentes_canceladas":0}
+[2026-06-22T08:57:22.765Z] [INFO] [bling] Sessão #30785 — payload preparado | {"tipo":"extrusao","fornecedor":null,"etiquetas":8,"grupos":8,"total_kg":4311.5,"modo":"real"}
+[2026-06-22T08:57:22.771Z] [DEBUG] [bling] Sessão #30785 — payload completo | {"tipo_movimento":"extrusao","contato":{"id":"18007241951","nome":"Extrusão Turno C-1"},"sessao_id":30785,"data_producao":"2026-06-21","observacoes":"OPERADOR: ALEXANDRO\nC1: 1651,5 KG\nC2: 2660,0 KG","itens":[{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":472,"valor":1,"descricao_local":"Bobina #01 · Branca LEVE 1,60 · 472.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000081","etiquetas_origem":["E0000081"],"seq_sessao":1},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":451.5,"valor":1,"descricao_local":"Bobina #02 · Branca LEVE 1,60 · 451.5 kg · Op ALEXANDRO Maq C1 · Etiq E0000082","etiquetas_origem":["E0000082"],"seq_sessao":2},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":636.5,"valor":1,"descricao_local":"Bobina #03 · Branca LEVE 1,60 · 636.5 kg · Op ALEXANDRO Maq C2 · Etiq E0000083","etiquetas_origem":["E0000083"],"seq_sessao":3},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":538,"valor":1,"descricao_local":"Bobina #04 · Branca LEVE 1,60 · 538.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000084","etiquetas_origem":["E0000084"],"seq_sessao":4},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":632,"valor":1,"descricao_local":"Bobina #05 · Branca LEVE 1,60 · 632.0 kg · Op ALEXANDRO Maq C1 · Etiq E0000085","etiquetas_origem":["E0000085"],"seq_sessao":5},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":655,"valor":1,"descricao_local":"Bobina #06 · Branca LEVE 1,60 · 655.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000086","etiquetas_origem":["E0000086"],"seq_sessao":6},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":568,"valor":1,"descricao_local":"Bobina #07 · Branca LEVE 1,60 · 568.0 kg · Op ALEXANDRO Maq C1 · Etiq E0000087","etiquetas_origem":["E0000087"],"seq_sessao":7},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":358.5,"valor":1,"descricao_local":"Bobina #08 · Branca LEVE 1,60 · 358.5 kg · Op ALEXANDRO Maq C2 · Etiq E0000088","etiquetas_origem":["E0000088"],"seq_sessao":8}]}
+[2026-06-22T08:57:22.778Z] [INFO] [bling] Renovando access_token...
+[2026-06-22T08:57:23.558Z] [INFO] [bling] Token renovado — próxima em 6h
+[2026-06-22T08:57:23.963Z] [INFO] [resumo] Resumo da sessão #30785 (extrusao) impresso — 8 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T08:57:24.565Z] [INFO] [bling] Sessão #30785 — ENVIADA (bling_id=26138880452) [/Api/v3/pedidos/compras]
+[2026-06-22T11:04:26.743Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T11:04:28.239Z] [INFO] [sistema] Encerramento solicitado pela tela — fechando navegador e servidor.
+[2026-06-22T11:04:55.049Z] [INFO] [db] Migrando schema para v6 (suporte a OUTRAS PESAGENS)...
+[2026-06-22T11:04:55.079Z] [INFO] [db] Schema migrado para v6 com sucesso
+[2026-06-22T11:04:55.088Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-22T11:04:55.631Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-22T11:04:55.642Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-22T14:56:23.557Z)
+[2026-06-22T11:04:55.697Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-22T11:04:55.742Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-22T11:04:55.744Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-22T11:04:55.759Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-22T11:04:55.784Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 8 bytes recebidos (comunicação OK)
+[2026-06-22T11:05:02.678Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-22T11:12:01.934Z] [INFO] [sessao] Aberta sessão #30786 (extrusao, turno=EXT-A2, op=DAVI)
+[2026-06-22T11:12:01.971Z] [INFO] [print] Imprimindo E0000089 (extrusao, Bobina #1) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":461.5,"lote":"EXT-A2"}
+[2026-06-22T11:12:03.966Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-22T11:12:03.982Z] [INFO] [print] E0000089 impresso em 1995ms e persistido
+[2026-06-22T11:26:40.156Z] [INFO] [sessao] Aberta sessão #30787 (outras)
+[2026-06-22T11:26:40.175Z] [INFO] [print] Imprimindo O0000001 (outras, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"RES.BORRA","fornecedor":"EKOPLASTIC","peso":250,"lote":"220626"}
+[2026-06-22T11:26:41.486Z] [DEBUG] [print] ps> OK 378 bytes
+[2026-06-22T11:26:41.493Z] [INFO] [print] O0000001 impresso em 1311ms e persistido
+[2026-06-22T11:30:24.339Z] [INFO] [print] Imprimindo O0000002 (outras, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"RES.BORRA","fornecedor":"EKOPLASTIC","peso":68.5,"lote":"220626"}
+[2026-06-22T11:30:25.567Z] [DEBUG] [print] ps> OK 377 bytes
+[2026-06-22T11:30:25.575Z] [INFO] [print] O0000002 impresso em 1228ms e persistido
+[2026-06-22T11:39:29.288Z] [INFO] [sessao] Finalizando #30787 | {"kg":318.5,"etiquetas":2,"pendentes_canceladas":0}
+[2026-06-22T11:39:29.335Z] [INFO] [bling] Sessão #30787 — payload preparado | {"tipo":"outras","fornecedor":null,"etiquetas":2,"grupos":2,"total_kg":318.5,"modo":"real"}
+[2026-06-22T11:39:29.340Z] [DEBUG] [bling] Sessão #30787 — payload completo | {"tipo_movimento":"outras","contato":{"id":"17804838271","nome":"EKOPLASTIC IND (outras pesagens)"},"sessao_id":30787,"observacoes":"OUTRAS PESAGENS - Sessao #30787\nBORRA: 318,5 KG\nTOTAL: 318,5 KG","itens":[{"produto":{"id":"16572867363","codigo_extrusao":"RES.BORRA"},"chave_produto":"RES.BORRA","quantidade":250,"valor":1,"descricao_local":"Borra #01 · Etiq O0000001","etiquetas_origem":["O0000001"],"seq_sessao":1},{"produto":{"id":"16572867363","codigo_extrusao":"RES.BORRA"},"chave_produto":"RES.BORRA","quantidade":68.5,"valor":1,"descricao_local":"Borra #02 · Etiq O0000002","etiquetas_origem":["O0000002"],"seq_sessao":2}]}
+[2026-06-22T11:39:30.156Z] [INFO] [bling] Sessão #30787 — ENVIADA (bling_id=26140250436) [/Api/v3/pedidos/vendas]
+[2026-06-22T11:39:31.203Z] [INFO] [resumo] Resumo da sessão #30787 (outras) impresso — 2 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T12:34:12.654Z] [INFO] [print] Imprimindo E0000090 (extrusao, Bobina #2) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":488,"lote":"EXT-A2"}
+[2026-06-22T12:34:14.048Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-22T12:34:14.064Z] [INFO] [print] E0000090 impresso em 1394ms e persistido
+[2026-06-22T13:02:46.951Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T13:03:06.858Z] [INFO] [db] Mapa de produtos Bling: 1 produto(s) novo(s) mesclado(s) ao banco existente
+[2026-06-22T13:03:06.869Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-22T13:03:07.158Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-22T13:03:07.167Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-22T14:56:23.557Z)
+[2026-06-22T13:03:07.236Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-22T13:03:07.290Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-22T13:03:07.296Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-22T13:03:07.305Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-22T13:03:07.421Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 8 bytes recebidos (comunicação OK)
+[2026-06-22T13:03:17.454Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-22T13:10:32.952Z] [INFO] [sessao] Aberta sessão #30791 (recebimento)
+[2026-06-22T13:10:33.006Z] [INFO] [print] Imprimindo R0000071 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:10:34.499Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:10:34.509Z] [INFO] [print] R0000071 impresso em 1493ms e persistido
+[2026-06-22T13:10:43.623Z] [INFO] [print] Imprimindo R0000072 (recebimento, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:10:44.834Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:10:44.840Z] [INFO] [print] R0000072 impresso em 1211ms e persistido
+[2026-06-22T13:10:52.756Z] [INFO] [print] Imprimindo R0000073 (recebimento, Pesagem #3) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:10:53.937Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:10:53.943Z] [INFO] [print] R0000073 impresso em 1181ms e persistido
+[2026-06-22T13:11:02.398Z] [INFO] [print] Imprimindo R0000074 (recebimento, Pesagem #4) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:11:03.576Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:11:03.584Z] [INFO] [print] R0000074 impresso em 1178ms e persistido
+[2026-06-22T13:11:09.530Z] [INFO] [print] Imprimindo R0000075 (recebimento, Pesagem #5) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:11:10.734Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:11:10.741Z] [INFO] [print] R0000075 impresso em 1204ms e persistido
+[2026-06-22T13:11:16.180Z] [INFO] [print] Imprimindo R0000076 (recebimento, Pesagem #6) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:11:17.356Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:11:17.367Z] [INFO] [print] R0000076 impresso em 1176ms e persistido
+[2026-06-22T13:11:22.890Z] [INFO] [print] Imprimindo R0000077 (recebimento, Pesagem #7) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:11:24.089Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:11:24.099Z] [INFO] [print] R0000077 impresso em 1199ms e persistido
+[2026-06-22T13:11:29.636Z] [INFO] [print] Imprimindo R0000078 (recebimento, Pesagem #8) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:11:30.842Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:11:30.852Z] [INFO] [print] R0000078 impresso em 1206ms e persistido
+[2026-06-22T13:11:37.805Z] [INFO] [print] Imprimindo R0000079 (recebimento, Pesagem #9) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:11:38.999Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:11:39.008Z] [INFO] [print] R0000079 impresso em 1194ms e persistido
+[2026-06-22T13:11:45.629Z] [INFO] [print] Imprimindo R0000080 (recebimento, Pesagem #10) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:11:46.809Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:11:46.816Z] [INFO] [print] R0000080 impresso em 1180ms e persistido
+[2026-06-22T13:11:57.639Z] [INFO] [print] Imprimindo R0000081 (recebimento, Pesagem #11) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:11:58.830Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:11:58.837Z] [INFO] [print] R0000081 impresso em 1191ms e persistido
+[2026-06-22T13:12:04.330Z] [INFO] [print] Imprimindo R0000082 (recebimento, Pesagem #12) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:12:05.512Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:12:05.520Z] [INFO] [print] R0000082 impresso em 1182ms e persistido
+[2026-06-22T13:12:10.210Z] [INFO] [print] Imprimindo R0000083 (recebimento, Pesagem #13) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:12:11.399Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:12:11.406Z] [INFO] [print] R0000083 impresso em 1189ms e persistido
+[2026-06-22T13:12:17.355Z] [INFO] [print] Imprimindo R0000084 (recebimento, Pesagem #14) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:12:18.543Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:12:18.551Z] [INFO] [print] R0000084 impresso em 1188ms e persistido
+[2026-06-22T13:12:23.948Z] [INFO] [print] Imprimindo R0000085 (recebimento, Pesagem #15) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:12:25.112Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:12:25.123Z] [INFO] [print] R0000085 impresso em 1163ms e persistido
+[2026-06-22T13:12:30.530Z] [INFO] [print] Imprimindo R0000086 (recebimento, Pesagem #16) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:12:31.708Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:12:31.715Z] [INFO] [print] R0000086 impresso em 1178ms e persistido
+[2026-06-22T13:12:36.601Z] [INFO] [print] Imprimindo R0000087 (recebimento, Pesagem #17) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:12:37.747Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:12:37.757Z] [INFO] [print] R0000087 impresso em 1146ms e persistido
+[2026-06-22T13:12:43.448Z] [INFO] [print] Imprimindo R0000088 (recebimento, Pesagem #18) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":1750,"lote":"220626"}
+[2026-06-22T13:12:44.636Z] [DEBUG] [print] ps> OK 462 bytes
+[2026-06-22T13:12:44.646Z] [INFO] [print] R0000088 impresso em 1188ms e persistido
+[2026-06-22T13:12:57.192Z] [INFO] [print] Imprimindo R0000089 (recebimento, Pesagem #19) → "ELGIN L42-DT" | {"codigo":"C3","fornecedor":"Karina","peso":550,"lote":"220626"}
+[2026-06-22T13:12:58.346Z] [DEBUG] [print] ps> OK 460 bytes
+[2026-06-22T13:12:58.353Z] [INFO] [print] R0000089 impresso em 1154ms e persistido
+[2026-06-22T13:13:10.937Z] [INFO] [sessao] Finalizando #30791 | {"kg":32050,"etiquetas":19,"pendentes_canceladas":0}
+[2026-06-22T13:13:10.996Z] [INFO] [bling] Sessão #30791 — payload preparado | {"tipo":"recebimento","fornecedor":"Karina","etiquetas":19,"grupos":19,"total_kg":32050,"modo":"real"}
+[2026-06-22T13:13:11.003Z] [DEBUG] [bling] Sessão #30791 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"18033750501","nome":"Karina"},"sessao_id":30791,"observacoes":"CARBONATO: 32050,0 KG\nTOTAL: 32050,0 KG","itens":[{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #01 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000071","etiquetas_origem":["R0000071"],"seq_sessao":1},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #02 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000072","etiquetas_origem":["R0000072"],"seq_sessao":2},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #03 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000073","etiquetas_origem":["R0000073"],"seq_sessao":3},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #04 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000074","etiquetas_origem":["R0000074"],"seq_sessao":4},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #05 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000075","etiquetas_origem":["R0000075"],"seq_sessao":5},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #06 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000076","etiquetas_origem":["R0000076"],"seq_sessao":6},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #07 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000077","etiquetas_origem":["R0000077"],"seq_sessao":7},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #08 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000078","etiquetas_origem":["R0000078"],"seq_sessao":8},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #09 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000079","etiquetas_origem":["R0000079"],"seq_sessao":9},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #10 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000080","etiquetas_origem":["R0000080"],"seq_sessao":10},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #11 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000081","etiquetas_origem":["R0000081"],"seq_sessao":11},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #12 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000082","etiquetas_origem":["R0000082"],"seq_sessao":12},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #13 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000083","etiquetas_origem":["R0000083"],"seq_sessao":13},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #14 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000084","etiquetas_origem":["R0000084"],"seq_sessao":14},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #15 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000085","etiquetas_origem":["R0000085"],"seq_sessao":15},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #16 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000086","etiquetas_origem":["R0000086"],"seq_sessao":16},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #17 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000087","etiquetas_origem":["R0000087"],"seq_sessao":17},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Big Bag #18 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000088","etiquetas_origem":["R0000088"],"seq_sessao":18},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":550,"valor":1,"descricao_local":"Big Bag #19 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq R0000089","etiquetas_origem":["R0000089"],"seq_sessao":19}]}
+[2026-06-22T13:13:12.161Z] [INFO] [resumo] Resumo da sessão #30791 (recebimento) impresso — 19 itens, 2 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T13:13:13.321Z] [INFO] [bling] Sessão #30791 — ENVIADA (bling_id=26141724092) [/Api/v3/pedidos/compras]
+[2026-06-22T13:13:49.540Z] [INFO] [sessao] Aberta sessão #30792 (recebimento)
+[2026-06-22T13:13:49.556Z] [INFO] [print] Imprimindo R0000090 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"C4","fornecedor":"W R","peso":1350,"lote":"220626"}
+[2026-06-22T13:13:50.688Z] [DEBUG] [print] ps> OK 455 bytes
+[2026-06-22T13:13:50.697Z] [INFO] [print] R0000090 impresso em 1132ms e persistido
+[2026-06-22T13:14:02.788Z] [INFO] [print] Imprimindo R0000091 (recebimento, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"C4","fornecedor":"W R","peso":1350,"lote":"220626"}
+[2026-06-22T13:14:03.994Z] [DEBUG] [print] ps> OK 455 bytes
+[2026-06-22T13:14:04.004Z] [INFO] [print] R0000091 impresso em 1206ms e persistido
+[2026-06-22T13:14:13.517Z] [INFO] [print] Imprimindo R0000092 (recebimento, Pesagem #3) → "ELGIN L42-DT" | {"codigo":"C4","fornecedor":"W R","peso":1350,"lote":"220626"}
+[2026-06-22T13:14:14.702Z] [DEBUG] [print] ps> OK 455 bytes
+[2026-06-22T13:14:14.711Z] [INFO] [print] R0000092 impresso em 1185ms e persistido
+[2026-06-22T13:14:27.184Z] [INFO] [sessao] Finalizando #30792 | {"kg":4050,"etiquetas":3,"pendentes_canceladas":0}
+[2026-06-22T13:14:27.225Z] [INFO] [bling] Sessão #30792 — payload preparado | {"tipo":"recebimento","fornecedor":"W R","etiquetas":3,"grupos":3,"total_kg":4050,"modo":"real"}
+[2026-06-22T13:14:27.232Z] [DEBUG] [bling] Sessão #30792 — payload completo | {"tipo_movimento":"recebimento","contato":{"nome":"W R"},"sessao_id":30792,"observacoes":"CARBONATO: 4050,0 KG\nTOTAL: 4050,0 KG","itens":[{"produto":{"id":"16663405098","codigo_extrusao":"C4"},"chave_produto":"CARBO::W R","quantidade":1350,"valor":1,"descricao_local":"Big Bag #01 · CARBONATO · Fornecedor: W R · Lote: 220626 · Etiq R0000090","etiquetas_origem":["R0000090"],"seq_sessao":1},{"produto":{"id":"16663405098","codigo_extrusao":"C4"},"chave_produto":"CARBO::W R","quantidade":1350,"valor":1,"descricao_local":"Big Bag #02 · CARBONATO · Fornecedor: W R · Lote: 220626 · Etiq R0000091","etiquetas_origem":["R0000091"],"seq_sessao":2},{"produto":{"id":"16663405098","codigo_extrusao":"C4"},"chave_produto":"CARBO::W R","quantidade":1350,"valor":1,"descricao_local":"Big Bag #03 · CARBONATO · Fornecedor: W R · Lote: 220626 · Etiq R0000092","etiquetas_origem":["R0000092"],"seq_sessao":3}]}
+[2026-06-22T13:14:27.241Z] [WARN] [bling] Sessão #30792 — pendente_config: Fornecedor "W R" sem ID Bling. Configure: POST /config {"mapa_fornecedor_bling":{"W R":"ID"}}
+[2026-06-22T13:14:28.463Z] [INFO] [resumo] Resumo da sessão #30792 (recebimento) impresso — 3 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T13:36:32.699Z] [INFO] [sessao] Aberta sessão #30793 (recebimento)
+[2026-06-22T13:36:32.715Z] [INFO] [print] Imprimindo R0000093 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"NLEI3","fornecedor":"Valgroup","peso":1001,"lote":"220626"}
+[2026-06-22T13:36:34.084Z] [DEBUG] [print] ps> OK 480 bytes
+[2026-06-22T13:36:34.095Z] [INFO] [print] R0000093 impresso em 1369ms e persistido
+[2026-06-22T13:40:58.512Z] [INFO] [print] Imprimindo R0000094 (recebimento, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"NLEI3","fornecedor":"Valgroup","peso":1003,"lote":"220626"}
+[2026-06-22T13:40:59.893Z] [DEBUG] [print] ps> OK 480 bytes
+[2026-06-22T13:40:59.902Z] [INFO] [print] R0000094 impresso em 1381ms e persistido
+[2026-06-22T13:45:14.142Z] [INFO] [print] Imprimindo R0000095 (recebimento, Pesagem #3) → "ELGIN L42-DT" | {"codigo":"NLEI3","fornecedor":"Valgroup","peso":1006,"lote":"220626"}
+[2026-06-22T13:45:15.532Z] [DEBUG] [print] ps> OK 480 bytes
+[2026-06-22T13:45:15.540Z] [INFO] [print] R0000095 impresso em 1391ms e persistido
+[2026-06-22T13:45:27.086Z] [INFO] [sessao] Finalizando #30793 | {"kg":3010,"etiquetas":3,"pendentes_canceladas":0}
+[2026-06-22T13:45:27.134Z] [INFO] [bling] Sessão #30793 — payload preparado | {"tipo":"recebimento","fornecedor":"Valgroup","etiquetas":3,"grupos":3,"total_kg":3010,"modo":"real"}
+[2026-06-22T13:45:27.140Z] [DEBUG] [bling] Sessão #30793 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17927393383","nome":"Valgroup"},"sessao_id":30793,"observacoes":"POLINYLON LEITOSO: 3010,0 KG\nTOTAL: 3010,0 KG","itens":[{"produto":{"id":"16597086237","codigo_extrusao":"NLEI3"},"chave_produto":"POLI:Leitoso:Valgroup","quantidade":1001,"valor":1,"descricao_local":"Big Bag #01 · POLINYLON · Leitoso · Fornecedor: Valgroup · Lote: 220626 · Etiq R0000093","etiquetas_origem":["R0000093"],"seq_sessao":1},{"produto":{"id":"16597086237","codigo_extrusao":"NLEI3"},"chave_produto":"POLI:Leitoso:Valgroup","quantidade":1003,"valor":1,"descricao_local":"Big Bag #02 · POLINYLON · Leitoso · Fornecedor: Valgroup · Lote: 220626 · Etiq R0000094","etiquetas_origem":["R0000094"],"seq_sessao":2},{"produto":{"id":"16597086237","codigo_extrusao":"NLEI3"},"chave_produto":"POLI:Leitoso:Valgroup","quantidade":1006,"valor":1,"descricao_local":"Big Bag #03 · POLINYLON · Leitoso · Fornecedor: Valgroup · Lote: 220626 · Etiq R0000095","etiquetas_origem":["R0000095"],"seq_sessao":3}]}
+[2026-06-22T13:45:28.010Z] [INFO] [bling] Sessão #30793 — ENVIADA (bling_id=26142209242) [/Api/v3/pedidos/compras]
+[2026-06-22T13:45:28.494Z] [INFO] [resumo] Resumo da sessão #30793 (recebimento) impresso — 3 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T13:51:06.784Z] [INFO] [sessao] Aberta sessão #30794 (recebimento)
+[2026-06-22T13:51:06.800Z] [INFO] [print] Imprimindo R0000096 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"CAN2","fornecedor":"Tupaciguara","peso":876,"lote":"220626"}
+[2026-06-22T13:51:08.514Z] [DEBUG] [print] ps> OK 484 bytes
+[2026-06-22T13:51:08.529Z] [INFO] [print] R0000096 impresso em 1714ms e persistido
+[2026-06-22T13:57:57.645Z] [INFO] [print] Imprimindo R0000097 (recebimento, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"CAN2","fornecedor":"Tupaciguara","peso":841,"lote":"220626"}
+[2026-06-22T13:57:59.014Z] [DEBUG] [print] ps> OK 484 bytes
+[2026-06-22T13:57:59.027Z] [INFO] [print] R0000097 impresso em 1369ms e persistido
+[2026-06-22T14:06:05.165Z] [INFO] [print] Imprimindo R0000098 (recebimento, Pesagem #3) → "ELGIN L42-DT" | {"codigo":"CAN2","fornecedor":"Tupaciguara","peso":826,"lote":"220626"}
+[2026-06-22T14:06:06.541Z] [DEBUG] [print] ps> OK 484 bytes
+[2026-06-22T14:06:06.554Z] [INFO] [print] R0000098 impresso em 1376ms e persistido
+[2026-06-22T14:10:09.697Z] [INFO] [print] Imprimindo R0000099 (recebimento, Pesagem #4) → "ELGIN L42-DT" | {"codigo":"CAN2","fornecedor":"Tupaciguara","peso":791,"lote":"220626"}
+[2026-06-22T14:10:11.283Z] [DEBUG] [print] ps> OK 484 bytes
+[2026-06-22T14:10:11.295Z] [INFO] [print] R0000099 impresso em 1586ms e persistido
+[2026-06-22T14:13:56.733Z] [INFO] [print] Imprimindo R0000100 (recebimento, Pesagem #5) → "ELGIN L42-DT" | {"codigo":"CAN2","fornecedor":"Tupaciguara","peso":785,"lote":"220626"}
+[2026-06-22T14:13:58.217Z] [DEBUG] [print] ps> OK 484 bytes
+[2026-06-22T14:13:58.227Z] [INFO] [print] R0000100 impresso em 1484ms e persistido
+[2026-06-22T14:20:05.466Z] [INFO] [print] Imprimindo R0000101 (recebimento, Pesagem #6) → "ELGIN L42-DT" | {"codigo":"CAN2","fornecedor":"Tupaciguara","peso":845,"lote":"220626"}
+[2026-06-22T14:20:06.907Z] [DEBUG] [print] ps> OK 484 bytes
+[2026-06-22T14:20:06.918Z] [INFO] [print] R0000101 impresso em 1441ms e persistido
+[2026-06-22T14:23:37.032Z] [INFO] [print] Imprimindo R0000102 (recebimento, Pesagem #7) → "ELGIN L42-DT" | {"codigo":"CAN2","fornecedor":"Tupaciguara","peso":837.5,"lote":"220626"}
+[2026-06-22T14:23:38.435Z] [DEBUG] [print] ps> OK 484 bytes
+[2026-06-22T14:23:38.442Z] [INFO] [print] R0000102 impresso em 1403ms e persistido
+[2026-06-22T14:24:25.218Z] [INFO] [sessao] Finalizando #30794 | {"kg":5801.5,"etiquetas":7,"pendentes_canceladas":0}
+[2026-06-22T14:24:25.262Z] [INFO] [bling] Sessão #30794 — payload preparado | {"tipo":"recebimento","fornecedor":"Tupaciguara","etiquetas":7,"grupos":7,"total_kg":5801.5,"modo":"real"}
+[2026-06-22T14:24:25.267Z] [DEBUG] [bling] Sessão #30794 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17880604037","nome":"Tupaciguara"},"sessao_id":30794,"observacoes":"BAIXA DENSIDADE CANELA: 5801,5 KG\nTOTAL: 5801,5 KG","itens":[{"produto":{"id":"16595228460","codigo_extrusao":"CAN2"},"chave_produto":"GBD:Canela:Tupaciguara","quantidade":876,"valor":1,"descricao_local":"Big Bag #01 · BAIXA DENSIDADE · Canela · Fornecedor: Tupaciguara · Lote: 220626 · Etiq R0000096","etiquetas_origem":["R0000096"],"seq_sessao":1},{"produto":{"id":"16595228460","codigo_extrusao":"CAN2"},"chave_produto":"GBD:Canela:Tupaciguara","quantidade":841,"valor":1,"descricao_local":"Big Bag #02 · BAIXA DENSIDADE · Canela · Fornecedor: Tupaciguara · Lote: 220626 · Etiq R0000097","etiquetas_origem":["R0000097"],"seq_sessao":2},{"produto":{"id":"16595228460","codigo_extrusao":"CAN2"},"chave_produto":"GBD:Canela:Tupaciguara","quantidade":826,"valor":1,"descricao_local":"Big Bag #03 · BAIXA DENSIDADE · Canela · Fornecedor: Tupaciguara · Lote: 220626 · Etiq R0000098","etiquetas_origem":["R0000098"],"seq_sessao":3},{"produto":{"id":"16595228460","codigo_extrusao":"CAN2"},"chave_produto":"GBD:Canela:Tupaciguara","quantidade":791,"valor":1,"descricao_local":"Big Bag #04 · BAIXA DENSIDADE · Canela · Fornecedor: Tupaciguara · Lote: 220626 · Etiq R0000099","etiquetas_origem":["R0000099"],"seq_sessao":4},{"produto":{"id":"16595228460","codigo_extrusao":"CAN2"},"chave_produto":"GBD:Canela:Tupaciguara","quantidade":785,"valor":1,"descricao_local":"Big Bag #05 · BAIXA DENSIDADE · Canela · Fornecedor: Tupaciguara · Lote: 220626 · Etiq R0000100","etiquetas_origem":["R0000100"],"seq_sessao":5},{"produto":{"id":"16595228460","codigo_extrusao":"CAN2"},"chave_produto":"GBD:Canela:Tupaciguara","quantidade":845,"valor":1,"descricao_local":"Big Bag #06 · BAIXA DENSIDADE · Canela · Fornecedor: Tupaciguara · Lote: 220626 · Etiq R0000101","etiquetas_origem":["R0000101"],"seq_sessao":6},{"produto":{"id":"16595228460","codigo_extrusao":"CAN2"},"chave_produto":"GBD:Canela:Tupaciguara","quantidade":837.5,"valor":1,"descricao_local":"Big Bag #07 · BAIXA DENSIDADE · Canela · Fornecedor: Tupaciguara · Lote: 220626 · Etiq R0000102","etiquetas_origem":["R0000102"],"seq_sessao":7}]}
+[2026-06-22T14:24:26.477Z] [INFO] [resumo] Resumo da sessão #30794 (recebimento) impresso — 7 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T14:24:26.502Z] [INFO] [bling] Sessão #30794 — ENVIADA (bling_id=26142801413) [/Api/v3/pedidos/compras]
+[2026-06-22T14:32:17.801Z] [INFO] [sessao] Aberta sessão #30795 (recebimento)
+[2026-06-22T14:32:17.813Z] [INFO] [print] Imprimindo R0000103 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"CAN1","fornecedor":"Cedro","peso":665,"lote":"220626"}
+[2026-06-22T14:32:19.144Z] [DEBUG] [print] ps> OK 477 bytes
+[2026-06-22T14:32:19.153Z] [INFO] [print] R0000103 impresso em 1331ms e persistido
+[2026-06-22T14:37:09.463Z] [INFO] [print] Imprimindo R0000104 (recebimento, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"CAN1","fornecedor":"Cedro","peso":965,"lote":"220626"}
+[2026-06-22T14:37:10.779Z] [DEBUG] [print] ps> OK 477 bytes
+[2026-06-22T14:37:10.786Z] [INFO] [print] R0000104 impresso em 1316ms e persistido
+[2026-06-22T14:41:56.478Z] [INFO] [print] Imprimindo R0000105 (recebimento, Pesagem #3) → "ELGIN L42-DT" | {"codigo":"CAN1","fornecedor":"Cedro","peso":646.5,"lote":"220626"}
+[2026-06-22T14:41:57.890Z] [DEBUG] [print] ps> OK 477 bytes
+[2026-06-22T14:41:57.897Z] [INFO] [print] R0000105 impresso em 1412ms e persistido
+[2026-06-22T14:46:44.479Z] [INFO] [print] Imprimindo R0000106 (recebimento, Pesagem #4) → "ELGIN L42-DT" | {"codigo":"CAN1","fornecedor":"Cedro","peso":862,"lote":"220626"}
+[2026-06-22T14:46:46.079Z] [DEBUG] [print] ps> OK 477 bytes
+[2026-06-22T14:46:46.091Z] [INFO] [print] R0000106 impresso em 1600ms e persistido
+[2026-06-22T14:51:09.333Z] [INFO] [print] Imprimindo R0000107 (recebimento, Pesagem #5) → "ELGIN L42-DT" | {"codigo":"CAN1","fornecedor":"Cedro","peso":1030.5,"lote":"220626"}
+[2026-06-22T14:51:10.850Z] [DEBUG] [print] ps> OK 479 bytes
+[2026-06-22T14:51:10.856Z] [INFO] [print] R0000107 impresso em 1517ms e persistido
+[2026-06-22T14:54:33.814Z] [INFO] [sessao] Finalizando #30795 | {"kg":4169,"etiquetas":5,"pendentes_canceladas":0}
+[2026-06-22T14:54:33.857Z] [INFO] [bling] Sessão #30795 — payload preparado | {"tipo":"recebimento","fornecedor":"Cedro","etiquetas":5,"grupos":5,"total_kg":4169,"modo":"real"}
+[2026-06-22T14:54:33.862Z] [DEBUG] [bling] Sessão #30795 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17830214554","nome":"Cedro"},"sessao_id":30795,"observacoes":"BAIXA DENSIDADE CANELA: 4169,0 KG\nTOTAL: 4169,0 KG","itens":[{"produto":{"id":"16571358002","codigo_extrusao":"CAN1"},"chave_produto":"GBD:Canela:Cedro","quantidade":665,"valor":1,"descricao_local":"Big Bag #01 · BAIXA DENSIDADE · Canela · Fornecedor: Cedro · Lote: 220626 · Etiq R0000103","etiquetas_origem":["R0000103"],"seq_sessao":1},{"produto":{"id":"16571358002","codigo_extrusao":"CAN1"},"chave_produto":"GBD:Canela:Cedro","quantidade":965,"valor":1,"descricao_local":"Big Bag #02 · BAIXA DENSIDADE · Canela · Fornecedor: Cedro · Lote: 220626 · Etiq R0000104","etiquetas_origem":["R0000104"],"seq_sessao":2},{"produto":{"id":"16571358002","codigo_extrusao":"CAN1"},"chave_produto":"GBD:Canela:Cedro","quantidade":646.5,"valor":1,"descricao_local":"Big Bag #03 · BAIXA DENSIDADE · Canela · Fornecedor: Cedro · Lote: 220626 · Etiq R0000105","etiquetas_origem":["R0000105"],"seq_sessao":3},{"produto":{"id":"16571358002","codigo_extrusao":"CAN1"},"chave_produto":"GBD:Canela:Cedro","quantidade":862,"valor":1,"descricao_local":"Big Bag #04 · BAIXA DENSIDADE · Canela · Fornecedor: Cedro · Lote: 220626 · Etiq R0000106","etiquetas_origem":["R0000106"],"seq_sessao":4},{"produto":{"id":"16571358002","codigo_extrusao":"CAN1"},"chave_produto":"GBD:Canela:Cedro","quantidade":1030.5,"valor":1,"descricao_local":"Big Bag #05 · BAIXA DENSIDADE · Canela · Fornecedor: Cedro · Lote: 220626 · Etiq R0000107","etiquetas_origem":["R0000107"],"seq_sessao":5}]}
+[2026-06-22T14:54:34.793Z] [INFO] [bling] Sessão #30795 — ENVIADA (bling_id=26143205679) [/Api/v3/pedidos/compras]
+[2026-06-22T14:54:35.272Z] [INFO] [resumo] Resumo da sessão #30795 (recebimento) impresso — 5 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T14:55:50.885Z] [INFO] [sessao] Aberta sessão #30796 (recebimento)
+[2026-06-22T14:55:50.898Z] [INFO] [print] Imprimindo R0000108 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"CAN2","fornecedor":"Tupaciguara","peso":341.5,"lote":"220626"}
+[2026-06-22T14:55:52.176Z] [DEBUG] [print] ps> OK 484 bytes
+[2026-06-22T14:55:52.185Z] [INFO] [print] R0000108 impresso em 1278ms e persistido
+[2026-06-22T14:56:29.808Z] [INFO] [sessao] Finalizando #30796 | {"kg":341.5,"etiquetas":1,"pendentes_canceladas":0}
+[2026-06-22T14:56:29.848Z] [INFO] [bling] Sessão #30796 — payload preparado | {"tipo":"recebimento","fornecedor":"Tupaciguara","etiquetas":1,"grupos":1,"total_kg":341.5,"modo":"real"}
+[2026-06-22T14:56:29.853Z] [DEBUG] [bling] Sessão #30796 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17880604037","nome":"Tupaciguara"},"sessao_id":30796,"observacoes":"BAIXA DENSIDADE CANELA: 341,5 KG\nTOTAL: 341,5 KG","itens":[{"produto":{"id":"16595228460","codigo_extrusao":"CAN2"},"chave_produto":"GBD:Canela:Tupaciguara","quantidade":341.5,"valor":1,"descricao_local":"Big Bag #01 · BAIXA DENSIDADE · Canela · Fornecedor: Tupaciguara · Lote: 220626 · Etiq R0000108","etiquetas_origem":["R0000108"],"seq_sessao":1}]}
+[2026-06-22T14:56:29.860Z] [INFO] [bling] Renovando access_token...
+[2026-06-22T14:56:30.515Z] [INFO] [bling] Token renovado — próxima em 6h
+[2026-06-22T14:56:31.014Z] [INFO] [bling] Sessão #30796 — ENVIADA (bling_id=26143233956) [/Api/v3/pedidos/compras]
+[2026-06-22T14:56:31.143Z] [INFO] [resumo] Resumo da sessão #30796 (recebimento) impresso — 1 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T14:59:49.842Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T14:59:53.006Z] [INFO] [sistema] Encerramento solicitado pela tela — fechando navegador e servidor.
+[2026-06-22T15:00:14.088Z] [INFO] [db] Patch: fornecedor MP "W R" adicionado ao mapa (id=18199057846)
+[2026-06-22T15:00:14.101Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-22T15:00:14.272Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-22T15:00:14.278Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-22T20:55:30.514Z)
+[2026-06-22T15:00:14.331Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-22T15:00:14.368Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-22T15:00:14.371Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-22T15:00:14.383Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-22T15:00:14.393Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 21 bytes recebidos (comunicação OK)
+[2026-06-22T15:00:20.145Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-22T15:01:54.201Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T15:02:19.357Z] [INFO] [bling] Sessão #30792 — payload preparado | {"tipo":"recebimento","fornecedor":"W R","etiquetas":3,"grupos":3,"total_kg":4050,"modo":"real"}
+[2026-06-22T15:02:19.362Z] [DEBUG] [bling] Sessão #30792 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"18199057846","nome":"W R"},"sessao_id":30792,"observacoes":"CARBONATO: 4050,0 KG\nTOTAL: 4050,0 KG","itens":[{"produto":{"id":"16663405098","codigo_extrusao":"C4"},"chave_produto":"CARBO::W R","quantidade":1350,"valor":1,"descricao_local":"Big Bag #01 · CARBONATO · Fornecedor: W R · Lote: 220626 · Etiq R0000090","etiquetas_origem":["R0000090"],"seq_sessao":1},{"produto":{"id":"16663405098","codigo_extrusao":"C4"},"chave_produto":"CARBO::W R","quantidade":1350,"valor":1,"descricao_local":"Big Bag #02 · CARBONATO · Fornecedor: W R · Lote: 220626 · Etiq R0000091","etiquetas_origem":["R0000091"],"seq_sessao":2},{"produto":{"id":"16663405098","codigo_extrusao":"C4"},"chave_produto":"CARBO::W R","quantidade":1350,"valor":1,"descricao_local":"Big Bag #03 · CARBONATO · Fornecedor: W R · Lote: 220626 · Etiq R0000092","etiquetas_origem":["R0000092"],"seq_sessao":3}]}
+[2026-06-22T15:02:20.136Z] [INFO] [bling] Sessão #30792 — ENVIADA (bling_id=26143305223) [/Api/v3/pedidos/compras]
+[2026-06-22T15:26:10.491Z] [INFO] [print] Imprimindo E0000091 (extrusao, Bobina #3) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":460,"lote":"EXT-A2"}
+[2026-06-22T15:26:12.108Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-22T15:26:12.119Z] [INFO] [print] E0000091 impresso em 1617ms e persistido
+[2026-06-22T16:06:53.977Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T16:10:17.949Z] [INFO] [print] Imprimindo E0000092 (extrusao, Bobina #4) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":486,"lote":"EXT-A2"}
+[2026-06-22T16:10:19.304Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-22T16:10:19.318Z] [INFO] [print] E0000092 impresso em 1355ms e persistido
+[2026-06-22T16:19:10.431Z] [INFO] [sessao] Aberta sessão #30800 (recebimento)
+[2026-06-22T16:19:10.448Z] [INFO] [print] Imprimindo R0000109 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"COL5","fornecedor":"WT dos Santos","peso":414.5,"lote":"220626"}
+[2026-06-22T16:19:11.883Z] [DEBUG] [print] ps> OK 488 bytes
+[2026-06-22T16:19:11.895Z] [INFO] [print] R0000109 impresso em 1435ms e persistido
+[2026-06-22T16:22:06.474Z] [INFO] [print] Imprimindo E0000093 (extrusao, Bobina #5) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":576.5,"lote":"EXT-A2"}
+[2026-06-22T16:22:08.944Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-22T16:22:08.966Z] [INFO] [print] E0000093 impresso em 2470ms e persistido
+[2026-06-22T16:22:41.334Z] [INFO] [sessao] Finalizando #30800 | {"kg":414.5,"etiquetas":1,"pendentes_canceladas":0}
+[2026-06-22T16:22:41.428Z] [INFO] [bling] Sessão #30800 — payload preparado | {"tipo":"recebimento","fornecedor":"WT dos Santos","etiquetas":1,"grupos":1,"total_kg":414.5,"modo":"real"}
+[2026-06-22T16:22:41.445Z] [DEBUG] [bling] Sessão #30800 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"18159304251","nome":"WT dos Santos"},"sessao_id":30800,"observacoes":"BAIXA DENSIDADE COLORIDO: 414,5 KG\nTOTAL: 414,5 KG","itens":[{"produto":{"id":"16654163401","codigo_extrusao":"COL5"},"chave_produto":"GBD:Colorido:WT dos Santos","quantidade":414.5,"valor":1,"descricao_local":"Big Bag #01 · BAIXA DENSIDADE · Colorido · Fornecedor: WT dos Santos · Lote: 220626 · Etiq R0000109","etiquetas_origem":["R0000109"],"seq_sessao":1}]}
+[2026-06-22T16:22:42.601Z] [INFO] [resumo] Resumo da sessão #30800 (recebimento) impresso — 1 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T16:22:43.065Z] [INFO] [bling] Sessão #30800 — ENVIADA (bling_id=26144171010) [/Api/v3/pedidos/compras]
+[2026-06-22T16:32:53.646Z] [INFO] [sessao] Aberta sessão #30801 (recebimento)
+[2026-06-22T16:32:53.663Z] [INFO] [print] Imprimindo R0000110 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"NLEI1","fornecedor":"Ecolog","peso":642,"lote":"220626"}
+[2026-06-22T16:32:55.007Z] [DEBUG] [print] ps> OK 476 bytes
+[2026-06-22T16:32:55.014Z] [INFO] [print] R0000110 impresso em 1344ms e persistido
+[2026-06-22T16:37:45.069Z] [INFO] [sessao] Finalizando #30801 | {"kg":642,"etiquetas":1,"pendentes_canceladas":0}
+[2026-06-22T16:37:45.118Z] [INFO] [bling] Sessão #30801 — payload preparado | {"tipo":"recebimento","fornecedor":"Ecolog","etiquetas":1,"grupos":1,"total_kg":642,"modo":"real"}
+[2026-06-22T16:37:45.122Z] [DEBUG] [bling] Sessão #30801 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17804795779","nome":"Ecolog"},"sessao_id":30801,"observacoes":"POLINYLON LEITOSO: 642,0 KG\nTOTAL: 642,0 KG","itens":[{"produto":{"id":"16606216408","codigo_extrusao":"NLEI1"},"chave_produto":"POLI:Leitoso:Ecolog","quantidade":642,"valor":1,"descricao_local":"Big Bag #01 · POLINYLON · Leitoso · Fornecedor: Ecolog · Lote: 220626 · Etiq R0000110","etiquetas_origem":["R0000110"],"seq_sessao":1}]}
+[2026-06-22T16:37:45.713Z] [INFO] [bling] Sessão #30801 — ENVIADA (bling_id=26144339652) [/Api/v3/pedidos/compras]
+[2026-06-22T16:37:46.721Z] [INFO] [resumo] Resumo da sessão #30801 (recebimento) impresso — 1 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T16:39:46.056Z] [INFO] [sessao] Aberta sessão #30802 (recebimento)
+[2026-06-22T16:39:46.073Z] [INFO] [print] Imprimindo R0000111 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"NCAN1","fornecedor":"Ycaro","peso":1051,"lote":"220626"}
+[2026-06-22T16:39:47.297Z] [DEBUG] [print] ps> OK 475 bytes
+[2026-06-22T16:39:47.312Z] [INFO] [print] R0000111 impresso em 1224ms e persistido
+[2026-06-22T16:40:49.771Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T16:40:51.316Z] [INFO] [sistema] Encerramento solicitado pela tela — fechando navegador e servidor.
+[2026-06-22T16:41:04.090Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-22T16:41:04.579Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-22T16:41:04.590Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-22T20:55:30.514Z)
+[2026-06-22T16:41:04.634Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-22T16:41:04.670Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-22T16:41:04.672Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-22T16:41:04.687Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-22T16:41:04.698Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 16 bytes recebidos (comunicação OK)
+[2026-06-22T16:41:16.497Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-22T16:46:00.484Z] [INFO] [print] Imprimindo R0000112 (recebimento, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"NCRIS1","fornecedor":"Ycaro","peso":1086.5,"lote":"220626"}
+[2026-06-22T16:46:02.004Z] [DEBUG] [print] ps> OK 478 bytes
+[2026-06-22T16:46:02.014Z] [INFO] [print] R0000112 impresso em 1520ms e persistido
+[2026-06-22T16:48:56.831Z] [INFO] [print] Imprimindo R0000113 (recebimento, Pesagem #3) → "ELGIN L42-DT" | {"codigo":"NCRIS1","fornecedor":"Ycaro","peso":1083.5,"lote":"220626"}
+[2026-06-22T16:48:58.182Z] [DEBUG] [print] ps> OK 478 bytes
+[2026-06-22T16:48:58.197Z] [INFO] [print] R0000113 impresso em 1352ms e persistido
+[2026-06-22T16:50:09.269Z] [INFO] [sessao] Finalizando #30802 | {"kg":2134.5,"etiquetas":2,"pendentes_canceladas":0}
+[2026-06-22T16:50:09.343Z] [INFO] [bling] Sessão #30802 — payload preparado | {"tipo":"recebimento","fornecedor":"Ycaro","etiquetas":2,"grupos":2,"total_kg":2134.5,"modo":"real"}
+[2026-06-22T16:50:09.353Z] [DEBUG] [bling] Sessão #30802 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17817641812","nome":"Ycaro"},"sessao_id":30802,"observacoes":"POLINYLON CANELA: 1051,0 KG\nPOLINYLON CRISTAL: 1083,5 KG\nTOTAL: 2134,5 KG","itens":[{"produto":{"id":"16586065261","codigo_extrusao":"NCAN1"},"chave_produto":"POLI:Canela:Ycaro","quantidade":1051,"valor":1,"descricao_local":"Big Bag #01 · POLINYLON · Canela · Fornecedor: Ycaro · Lote: 220626 · Etiq R0000111","etiquetas_origem":["R0000111"],"seq_sessao":1},{"produto":{"id":"16586065182","codigo_extrusao":"NCRIS1"},"chave_produto":"POLI:Cristal:Ycaro","quantidade":1083.5,"valor":1,"descricao_local":"Big Bag #03 · POLINYLON · Cristal · Fornecedor: Ycaro · Lote: 220626 · Etiq R0000113","etiquetas_origem":["R0000113"],"seq_sessao":3}]}
+[2026-06-22T16:50:10.173Z] [INFO] [bling] Sessão #30802 — ENVIADA (bling_id=26144479645) [/Api/v3/pedidos/compras]
+[2026-06-22T16:50:10.691Z] [INFO] [resumo] Resumo da sessão #30802 (recebimento) impresso — 2 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T16:54:14.116Z] [INFO] [sessao] Aberta sessão #30806 (recebimento)
+[2026-06-22T16:54:14.129Z] [INFO] [print] Imprimindo R0000114 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"NCRIS1","fornecedor":"Ycaro","peso":227.5,"lote":"220626"}
+[2026-06-22T16:54:15.410Z] [DEBUG] [print] ps> OK 476 bytes
+[2026-06-22T16:54:15.416Z] [INFO] [print] R0000114 impresso em 1281ms e persistido
+[2026-06-22T16:54:41.594Z] [INFO] [sessao] Finalizando #30806 | {"kg":227.5,"etiquetas":1,"pendentes_canceladas":0}
+[2026-06-22T16:54:41.632Z] [INFO] [bling] Sessão #30806 — payload preparado | {"tipo":"recebimento","fornecedor":"Ycaro","etiquetas":1,"grupos":1,"total_kg":227.5,"modo":"real"}
+[2026-06-22T16:54:41.638Z] [DEBUG] [bling] Sessão #30806 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17817641812","nome":"Ycaro"},"sessao_id":30806,"observacoes":"POLINYLON CRISTAL: 227,5 KG\nTOTAL: 227,5 KG","itens":[{"produto":{"id":"16586065182","codigo_extrusao":"NCRIS1"},"chave_produto":"POLI:Cristal:Ycaro","quantidade":227.5,"valor":1,"descricao_local":"Big Bag #01 · POLINYLON · Cristal · Fornecedor: Ycaro · Lote: 220626 · Etiq R0000114","etiquetas_origem":["R0000114"],"seq_sessao":1}]}
+[2026-06-22T16:54:42.209Z] [INFO] [bling] Sessão #30806 — ENVIADA (bling_id=26144531384) [/Api/v3/pedidos/compras]
+[2026-06-22T16:54:42.922Z] [INFO] [resumo] Resumo da sessão #30806 (recebimento) impresso — 1 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T16:57:45.063Z] [INFO] [sessao] Aberta sessão #30807 (recebimento)
+[2026-06-22T16:57:45.075Z] [INFO] [print] Imprimindo R0000115 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"NCOL3","fornecedor":"Tallpack","peso":455.5,"lote":"220626"}
+[2026-06-22T16:57:46.388Z] [DEBUG] [print] ps> OK 479 bytes
+[2026-06-22T16:57:46.398Z] [INFO] [print] R0000115 impresso em 1313ms e persistido
+[2026-06-22T17:00:28.661Z] [INFO] [sessao] Finalizando #30807 | {"kg":455.5,"etiquetas":1,"pendentes_canceladas":0}
+[2026-06-22T17:00:28.703Z] [INFO] [bling] Sessão #30807 — payload preparado | {"tipo":"recebimento","fornecedor":"Tallpack","etiquetas":1,"grupos":1,"total_kg":455.5,"modo":"real"}
+[2026-06-22T17:00:28.713Z] [DEBUG] [bling] Sessão #30807 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17807369878","nome":"Tallpack"},"sessao_id":30807,"observacoes":"POLINYLON COLORIDO: 455,5 KG\nTOTAL: 455,5 KG","itens":[{"produto":{"id":"16586065319","codigo_extrusao":"NCOL3"},"chave_produto":"POLI:Colorido:Tallpack","quantidade":455.5,"valor":1,"descricao_local":"Big Bag #01 · POLINYLON · Colorido · Fornecedor: Tallpack · Lote: 220626 · Etiq R0000115","etiquetas_origem":["R0000115"],"seq_sessao":1}]}
+[2026-06-22T17:00:29.353Z] [INFO] [bling] Sessão #30807 — ENVIADA (bling_id=26144595736) [/Api/v3/pedidos/compras]
+[2026-06-22T17:00:30.086Z] [INFO] [resumo] Resumo da sessão #30807 (recebimento) impresso — 1 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T17:03:41.635Z] [INFO] [sessao] Aberta sessão #30808 (recebimento)
+[2026-06-22T17:03:41.649Z] [INFO] [print] Imprimindo R0000116 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"COL2","fornecedor":"Forcoplast","peso":774.5,"lote":"220626"}
+[2026-06-22T17:03:42.904Z] [DEBUG] [print] ps> OK 485 bytes
+[2026-06-22T17:03:42.914Z] [INFO] [print] R0000116 impresso em 1255ms e persistido
+[2026-06-22T17:09:06.470Z] [INFO] [print] Imprimindo R0000117 (recebimento, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"COL2","fornecedor":"Forcoplast","peso":738.5,"lote":"220626"}
+[2026-06-22T17:09:07.849Z] [DEBUG] [print] ps> OK 485 bytes
+[2026-06-22T17:09:07.855Z] [INFO] [print] R0000117 impresso em 1378ms e persistido
+[2026-06-22T17:14:26.605Z] [INFO] [print] Imprimindo R0000118 (recebimento, Pesagem #3) → "ELGIN L42-DT" | {"codigo":"COL2","fornecedor":"Forcoplast","peso":674,"lote":"220626"}
+[2026-06-22T17:14:28.019Z] [DEBUG] [print] ps> OK 485 bytes
+[2026-06-22T17:14:28.030Z] [INFO] [print] R0000118 impresso em 1413ms e persistido
+[2026-06-22T17:16:16.288Z] [INFO] [sessao] Finalizando #30808 | {"kg":2187,"etiquetas":3,"pendentes_canceladas":0}
+[2026-06-22T17:16:16.327Z] [INFO] [bling] Sessão #30808 — payload preparado | {"tipo":"recebimento","fornecedor":"Forcoplast","etiquetas":3,"grupos":3,"total_kg":2187,"modo":"real"}
+[2026-06-22T17:16:16.333Z] [DEBUG] [bling] Sessão #30808 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17812971362","nome":"Forcoplast"},"sessao_id":30808,"observacoes":"BAIXA DENSIDADE COLORIDO: 2187,0 KG\nTOTAL: 2187,0 KG","itens":[{"produto":{"id":"16616506399","codigo_extrusao":"COL2"},"chave_produto":"GBD:Colorido:Forcoplast","quantidade":774.5,"valor":1,"descricao_local":"Big Bag #01 · BAIXA DENSIDADE · Colorido · Fornecedor: Forcoplast · Lote: 220626 · Etiq R0000116","etiquetas_origem":["R0000116"],"seq_sessao":1},{"produto":{"id":"16616506399","codigo_extrusao":"COL2"},"chave_produto":"GBD:Colorido:Forcoplast","quantidade":738.5,"valor":1,"descricao_local":"Big Bag #02 · BAIXA DENSIDADE · Colorido · Fornecedor: Forcoplast · Lote: 220626 · Etiq R0000117","etiquetas_origem":["R0000117"],"seq_sessao":2},{"produto":{"id":"16616506399","codigo_extrusao":"COL2"},"chave_produto":"GBD:Colorido:Forcoplast","quantidade":674,"valor":1,"descricao_local":"Big Bag #03 · BAIXA DENSIDADE · Colorido · Fornecedor: Forcoplast · Lote: 220626 · Etiq R0000118","etiquetas_origem":["R0000118"],"seq_sessao":3}]}
+[2026-06-22T17:16:17.132Z] [INFO] [bling] Sessão #30808 — ENVIADA (bling_id=26144778979) [/Api/v3/pedidos/compras]
+[2026-06-22T17:16:17.691Z] [INFO] [resumo] Resumo da sessão #30808 (recebimento) impresso — 3 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T17:17:01.004Z] [INFO] [sessao] Aberta sessão #30809 (recebimento)
+[2026-06-22T17:17:01.019Z] [INFO] [print] Imprimindo R0000119 (recebimento, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"NCOL2","fornecedor":"Ycaro","peso":544,"lote":"220626"}
+[2026-06-22T17:17:02.249Z] [DEBUG] [print] ps> OK 475 bytes
+[2026-06-22T17:17:02.258Z] [INFO] [print] R0000119 impresso em 1230ms e persistido
+[2026-06-22T17:19:10.379Z] [INFO] [print] Imprimindo R0000120 (recebimento, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"NLEI4","fornecedor":"Ycaro","peso":612.5,"lote":"220626"}
+[2026-06-22T17:19:11.655Z] [DEBUG] [print] ps> OK 474 bytes
+[2026-06-22T17:19:11.664Z] [INFO] [print] R0000120 impresso em 1276ms e persistido
+[2026-06-22T17:20:26.176Z] [INFO] [sessao] Finalizando #30809 | {"kg":1156.5,"etiquetas":2,"pendentes_canceladas":0}
+[2026-06-22T17:20:26.215Z] [INFO] [bling] Sessão #30809 — payload preparado | {"tipo":"recebimento","fornecedor":"Ycaro","etiquetas":2,"grupos":2,"total_kg":1156.5,"modo":"real"}
+[2026-06-22T17:20:26.221Z] [DEBUG] [bling] Sessão #30809 — payload completo | {"tipo_movimento":"recebimento","contato":{"id":"17817641812","nome":"Ycaro"},"sessao_id":30809,"observacoes":"POLINYLON COLORIDO: 544,0 KG\nPOLINYLON LEITOSO: 612,5 KG\nTOTAL: 1156,5 KG","itens":[{"produto":{"id":"16586065301","codigo_extrusao":"NCOL2"},"chave_produto":"POLI:Colorido:Ycaro","quantidade":544,"valor":1,"descricao_local":"Big Bag #01 · POLINYLON · Colorido · Fornecedor: Ycaro · Lote: 220626 · Etiq R0000119","etiquetas_origem":["R0000119"],"seq_sessao":1},{"produto":{"id":"16586065221","codigo_extrusao":"NLEI4"},"chave_produto":"POLI:Leitoso:Ycaro","quantidade":612.5,"valor":1,"descricao_local":"Big Bag #02 · POLINYLON · Leitoso · Fornecedor: Ycaro · Lote: 220626 · Etiq R0000120","etiquetas_origem":["R0000120"],"seq_sessao":2}]}
+[2026-06-22T17:20:26.893Z] [INFO] [bling] Sessão #30809 — ENVIADA (bling_id=26144829694) [/Api/v3/pedidos/compras]
+[2026-06-22T17:20:27.587Z] [INFO] [resumo] Resumo da sessão #30809 (recebimento) impresso — 2 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T18:27:50.294Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T18:27:52.325Z] [INFO] [sistema] Encerramento solicitado pela tela — fechando navegador e servidor.
+[2026-06-22T18:28:04.327Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-22T18:28:04.522Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-22T18:28:04.534Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-22T20:55:30.514Z)
+[2026-06-22T18:28:04.585Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-22T18:28:04.634Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-22T18:28:04.638Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-22T18:28:04.646Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-22T18:28:04.650Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 16 bytes recebidos (comunicação OK)
+[2026-06-22T18:28:11.140Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-22T18:47:06.001Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T18:47:07.413Z] [INFO] [sistema] Encerramento solicitado pela tela — fechando navegador e servidor.
+[2026-06-22T18:47:18.986Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-22T18:47:19.161Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-22T18:47:19.170Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-22T20:55:30.514Z)
+[2026-06-22T18:47:19.223Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-22T18:47:19.258Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-22T18:47:19.262Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-22T18:47:19.282Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-22T18:47:19.297Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 8 bytes recebidos (comunicação OK)
+[2026-06-22T18:47:24.792Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-22T18:55:17.812Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T18:55:19.581Z] [INFO] [sistema] Encerramento solicitado pela tela — fechando navegador e servidor.
+[2026-06-22T18:55:30.351Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-22T18:55:30.504Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-22T18:55:30.511Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-22T20:55:30.514Z)
+[2026-06-22T18:55:30.550Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-22T18:55:30.588Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-22T18:55:30.590Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-22T18:55:30.604Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-22T18:55:30.618Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 21 bytes recebidos (comunicação OK)
+[2026-06-22T18:55:35.045Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-22T18:56:27.174Z] [INFO] [sessao] Aberta sessão #30819 (retirada)
+[2026-06-22T18:56:27.193Z] [INFO] [retirada] Consumida R0000065 → S0000010 (sessão #30819) | {"material":"POLI","peso":1006.5,"fornecedor":"Ycaro"}
+[2026-06-22T18:58:03.355Z] [INFO] [retirada] Aditivo registrado S0000011: PIG/Branco 8×25kg = 200kg (sessão #30819)
+[2026-06-22T18:58:10.691Z] [INFO] [retirada] Aditivo registrado S0000012: DESSEC 8×25kg = 200kg (sessão #30819)
+[2026-06-22T18:58:45.409Z] [INFO] [retirada] Consumida R0000063 → S0000013 (sessão #30819) | {"material":"POLI","peso":1006,"fornecedor":"Ycaro"}
+[2026-06-22T19:00:52.756Z] [INFO] [sessao] Aberta sessão #30820 (retorno)
+[2026-06-22T19:00:52.792Z] [INFO] [print] Imprimindo T0000010 (retorno, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"NCOL2","fornecedor":"Ycaro","peso":368,"lote":"S/L"}
+[2026-06-22T19:00:54.849Z] [DEBUG] [print] ps> OK 468 bytes
+[2026-06-22T19:00:54.874Z] [INFO] [print] T0000010 impresso em 2053ms e persistido
+[2026-06-22T19:01:11.131Z] [INFO] [sessao] Finalizando #30820 | {"kg":368,"etiquetas":1,"pendentes_canceladas":0}
+[2026-06-22T19:01:11.150Z] [INFO] [bling] Sessão #30820 — payload preparado | {"tipo":"retorno","fornecedor":null,"etiquetas":1,"grupos":1,"total_kg":368,"modo":"real"}
+[2026-06-22T19:01:11.165Z] [DEBUG] [bling] Sessão #30820 — payload completo | {"tipo_movimento":"retorno","contato":{"id":"17804838271","nome":"EKOPLASTIC IND (retorno)"},"sessao_id":30820,"observacoes":"RETORNO DE PRODUCAO. Sessao #30820 - gerado pelo Sistema de Etiquetas.","itens":[{"produto":{"id":"16586065301","codigo_extrusao":"NCOL2"},"chave_produto":"POLI:Colorido:Ycaro","quantidade":368,"valor":1,"descricao_local":"Retorno #01 · POLINYLON · Colorido · Fornecedor: Ycaro · Lote: S/L · Etiq T0000010","etiquetas_origem":["T0000010"],"seq_sessao":1}]}
+[2026-06-22T19:01:11.829Z] [INFO] [bling] Sessão #30820 — ENVIADA (bling_id=26146105097) [/Api/v3/pedidos/compras]
+[2026-06-22T19:12:20.610Z] [INFO] [sessao] Aberta sessão #30821 (retorno)
+[2026-06-22T19:12:20.626Z] [INFO] [print] Imprimindo T0000011 (retorno, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"NCOL2","fornecedor":"Ycaro","peso":367.5,"lote":"S/L"}
+[2026-06-22T19:12:22.011Z] [DEBUG] [print] ps> OK 468 bytes
+[2026-06-22T19:12:22.030Z] [INFO] [print] T0000011 impresso em 1385ms e persistido
+[2026-06-22T19:19:15.265Z] [INFO] [print] Imprimindo T0000012 (retorno, Pesagem #2) → "ELGIN L42-DT" | {"codigo":"COL2","fornecedor":"Forcoplast","peso":939.5,"lote":"S/L"}
+[2026-06-22T19:19:16.539Z] [DEBUG] [print] ps> OK 478 bytes
+[2026-06-22T19:19:16.554Z] [INFO] [print] T0000012 impresso em 1274ms e persistido
+[2026-06-22T19:23:24.578Z] [INFO] [print] Imprimindo E0000094 (extrusao, Bobina #6) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":511.5,"lote":"EXT-A2"}
+[2026-06-22T19:23:25.859Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-22T19:23:25.878Z] [INFO] [print] E0000094 impresso em 1281ms e persistido
+[2026-06-22T19:40:55.386Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T19:40:56.569Z] [INFO] [sistema] Encerramento solicitado pela tela — fechando navegador e servidor.
+[2026-06-22T19:41:08.434Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-22T19:41:08.615Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-22T19:41:08.623Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-22T20:55:30.514Z)
+[2026-06-22T19:41:08.672Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-22T19:41:08.709Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-22T19:41:08.711Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-22T19:41:08.724Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-22T19:41:08.730Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 8 bytes recebidos (comunicação OK)
+[2026-06-22T19:41:13.749Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-22T19:42:56.391Z] [INFO] [sessao] Finalizando #30821 | {"kg":1307,"etiquetas":2,"pendentes_canceladas":0}
+[2026-06-22T19:42:56.408Z] [INFO] [bling] Sessão #30821 — payload preparado | {"tipo":"retorno","fornecedor":null,"etiquetas":2,"grupos":2,"total_kg":1307,"modo":"real"}
+[2026-06-22T19:42:56.419Z] [DEBUG] [bling] Sessão #30821 — payload completo | {"tipo_movimento":"retorno","contato":{"id":"17804838271","nome":"EKOPLASTIC IND (retorno)"},"sessao_id":30821,"observacoes":"RETORNO DE PRODUCAO. Sessao #30821 - gerado pelo Sistema de Etiquetas.","itens":[{"produto":{"id":"16586065301","codigo_extrusao":"NCOL2"},"chave_produto":"POLI:Colorido:Ycaro","quantidade":367.5,"valor":1,"descricao_local":"Retorno #01 · POLINYLON · Colorido · Fornecedor: Ycaro · Lote: S/L · Etiq T0000011","etiquetas_origem":["T0000011"],"seq_sessao":1},{"produto":{"id":"16616506399","codigo_extrusao":"COL2"},"chave_produto":"GBD:Colorido:Forcoplast","quantidade":939.5,"valor":1,"descricao_local":"Retorno #02 · BAIXA DENSIDADE · Colorido · Fornecedor: Forcoplast · Lote: S/L · Etiq T0000012","etiquetas_origem":["T0000012"],"seq_sessao":2}]}
+[2026-06-22T19:42:57.223Z] [INFO] [bling] Sessão #30821 — ENVIADA (bling_id=26146629880) [/Api/v3/pedidos/compras]
+[2026-06-22T19:43:20.699Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-22T19:54:39.837Z] [INFO] [retirada] Consumida R0000071 → S0000014 (sessão #30819) | {"material":"CARBO","peso":1750,"fornecedor":"Karina"}
+[2026-06-22T19:59:19.253Z] [INFO] [sessao] Finalizando #30819 | {"kg":4162.5,"etiquetas":5,"pendentes_canceladas":0}
+[2026-06-22T19:59:19.598Z] [INFO] [bling] Sessão #30819 — payload preparado | {"tipo":"retirada","fornecedor":null,"etiquetas":5,"grupos":5,"total_kg":4162.5,"modo":"real"}
+[2026-06-22T19:59:19.603Z] [DEBUG] [bling] Sessão #30819 — payload completo | {"tipo_movimento":"retirada","contato":{"id":"17804838271","nome":"EKOPLASTIC IND (retirada)"},"sessao_id":30819,"observacoes":"RETIRADA PARA EXTRUSAO. Sessao #30819 - gerado pelo Sistema de Etiquetas.","itens":[{"produto":{"id":"16586065221","codigo_extrusao":"NLEI4"},"chave_produto":"POLI:Leitoso:Ycaro","quantidade":1006.5,"valor":1,"descricao_local":"Palete #01 · POLINYLON · Leitoso · Fornecedor: Ycaro · Lote: 190626 · Etiq S0000010","etiquetas_origem":["S0000010"],"seq_sessao":1},{"produto":{"id":"16571351806","codigo_extrusao":"PIGB"},"chave_produto":"PIG:Branco:Cristal Master","quantidade":200,"valor":1,"descricao_local":"Aditivo #02 · Pigmento · Branco · Fornecedor: Cristal Master · Lote: SACOS · 8 sacos × 25kg · Etiq S0000011","etiquetas_origem":["S0000011"],"seq_sessao":2},{"produto":{"id":"16620488764","codigo_extrusao":"DESSEC"},"chave_produto":"DESSEC::Cristal Master","quantidade":200,"valor":1,"descricao_local":"Aditivo #03 · Dessecante · Fornecedor: Cristal Master · Lote: SACOS · 8 sacos × 25kg · Etiq S0000012","etiquetas_origem":["S0000012"],"seq_sessao":3},{"produto":{"id":"16586065221","codigo_extrusao":"NLEI4"},"chave_produto":"POLI:Leitoso:Ycaro","quantidade":1006,"valor":1,"descricao_local":"Palete #04 · POLINYLON · Leitoso · Fornecedor: Ycaro · Lote: 190626 · Etiq S0000013","etiquetas_origem":["S0000013"],"seq_sessao":4},{"produto":{"id":"16620491398","codigo_extrusao":"C3"},"chave_produto":"CARBO::Karina","quantidade":1750,"valor":1,"descricao_local":"Palete #05 · CARBONATO · Fornecedor: Karina · Lote: 220626 · Etiq S0000014","etiquetas_origem":["S0000014"],"seq_sessao":5}]}
+[2026-06-22T19:59:20.383Z] [INFO] [bling] Sessão #30819 — ENVIADA (bling_id=26146829485) [/Api/v3/pedidos/vendas]
+[2026-06-22T19:59:21.483Z] [INFO] [resumo] Resumo da sessão #30819 (retirada) impresso — 5 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T20:50:29.377Z] [INFO] [print] Imprimindo E0000095 (extrusao, Bobina #7) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":630.5,"lote":"EXT-A2"}
+[2026-06-22T20:50:30.669Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-22T20:50:30.686Z] [INFO] [print] E0000095 impresso em 1292ms e persistido
+[2026-06-22T21:00:12.820Z] [INFO] [print] Imprimindo E0000096 (extrusao, Bobina #8) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":484.5,"lote":"EXT-A2"}
+[2026-06-22T21:00:14.110Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-22T21:00:14.126Z] [INFO] [print] E0000096 impresso em 1290ms e persistido
+[2026-06-22T21:00:31.193Z] [INFO] [sessao] Finalizando #30786 | {"kg":4098.5,"etiquetas":8,"pendentes_canceladas":0}
+[2026-06-22T21:00:31.228Z] [INFO] [bling] Sessão #30786 — payload preparado | {"tipo":"extrusao","fornecedor":null,"etiquetas":8,"grupos":8,"total_kg":4098.5,"modo":"real"}
+[2026-06-22T21:00:31.235Z] [DEBUG] [bling] Sessão #30786 — payload completo | {"tipo_movimento":"extrusao","contato":{"id":"18007242562","nome":"Extrusão Turno A-2"},"sessao_id":30786,"data_producao":"2026-06-22","observacoes":"OPERADOR: DAVI\nC1: 1604,5 KG\nC2: 2494,0 KG","itens":[{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":461.5,"valor":1,"descricao_local":"Bobina #01 · Branca LEVE 1,60 · 461.5 kg · Op DAVI Maq C2 · Etiq E0000089","etiquetas_origem":["E0000089"],"seq_sessao":1},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":488,"valor":1,"descricao_local":"Bobina #02 · Branca LEVE 1,60 · 488.0 kg · Op DAVI Maq C1 · Etiq E0000090","etiquetas_origem":["E0000090"],"seq_sessao":2},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":460,"valor":1,"descricao_local":"Bobina #03 · Branca LEVE 1,60 · 460.0 kg · Op DAVI Maq C2 · Etiq E0000091","etiquetas_origem":["E0000091"],"seq_sessao":3},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":486,"valor":1,"descricao_local":"Bobina #04 · Branca LEVE 1,60 · 486.0 kg · Op DAVI Maq C1 · Etiq E0000092","etiquetas_origem":["E0000092"],"seq_sessao":4},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":576.5,"valor":1,"descricao_local":"Bobina #05 · Branca LEVE 1,60 · 576.5 kg · Op DAVI Maq C2 · Etiq E0000093","etiquetas_origem":["E0000093"],"seq_sessao":5},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":511.5,"valor":1,"descricao_local":"Bobina #06 · Branca LEVE 1,60 · 511.5 kg · Op DAVI Maq C2 · Etiq E0000094","etiquetas_origem":["E0000094"],"seq_sessao":6},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":630.5,"valor":1,"descricao_local":"Bobina #07 · Branca LEVE 1,60 · 630.5 kg · Op DAVI Maq C1 · Etiq E0000095","etiquetas_origem":["E0000095"],"seq_sessao":7},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":484.5,"valor":1,"descricao_local":"Bobina #08 · Branca LEVE 1,60 · 484.5 kg · Op DAVI Maq C2 · Etiq E0000096","etiquetas_origem":["E0000096"],"seq_sessao":8}]}
+[2026-06-22T21:00:31.242Z] [INFO] [bling] Renovando access_token...
+[2026-06-22T21:00:31.922Z] [INFO] [bling] Token renovado — próxima em 6h
+[2026-06-22T21:00:32.447Z] [INFO] [resumo] Resumo da sessão #30786 (extrusao) impresso — 8 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-22T21:00:34.280Z] [INFO] [bling] Sessão #30786 — ENVIADA (bling_id=26147461244) [/Api/v3/pedidos/compras]
+[2026-06-23T00:01:53.702Z] [INFO] [sessao] Aberta sessão #30825 (extrusao, turno=EXT-C2, op=MARLITO)
+[2026-06-23T00:01:53.725Z] [INFO] [print] Imprimindo E0000097 (extrusao, Bobina #1) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C2","peso":587.5,"lote":"EXT-C2"}
+[2026-06-23T00:01:55.149Z] [DEBUG] [print] ps> OK 427 bytes
+[2026-06-23T00:01:55.163Z] [INFO] [print] E0000097 impresso em 1424ms e persistido
+[2026-06-23T00:50:49.592Z] [INFO] [print] Imprimindo E0000098 (extrusao, Bobina #2) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C2","peso":624.5,"lote":"EXT-C2"}
+[2026-06-23T00:50:50.894Z] [DEBUG] [print] ps> OK 427 bytes
+[2026-06-23T00:50:50.914Z] [INFO] [print] E0000098 impresso em 1303ms e persistido
+[2026-06-23T02:24:15.566Z] [INFO] [print] Imprimindo E0000099 (extrusao, Bobina #3) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C2","peso":508.5,"lote":"EXT-C2"}
+[2026-06-23T02:24:17.047Z] [DEBUG] [print] ps> OK 427 bytes
+[2026-06-23T02:24:17.061Z] [INFO] [print] E0000099 impresso em 1481ms e persistido

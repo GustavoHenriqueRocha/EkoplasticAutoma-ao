@@ -1,0 +1,4 @@
+{"ts":"2026-06-16T00:08:58.876Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-16T00:09:04.786Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-16T00:23:42.974Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-16T00:23:50.096Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}

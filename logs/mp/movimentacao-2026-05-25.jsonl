@@ -1,0 +1,13 @@
+{"ts":"2026-05-25T16:39:48.856Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-25T16:39:53.873Z","level":"INFO","source":"sessao","msg":"Sessão #56 (EXT-C1, op=AILTON) auto-FINALIZADA por limite_horario_excedido — 1 bobinas, 11.1 kg","extra":null}
+{"ts":"2026-05-25T16:39:55.755Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-25T19:58:42.047Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-25T19:58:45.460Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-25T23:35:50.439Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-25T23:35:56.795Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-26T00:34:44.304Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-26T00:34:46.227Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-26T01:01:40.257Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-26T01:01:42.565Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-26T01:23:19.127Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-26T01:23:21.035Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}

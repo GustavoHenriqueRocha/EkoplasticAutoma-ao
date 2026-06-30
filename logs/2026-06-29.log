@@ -1,0 +1,138 @@
+[2026-06-29T04:46:32.835Z] [INFO] [print] Imprimindo E0000209 (extrusao, Bobina #4) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C2","peso":555,"lote":"EXT-C2"}
+[2026-06-29T04:46:34.507Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-29T04:46:34.528Z] [INFO] [print] E0000209 impresso em 1672ms e persistido
+[2026-06-29T04:59:01.479Z] [INFO] [print] Imprimindo E0000210 (extrusao, Bobina #5) → "ELGIN L42-DT" | {"codigo":"BOB.AM.REF.1,60","fornecedor":"EXT-C2","peso":670.5,"lote":"EXT-C2"}
+[2026-06-29T04:59:02.780Z] [DEBUG] [print] ps> OK 433 bytes
+[2026-06-29T04:59:02.794Z] [INFO] [print] E0000210 impresso em 1301ms e persistido
+[2026-06-29T06:59:13.648Z] [INFO] [print] Imprimindo E0000211 (extrusao, Bobina #6) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C2","peso":609.5,"lote":"EXT-C2"}
+[2026-06-29T06:59:15.108Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-29T06:59:15.126Z] [INFO] [print] E0000211 impresso em 1460ms e persistido
+[2026-06-29T08:31:29.207Z] [INFO] [db] Backup diário salvo: etiquetas-20260629.db
+[2026-06-29T08:59:58.680Z] [INFO] [print] Imprimindo E0000212 (extrusao, Bobina #7) → "ELGIN L42-DT" | {"codigo":"BOB.AM.REF.1,60","fornecedor":"EXT-C2","peso":590,"lote":"EXT-C2"}
+[2026-06-29T09:00:00.212Z] [DEBUG] [print] ps> OK 433 bytes
+[2026-06-29T09:00:00.229Z] [INFO] [print] E0000212 impresso em 1532ms e persistido
+[2026-06-29T09:09:29.008Z] [INFO] [print] Imprimindo E0000213 (extrusao, Bobina #8) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C2","peso":492,"lote":"EXT-C2"}
+[2026-06-29T09:09:31.167Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-29T09:09:31.182Z] [INFO] [print] E0000213 impresso em 2159ms e persistido
+[2026-06-29T09:13:29.447Z] [INFO] [sessao] Finalizando #31010 | {"kg":4720,"etiquetas":8,"pendentes_canceladas":0}
+[2026-06-29T09:13:29.480Z] [INFO] [bling] Sessão #31010 — payload preparado | {"tipo":"extrusao","fornecedor":null,"etiquetas":8,"grupos":8,"total_kg":4720,"modo":"real"}
+[2026-06-29T09:13:29.484Z] [DEBUG] [bling] Sessão #31010 — payload completo | {"tipo_movimento":"extrusao","contato":{"id":"18007243073","nome":"Extrusão Turno C-2"},"sessao_id":31010,"data_producao":"2026-06-28","observacoes":"OPERADOR: MARLITO\nC1: 1820,5 KG\nC2: 2899,5 KG","itens":[{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":620.5,"valor":1,"descricao_local":"Bobina #01 · Colorida LEVE 1,60 · 620.5 kg · Op MARLITO Maq C2 · Etiq E0000206","etiquetas_origem":["E0000206"],"seq_sessao":1},{"produto":{"id":"16653916160","codigo_extrusao":"BOB.AM.REF.1,60"},"chave_produto":"AMARELA|REFORCADA|1,60","quantidade":560,"valor":1,"descricao_local":"Bobina #02 · Amarela REFORCADA 1,60 · 560.0 kg · Op MARLITO Maq C1 · Etiq E0000207","etiquetas_origem":["E0000207"],"seq_sessao":2},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":622.5,"valor":1,"descricao_local":"Bobina #03 · Colorida LEVE 1,60 · 622.5 kg · Op MARLITO Maq C2 · Etiq E0000208","etiquetas_origem":["E0000208"],"seq_sessao":3},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":555,"valor":1,"descricao_local":"Bobina #04 · Colorida LEVE 1,60 · 555.0 kg · Op MARLITO Maq C2 · Etiq E0000209","etiquetas_origem":["E0000209"],"seq_sessao":4},{"produto":{"id":"16653916160","codigo_extrusao":"BOB.AM.REF.1,60"},"chave_produto":"AMARELA|REFORCADA|1,60","quantidade":670.5,"valor":1,"descricao_local":"Bobina #05 · Amarela REFORCADA 1,60 · 670.5 kg · Op MARLITO Maq C1 · Etiq E0000210","etiquetas_origem":["E0000210"],"seq_sessao":5},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":609.5,"valor":1,"descricao_local":"Bobina #06 · Colorida LEVE 1,60 · 609.5 kg · Op MARLITO Maq C2 · Etiq E0000211","etiquetas_origem":["E0000211"],"seq_sessao":6},{"produto":{"id":"16653916160","codigo_extrusao":"BOB.AM.REF.1,60"},"chave_produto":"AMARELA|REFORCADA|1,60","quantidade":590,"valor":1,"descricao_local":"Bobina #07 · Amarela REFORCADA 1,60 · 590.0 kg · Op MARLITO Maq C1 · Etiq E0000212","etiquetas_origem":["E0000212"],"seq_sessao":7},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":492,"valor":1,"descricao_local":"Bobina #08 · Colorida LEVE 1,60 · 492.0 kg · Op MARLITO Maq C2 · Etiq E0000213","etiquetas_origem":["E0000213"],"seq_sessao":8}]}
+[2026-06-29T09:13:29.489Z] [INFO] [bling] Renovando access_token...
+[2026-06-29T09:13:30.297Z] [INFO] [bling] Token renovado — próxima em 6h
+[2026-06-29T09:13:30.599Z] [INFO] [resumo] Resumo da sessão #31010 (extrusao) impresso — 8 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-29T09:13:31.382Z] [INFO] [bling] Sessão #31010 — ENVIADA (bling_id=26193645170) [/Api/v3/pedidos/compras]
+[2026-06-29T10:53:23.571Z] [INFO] [sessao] Aberta sessão #31011 (produto-acabado, turno=EXTRA)
+[2026-06-29T10:53:39.435Z] [INFO] [produto-acabado] Item P0000068: [P1] Branca 40x50 3 fardo(s) × 25kg = 75kg [SKU BC.4050.5K] (sessão #31011)
+[2026-06-29T10:53:49.190Z] [INFO] [produto-acabado] Item P0000069: [P1] Colorida 40x50 21 fardo(s) × 25kg = 525kg [SKU REC.4050.5K] (sessão #31011)
+[2026-06-29T10:54:02.209Z] [INFO] [produto-acabado] Item P0000070: [P2] Branca 30x45 10 fardo(s) × 25kg = 250kg [SKU BC.3045.5K] (sessão #31011)
+[2026-06-29T10:54:13.633Z] [INFO] [sessao] Finalizando #31011 | {"kg":850,"etiquetas":3,"pendentes_canceladas":0}
+[2026-06-29T10:54:13.669Z] [INFO] [bling] Sessão #31011 — payload preparado | {"tipo":"produto-acabado","fornecedor":"TURNO EXTRA - SACOLEIRAS EKOPLASTIC","etiquetas":3,"grupos":3,"total_kg":850,"modo":"real"}
+[2026-06-29T10:54:13.677Z] [DEBUG] [bling] Sessão #31011 — payload completo | {"tipo_movimento":"produto-acabado","contato":{"id":18180509587,"nome":"TURNO EXTRA - SACOLEIRAS EKOPLASTIC"},"sessao_id":31011,"data_producao":"2026-06-26","observacoes":"PRODUÇÃO P1: 600\nPRODUÇÃO P2: 250","itens":[{"produto":{"id":16571279198,"codigo":"BC.4050.5K"},"chave_produto":"BC.4050.5K","quantidade":75,"valor":1,"descricao_local":"[P1] Branca 40x50 · 3 fardo(s) × 25kg = 75 kg · SKU BC.4050.5K · Etiq P0000068","etiquetas_origem":["P0000068"],"seq_sessao":1},{"produto":{"id":16571269944,"codigo":"REC.4050.5K"},"chave_produto":"REC.4050.5K","quantidade":525,"valor":1,"descricao_local":"[P1] Colorida 40x50 · 21 fardo(s) × 25kg = 525 kg · SKU REC.4050.5K · Etiq P0000069","etiquetas_origem":["P0000069"],"seq_sessao":2},{"produto":{"id":16571279198,"codigo":"BC.3045.5K"},"chave_produto":"BC.3045.5K","quantidade":250,"valor":1,"descricao_local":"[P2] Branca 30x45 · 10 fardo(s) × 25kg = 250 kg · SKU BC.3045.5K · Etiq P0000070","etiquetas_origem":["P0000070"],"seq_sessao":3}]}
+[2026-06-29T10:54:14.502Z] [INFO] [bling] Sessão #31011 — ENVIADA (bling_id=26194341062) [/Api/v3/pedidos/compras]
+[2026-06-29T10:54:14.925Z] [INFO] [resumo] Resumo da sessão #31011 (produto-acabado) impresso — 3 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-29T10:54:22.798Z] [INFO] [sessao] Aberta sessão #31012 (produto-acabado, turno=C)
+[2026-06-29T10:54:44.476Z] [INFO] [produto-acabado] Item P0000071: [P1] Branca 40x50 66 fardo(s) × 25kg = 1650kg [SKU BC.4050.5K] (sessão #31012)
+[2026-06-29T10:54:54.614Z] [INFO] [produto-acabado] Item P0000072: [P1] Colorida 40x50 17 fardo(s) × 25kg = 425kg [SKU REC.4050.5K] (sessão #31012)
+[2026-06-29T10:55:08.815Z] [INFO] [produto-acabado] Item P0000073: [P2] Branca 30x40 4 fardo(s) × 25kg = 100kg [SKU BC.3040.5K] (sessão #31012)
+[2026-06-29T10:55:24.868Z] [INFO] [produto-acabado] Item P0000074: [P2] Branca 30x45 9 fardo(s) × 25kg = 225kg [SKU BC.3045.5K] (sessão #31012)
+[2026-06-29T10:55:35.350Z] [INFO] [produto-acabado] Item P0000075: [P2] Colorida 30x45 40 fardo(s) × 25kg = 1000kg [SKU REC.3045.5K] (sessão #31012)
+[2026-06-29T10:55:36.945Z] [INFO] [sessao] Finalizando #31012 | {"kg":3400,"etiquetas":5,"pendentes_canceladas":0}
+[2026-06-29T10:55:36.977Z] [INFO] [bling] Sessão #31012 — payload preparado | {"tipo":"produto-acabado","fornecedor":"TURNO C - SACOLEIRAS EKOPLASTIC","etiquetas":5,"grupos":5,"total_kg":3400,"modo":"real"}
+[2026-06-29T10:55:36.983Z] [DEBUG] [bling] Sessão #31012 — payload completo | {"tipo_movimento":"produto-acabado","contato":{"id":17803577652,"nome":"TURNO C - SACOLEIRAS EKOPLASTIC"},"sessao_id":31012,"data_producao":"2026-06-26","observacoes":"PRODUÇÃO P1: 2075\nPRODUÇÃO P2: 1325","itens":[{"produto":{"id":16571279198,"codigo":"BC.4050.5K"},"chave_produto":"BC.4050.5K","quantidade":1650,"valor":1,"descricao_local":"[P1] Branca 40x50 · 66 fardo(s) × 25kg = 1650 kg · SKU BC.4050.5K · Etiq P0000071","etiquetas_origem":["P0000071"],"seq_sessao":1},{"produto":{"id":16571269944,"codigo":"REC.4050.5K"},"chave_produto":"REC.4050.5K","quantidade":425,"valor":1,"descricao_local":"[P1] Colorida 40x50 · 17 fardo(s) × 25kg = 425 kg · SKU REC.4050.5K · Etiq P0000072","etiquetas_origem":["P0000072"],"seq_sessao":2},{"produto":{"id":16571279198,"codigo":"BC.3040.5K"},"chave_produto":"BC.3040.5K","quantidade":100,"valor":1,"descricao_local":"[P2] Branca 30x40 · 4 fardo(s) × 25kg = 100 kg · SKU BC.3040.5K · Etiq P0000073","etiquetas_origem":["P0000073"],"seq_sessao":3},{"produto":{"id":16571279198,"codigo":"BC.3045.5K"},"chave_produto":"BC.3045.5K","quantidade":225,"valor":1,"descricao_local":"[P2] Branca 30x45 · 9 fardo(s) × 25kg = 225 kg · SKU BC.3045.5K · Etiq P0000074","etiquetas_origem":["P0000074"],"seq_sessao":4},{"produto":{"id":16571269944,"codigo":"REC.3045.5K"},"chave_produto":"REC.3045.5K","quantidade":1000,"valor":1,"descricao_local":"[P2] Colorida 30x45 · 40 fardo(s) × 25kg = 1000 kg · SKU REC.3045.5K · Etiq P0000075","etiquetas_origem":["P0000075"],"seq_sessao":5}]}
+[2026-06-29T10:55:37.386Z] [INFO] [bling] Variação PA resolvida: BC.3040.5K → id 16571279204
+[2026-06-29T10:55:37.713Z] [INFO] [bling] Variação PA resolvida: REC.3045.5K → id 16571274546
+[2026-06-29T10:55:38.141Z] [INFO] [resumo] Resumo da sessão #31012 (produto-acabado) impresso — 5 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-29T10:55:38.561Z] [INFO] [bling] Sessão #31012 — ENVIADA (bling_id=26194357519) [/Api/v3/pedidos/compras]
+[2026-06-29T10:55:45.987Z] [INFO] [sessao] Aberta sessão #31013 (produto-acabado, turno=A)
+[2026-06-29T10:55:58.739Z] [INFO] [produto-acabado] Item P0000076: [P1] Preta 40x50 15 fardo(s) × 25kg = 375kg [SKU PT.4050.5K] (sessão #31013)
+[2026-06-29T10:56:06.745Z] [INFO] [produto-acabado] Item P0000077: [P1] Colorida 40x50 24 fardo(s) × 25kg = 600kg [SKU REC.4050.5K] (sessão #31013)
+[2026-06-29T10:56:16.121Z] [INFO] [produto-acabado] Item P0000078: [P1] Branca 40x50 17 fardo(s) × 25kg = 425kg [SKU BC.4050.5K] (sessão #31013)
+[2026-06-29T10:56:29.736Z] [INFO] [produto-acabado] Item P0000079: [P2] Colorida 30x45 57 fardo(s) × 25kg = 1425kg [SKU REC.3045.5K] (sessão #31013)
+[2026-06-29T10:56:45.890Z] [INFO] [sessao] Finalizando #31013 | {"kg":2825,"etiquetas":4,"pendentes_canceladas":0}
+[2026-06-29T10:56:45.933Z] [INFO] [bling] Sessão #31013 — payload preparado | {"tipo":"produto-acabado","fornecedor":"TURNO A - SACOLEIRAS EKOPLASTIC","etiquetas":4,"grupos":4,"total_kg":2825,"modo":"real"}
+[2026-06-29T10:56:45.938Z] [DEBUG] [bling] Sessão #31013 — payload completo | {"tipo_movimento":"produto-acabado","contato":{"id":17802279349,"nome":"TURNO A - SACOLEIRAS EKOPLASTIC"},"sessao_id":31013,"data_producao":"2026-06-27","observacoes":"PRODUÇÃO P1: 1400\nPRODUÇÃO P2: 1425","itens":[{"produto":{"id":16571276024,"codigo":"PT.4050.5K"},"chave_produto":"PT.4050.5K","quantidade":375,"valor":1,"descricao_local":"[P1] Preta 40x50 · 15 fardo(s) × 25kg = 375 kg · SKU PT.4050.5K · Etiq P0000076","etiquetas_origem":["P0000076"],"seq_sessao":1},{"produto":{"id":16571269944,"codigo":"REC.4050.5K"},"chave_produto":"REC.4050.5K","quantidade":600,"valor":1,"descricao_local":"[P1] Colorida 40x50 · 24 fardo(s) × 25kg = 600 kg · SKU REC.4050.5K · Etiq P0000077","etiquetas_origem":["P0000077"],"seq_sessao":2},{"produto":{"id":16571279198,"codigo":"BC.4050.5K"},"chave_produto":"BC.4050.5K","quantidade":425,"valor":1,"descricao_local":"[P1] Branca 40x50 · 17 fardo(s) × 25kg = 425 kg · SKU BC.4050.5K · Etiq P0000078","etiquetas_origem":["P0000078"],"seq_sessao":3},{"produto":{"id":16571269944,"codigo":"REC.3045.5K"},"chave_produto":"REC.3045.5K","quantidade":1425,"valor":1,"descricao_local":"[P2] Colorida 30x45 · 57 fardo(s) × 25kg = 1425 kg · SKU REC.3045.5K · Etiq P0000079","etiquetas_origem":["P0000079"],"seq_sessao":4}]}
+[2026-06-29T10:56:46.804Z] [INFO] [bling] Sessão #31013 — ENVIADA (bling_id=26194371586) [/Api/v3/pedidos/compras]
+[2026-06-29T10:56:47.150Z] [INFO] [resumo] Resumo da sessão #31013 (produto-acabado) impresso — 4 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-29T11:14:32.872Z] [INFO] [sessao] Aberta sessão #31014 (extrusao, turno=EXT-A1, op=WALLISON)
+[2026-06-29T11:14:32.890Z] [INFO] [print] Imprimindo E0000214 (extrusao, Bobina #1) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A1","peso":466.5,"lote":"EXT-A1"}
+[2026-06-29T11:14:34.173Z] [DEBUG] [print] ps> OK 430 bytes
+[2026-06-29T11:14:34.189Z] [INFO] [print] E0000214 impresso em 1283ms e persistido
+[2026-06-29T11:52:34.255Z] [INFO] [sessao] Aberta sessão #31015 (retirada)
+[2026-06-29T11:52:34.283Z] [INFO] [retirada] Aditivo registrado S0000091: PIG/Preto 10×25kg = 250kg (sessão #31015)
+[2026-06-29T11:52:40.236Z] [INFO] [retirada] Aditivo registrado S0000092: PIG/Verde 10×25kg = 250kg (sessão #31015)
+[2026-06-29T12:32:58.737Z] [INFO] [print] Imprimindo E0000215 (extrusao, Bobina #2) → "ELGIN L42-DT" | {"codigo":"BOB.AM.REF.1,60","fornecedor":"EXT-A1","peso":539.5,"lote":"EXT-A1"}
+[2026-06-29T12:33:00.961Z] [DEBUG] [print] ps> OK 434 bytes
+[2026-06-29T12:33:00.975Z] [INFO] [print] E0000215 impresso em 2224ms e persistido
+[2026-06-29T13:14:53.304Z] [INFO] [print] Imprimindo E0000216 (extrusao, Bobina #3) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A1","peso":522,"lote":"EXT-A1"}
+[2026-06-29T13:14:54.536Z] [DEBUG] [print] ps> OK 430 bytes
+[2026-06-29T13:14:54.560Z] [INFO] [print] E0000216 impresso em 1232ms e persistido
+[2026-06-29T14:00:40.019Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-29T14:00:40.493Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-29T14:00:40.499Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-29T15:12:30.296Z)
+[2026-06-29T14:00:40.543Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-29T14:00:40.580Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-29T14:00:40.588Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-29T14:00:40.597Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-29T14:00:40.706Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 8 bytes recebidos (comunicação OK)
+[2026-06-29T14:00:52.217Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-29T14:00:54.772Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-29T14:01:41.331Z] [INFO] [retirada] Consumida R0000142 → S0000093 (sessão #31015) | {"material":"GBD","peso":1331,"fornecedor":"Piquiri"}
+[2026-06-29T14:01:42.521Z] [INFO] [retirada] Consumida R0000139 → S0000094 (sessão #31015) | {"material":"GBD","peso":567,"fornecedor":"Piquiri"}
+[2026-06-29T14:01:52.777Z] [INFO] [retirada] Aditivo registrado S0000095: DESSEC 12×25kg = 300kg (sessão #31015)
+[2026-06-29T14:20:04.355Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-29T14:32:06.437Z] [INFO] [sessao] Aberta sessão #31020 (outras)
+[2026-06-29T14:32:06.452Z] [INFO] [print] Imprimindo O0000004 (outras, Pesagem #1) → "ELGIN L42-DT" | {"codigo":"RES.BORRA","fornecedor":"EKOPLASTIC","peso":192,"lote":"290626"}
+[2026-06-29T14:32:08.101Z] [DEBUG] [print] ps> OK 378 bytes
+[2026-06-29T14:32:08.114Z] [INFO] [print] O0000004 impresso em 1648ms e persistido
+[2026-06-29T14:54:33.304Z] [INFO] [sessao] Finalizando #31020 | {"kg":192,"etiquetas":1,"pendentes_canceladas":0}
+[2026-06-29T14:54:33.364Z] [INFO] [bling] Sessão #31020 — payload preparado | {"tipo":"outras","fornecedor":null,"etiquetas":1,"grupos":1,"total_kg":192,"modo":"real"}
+[2026-06-29T14:54:33.370Z] [DEBUG] [bling] Sessão #31020 — payload completo | {"tipo_movimento":"outras","contato":{"id":"17804838271","nome":"EKOPLASTIC IND (outras pesagens)"},"sessao_id":31020,"observacoes":"OUTRAS PESAGENS - Sessao #31020\nBORRA: 192,0 KG\nTOTAL: 192,0 KG","itens":[{"produto":{"id":"16572867363","codigo_extrusao":"RES.BORRA"},"chave_produto":"RES.BORRA","quantidade":192,"valor":1,"descricao_local":"Borra #01 · Etiq O0000004","etiquetas_origem":["O0000004"],"seq_sessao":1}]}
+[2026-06-29T14:54:34.367Z] [INFO] [bling] Sessão #31020 — ENVIADA (bling_id=26197535995) [/Api/v3/pedidos/compras]
+[2026-06-29T14:54:35.038Z] [INFO] [resumo] Resumo da sessão #31020 (outras) impresso — 1 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-29T14:56:01.273Z] [INFO] [sessao] Aberta sessão #31021 (produto-acabado, turno=A)
+[2026-06-29T14:56:22.403Z] [INFO] [produto-acabado] Item P0000080: [P2] Branca 50x60 32 fardo(s) × 25kg = 800kg [SKU BC.5060.5K] (sessão #31021)
+[2026-06-29T14:56:32.985Z] [INFO] [sessao] Cancelada #31021
+[2026-06-29T14:56:34.444Z] [INFO] [sessao] Aberta sessão #31022 (produto-acabado, turno=A)
+[2026-06-29T14:56:46.731Z] [INFO] [produto-acabado] Item P0000081: [P1] Branca 50x60 32 fardo(s) × 25kg = 800kg [SKU BC.5060.5K] (sessão #31022)
+[2026-06-29T14:57:03.145Z] [INFO] [produto-acabado] Item P0000082: [P1] Branca 50x60 24 fardo(s) × 25kg = 600kg [SKU BC.5060.5K] (sessão #31022)
+[2026-06-29T14:57:16.623Z] [INFO] [produto-acabado] Item P0000083: [P2] Colorida 30x45 20 fardo(s) × 25kg = 500kg [SKU REC.3045.5K] (sessão #31022)
+[2026-06-29T14:57:26.885Z] [INFO] [produto-acabado] Item P0000084: [P2] Colorida 30x45 30 fardo(s) × 25kg = 750kg [SKU REC.3045.5K] (sessão #31022)
+[2026-06-29T15:25:14.300Z] [INFO] [print] Imprimindo E0000217 (extrusao, Bobina #4) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A1","peso":476,"lote":"EXT-A1"}
+[2026-06-29T15:25:15.668Z] [DEBUG] [print] ps> OK 430 bytes
+[2026-06-29T15:25:15.683Z] [INFO] [print] E0000217 impresso em 1368ms e persistido
+[2026-06-29T15:54:18.563Z] [INFO] [produto-acabado] Item P0000085: [P1] Branca 50x60 17 fardo(s) × 25kg = 425kg [SKU BC.5060.5K] (sessão #31022)
+[2026-06-29T15:55:06.328Z] [INFO] [produto-acabado] Item P0000086: [P2] Colorida 50x60 19 fardo(s) × 25kg = 475kg [SKU REC.5060.5K] (sessão #31022)
+[2026-06-29T15:55:34.038Z] [INFO] [sessao] Finalizando #31022 | {"kg":3550,"etiquetas":6,"pendentes_canceladas":0}
+[2026-06-29T15:55:34.078Z] [INFO] [bling] Sessão #31022 — payload preparado | {"tipo":"produto-acabado","fornecedor":"TURNO A - SACOLEIRAS EKOPLASTIC","etiquetas":6,"grupos":6,"total_kg":3550,"modo":"real"}
+[2026-06-29T15:55:34.084Z] [DEBUG] [bling] Sessão #31022 — payload completo | {"tipo_movimento":"produto-acabado","contato":{"id":17802279349,"nome":"TURNO A - SACOLEIRAS EKOPLASTIC"},"sessao_id":31022,"data_producao":"2026-06-29","observacoes":"PRODUÇÃO P1: 1825\nPRODUÇÃO P2: 1725","itens":[{"produto":{"id":16571279198,"codigo":"BC.5060.5K"},"chave_produto":"BC.5060.5K","quantidade":800,"valor":1,"descricao_local":"[P1] Branca 50x60 · 32 fardo(s) × 25kg = 800 kg · SKU BC.5060.5K · Etiq P0000081","etiquetas_origem":["P0000081"],"seq_sessao":1},{"produto":{"id":16571279198,"codigo":"BC.5060.5K"},"chave_produto":"BC.5060.5K","quantidade":600,"valor":1,"descricao_local":"[P1] Branca 50x60 · 24 fardo(s) × 25kg = 600 kg · SKU BC.5060.5K · Etiq P0000082","etiquetas_origem":["P0000082"],"seq_sessao":2},{"produto":{"id":16571269944,"codigo":"REC.3045.5K"},"chave_produto":"REC.3045.5K","quantidade":500,"valor":1,"descricao_local":"[P2] Colorida 30x45 · 20 fardo(s) × 25kg = 500 kg · SKU REC.3045.5K · Etiq P0000083","etiquetas_origem":["P0000083"],"seq_sessao":3},{"produto":{"id":16571269944,"codigo":"REC.3045.5K"},"chave_produto":"REC.3045.5K","quantidade":750,"valor":1,"descricao_local":"[P2] Colorida 30x45 · 30 fardo(s) × 25kg = 750 kg · SKU REC.3045.5K · Etiq P0000084","etiquetas_origem":["P0000084"],"seq_sessao":4},{"produto":{"id":16571279198,"codigo":"BC.5060.5K"},"chave_produto":"BC.5060.5K","quantidade":425,"valor":1,"descricao_local":"[P1] Branca 50x60 · 17 fardo(s) × 25kg = 425 kg · SKU BC.5060.5K · Etiq P0000085","etiquetas_origem":["P0000085"],"seq_sessao":5},{"produto":{"id":16571269944,"codigo":"REC.5060.5K"},"chave_produto":"REC.5060.5K","quantidade":475,"valor":1,"descricao_local":"[P2] Colorida 50x60 · 19 fardo(s) × 25kg = 475 kg · SKU REC.5060.5K · Etiq P0000086","etiquetas_origem":["P0000086"],"seq_sessao":6}]}
+[2026-06-29T15:55:34.091Z] [INFO] [bling] Renovando access_token...
+[2026-06-29T15:55:34.869Z] [INFO] [bling] Token renovado — próxima em 6h
+[2026-06-29T15:55:35.228Z] [INFO] [bling] Variação PA resolvida: BC.5060.5K → id 16571279232
+[2026-06-29T15:55:35.292Z] [INFO] [resumo] Resumo da sessão #31022 (produto-acabado) impresso — 6 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-29T15:55:35.614Z] [INFO] [bling] Variação PA resolvida: REC.5060.5K → id 16571274572
+[2026-06-29T15:55:36.635Z] [INFO] [bling] Sessão #31022 — ENVIADA (bling_id=26198118616) [/Api/v3/pedidos/compras]
+[2026-06-29T15:56:28.744Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-29T16:50:50.635Z] [INFO] [print] Imprimindo E0000218 (extrusao, Bobina #5) → "ELGIN L42-DT" | {"codigo":"BOB.PT.LEV.1,60","fornecedor":"EXT-A1","peso":556,"lote":"EXT-A1"}
+[2026-06-29T16:50:51.969Z] [DEBUG] [print] ps> OK 427 bytes
+[2026-06-29T16:50:51.984Z] [INFO] [print] E0000218 impresso em 1334ms e persistido
+[2026-06-29T20:55:13.490Z] [INFO] [print] Imprimindo E0000219 (extrusao, Bobina #6) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A1","peso":552.5,"lote":"EXT-A1"}
+[2026-06-29T20:55:14.929Z] [DEBUG] [print] ps> OK 430 bytes
+[2026-06-29T20:55:14.946Z] [INFO] [print] E0000219 impresso em 1439ms e persistido
+[2026-06-29T21:02:36.699Z] [INFO] [print] Imprimindo E0000220 (extrusao, Bobina #7) → "ELGIN L42-DT" | {"codigo":"BOB.PT.LEV.1,60","fornecedor":"EXT-A1","peso":469.5,"lote":"EXT-A1"}
+[2026-06-29T21:02:37.979Z] [DEBUG] [print] ps> OK 427 bytes
+[2026-06-29T21:02:37.991Z] [INFO] [print] E0000220 impresso em 1280ms e persistido
+[2026-06-29T21:02:48.929Z] [INFO] [sessao] Finalizando #31014 | {"kg":3582,"etiquetas":7,"pendentes_canceladas":0}
+[2026-06-29T21:02:48.970Z] [INFO] [bling] Sessão #31014 — payload preparado | {"tipo":"extrusao","fornecedor":null,"etiquetas":7,"grupos":7,"total_kg":3582,"modo":"real"}
+[2026-06-29T21:02:48.978Z] [DEBUG] [bling] Sessão #31014 — payload completo | {"tipo_movimento":"extrusao","contato":{"id":"18007239571","nome":"Extrusão Turno A-1"},"sessao_id":31014,"data_producao":"2026-06-29","observacoes":"OPERADOR: WALLISON\nC1: 1565,0 KG\nC2: 2017,0 KG","itens":[{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":466.5,"valor":1,"descricao_local":"Bobina #01 · Colorida LEVE 1,60 · 466.5 kg · Op WALLISON Maq C2 · Etiq E0000214","etiquetas_origem":["E0000214"],"seq_sessao":1},{"produto":{"id":"16653916160","codigo_extrusao":"BOB.AM.REF.1,60"},"chave_produto":"AMARELA|REFORCADA|1,60","quantidade":539.5,"valor":1,"descricao_local":"Bobina #02 · Amarela REFORCADA 1,60 · 539.5 kg · Op WALLISON Maq C1 · Etiq E0000215","etiquetas_origem":["E0000215"],"seq_sessao":2},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":522,"valor":1,"descricao_local":"Bobina #03 · Colorida LEVE 1,60 · 522.0 kg · Op WALLISON Maq C2 · Etiq E0000216","etiquetas_origem":["E0000216"],"seq_sessao":3},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":476,"valor":1,"descricao_local":"Bobina #04 · Colorida LEVE 1,60 · 476.0 kg · Op WALLISON Maq C2 · Etiq E0000217","etiquetas_origem":["E0000217"],"seq_sessao":4},{"produto":{"id":"16653916165","codigo_extrusao":"BOB.PT.LEV.1,60"},"chave_produto":"PRETA|LEVE|1,60","quantidade":556,"valor":1,"descricao_local":"Bobina #05 · Preta LEVE 1,60 · 556.0 kg · Op WALLISON Maq C1 · Etiq E0000218","etiquetas_origem":["E0000218"],"seq_sessao":5},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":552.5,"valor":1,"descricao_local":"Bobina #06 · Colorida LEVE 1,60 · 552.5 kg · Op WALLISON Maq C2 · Etiq E0000219","etiquetas_origem":["E0000219"],"seq_sessao":6},{"produto":{"id":"16653916165","codigo_extrusao":"BOB.PT.LEV.1,60"},"chave_produto":"PRETA|LEVE|1,60","quantidade":469.5,"valor":1,"descricao_local":"Bobina #07 · Preta LEVE 1,60 · 469.5 kg · Op WALLISON Maq C1 · Etiq E0000220","etiquetas_origem":["E0000220"],"seq_sessao":7}]}
+[2026-06-29T21:02:50.115Z] [INFO] [bling] Sessão #31014 — ENVIADA (bling_id=26199900251) [/Api/v3/pedidos/compras]
+[2026-06-29T21:02:50.201Z] [INFO] [resumo] Resumo da sessão #31014 (extrusao) impresso — 7 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-29T23:40:42.095Z] [INFO] [sessao] Aberta sessão #31023 (extrusao, turno=EXT-C1, op=ALEXANDRO)
+[2026-06-29T23:40:42.116Z] [INFO] [print] Imprimindo E0000221 (extrusao, Bobina #1) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C1","peso":583.5,"lote":"EXT-C1"}
+[2026-06-29T23:40:44.337Z] [DEBUG] [print] ps> OK 431 bytes
+[2026-06-29T23:40:44.351Z] [INFO] [print] E0000221 impresso em 2221ms e persistido
+[2026-06-30T01:25:24.298Z] [INFO] [print] Imprimindo E0000222 (extrusao, Bobina #2) → "ELGIN L42-DT" | {"codigo":"BOB.PT.LEV.1,60","fornecedor":"EXT-C1","peso":582,"lote":"EXT-C1"}
+[2026-06-30T01:25:25.767Z] [DEBUG] [print] ps> OK 428 bytes
+[2026-06-30T01:25:25.780Z] [INFO] [print] E0000222 impresso em 1469ms e persistido
+[2026-06-30T02:04:23.139Z] [INFO] [print] Imprimindo E0000223 (extrusao, Bobina #3) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C1","peso":595,"lote":"EXT-C1"}
+[2026-06-30T02:04:24.375Z] [DEBUG] [print] ps> OK 431 bytes
+[2026-06-30T02:04:24.394Z] [INFO] [print] E0000223 impresso em 1236ms e persistido

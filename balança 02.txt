@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "raw": "",
+  "peso": null,
+  "porta": "COM2",
+  "portaAberta": true,
+  "pesoEstavel": false,
+  "bytesTotal": 0,
+  "ultimoByteTs": null
+}

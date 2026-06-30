@@ -1,0 +1,87 @@
+{"ts":"2026-05-24T16:26:21.298Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T22:00:12.459Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:13:42.924Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-24T23:13:46.632Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:15:15.113Z","level":"INFO","source":"sessao","msg":"Aberta sessão #40 (extrusao, turno=EXT-C1, op=ALEXANDRO)","extra":null}
+{"ts":"2026-05-24T23:35:06.795Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-24T23:35:08.737Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:37:37.208Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-24T23:37:39.108Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:38:03.936Z","level":"INFO","source":"print","msg":"Imprimindo E0000001 (extrusao, Bobina #1) → \"ZDesigner GC420t (EPL)\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C1","peso":25.2,"lote":"EXT-C1"}}
+{"ts":"2026-05-24T23:38:05.412Z","level":"DEBUG","source":"print","msg":"ps> Arquivo:    C:\\Users\\USURIO~2\\AppData\\Local\\Temp\\mp_etq_1779665884183.epl","extra":null}
+{"ts":"2026-05-24T23:38:05.418Z","level":"DEBUG","source":"print","msg":"ps> Tamanho:    427 bytes","extra":null}
+{"ts":"2026-05-24T23:38:05.424Z","level":"DEBUG","source":"print","msg":"ps> Impressora: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:38:05.430Z","level":"DEBUG","source":"print","msg":"ps> Enviando RAW...","extra":null}
+{"ts":"2026-05-24T23:38:05.438Z","level":"DEBUG","source":"print","msg":"ps> [OK] Enviado com sucesso!","extra":null}
+{"ts":"2026-05-24T23:38:05.443Z","level":"DEBUG","source":"print","msg":"ps> Verifique a impressora.","extra":null}
+{"ts":"2026-05-24T23:38:05.475Z","level":"INFO","source":"print","msg":"E0000001 impresso em 1476ms e persistido","extra":null}
+{"ts":"2026-05-24T23:38:42.861Z","level":"INFO","source":"sessao","msg":"Finalizando #40","extra":{"kg":0,"etiquetas":0}}
+{"ts":"2026-05-24T23:39:16.460Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-24T23:39:18.483Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:39:28.258Z","level":"INFO","source":"sessao","msg":"Aberta sessão #47 (recebimento)","extra":null}
+{"ts":"2026-05-24T23:39:28.299Z","level":"INFO","source":"print","msg":"Imprimindo R0000027 (recebimento, Pesagem #1) → \"ZDesigner GC420t (EPL)\"","extra":{"codigo":"CAN1","fornecedor":"Cedro","peso":890.1,"lote":"240526"}}
+{"ts":"2026-05-24T23:39:29.276Z","level":"DEBUG","source":"print","msg":"ps> Arquivo:    C:\\Users\\USURIO~2\\AppData\\Local\\Temp\\mp_etq_1779665968306.epl","extra":null}
+{"ts":"2026-05-24T23:39:29.285Z","level":"DEBUG","source":"print","msg":"ps> Tamanho:    431 bytes","extra":null}
+{"ts":"2026-05-24T23:39:29.290Z","level":"DEBUG","source":"print","msg":"ps> Impressora: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:39:29.296Z","level":"DEBUG","source":"print","msg":"ps> Enviando RAW...","extra":null}
+{"ts":"2026-05-24T23:39:29.301Z","level":"DEBUG","source":"print","msg":"ps> [OK] Enviado com sucesso!","extra":null}
+{"ts":"2026-05-24T23:39:29.308Z","level":"DEBUG","source":"print","msg":"ps> Verifique a impressora.","extra":null}
+{"ts":"2026-05-24T23:39:29.324Z","level":"INFO","source":"print","msg":"R0000027 impresso em 977ms e persistido","extra":null}
+{"ts":"2026-05-24T23:56:29.029Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-24T23:56:32.473Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:57:01.560Z","level":"INFO","source":"sessao","msg":"Aberta sessão #50 (extrusao, turno=EXT-C1, op=ALEXANDRO)","extra":null}
+{"ts":"2026-05-24T23:57:01.572Z","level":"INFO","source":"print","msg":"Imprimindo E0000002 (extrusao, Bobina #1) → \"ZDesigner GC420t (EPL)\"","extra":{"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":28.7,"lote":"EXT-C1"}}
+{"ts":"2026-05-24T23:57:02.942Z","level":"DEBUG","source":"print","msg":"ps> Arquivo:    C:\\Users\\USURIO~2\\AppData\\Local\\Temp\\mp_etq_1779667021821.epl","extra":null}
+{"ts":"2026-05-24T23:57:02.948Z","level":"DEBUG","source":"print","msg":"ps> Tamanho:    424 bytes","extra":null}
+{"ts":"2026-05-24T23:57:02.955Z","level":"DEBUG","source":"print","msg":"ps> Impressora: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-24T23:57:02.960Z","level":"DEBUG","source":"print","msg":"ps> Enviando RAW...","extra":null}
+{"ts":"2026-05-24T23:57:02.966Z","level":"DEBUG","source":"print","msg":"ps> [OK] Enviado com sucesso!","extra":null}
+{"ts":"2026-05-24T23:57:02.972Z","level":"DEBUG","source":"print","msg":"ps> Verifique a impressora.","extra":null}
+{"ts":"2026-05-24T23:57:02.999Z","level":"INFO","source":"print","msg":"E0000002 impresso em 1370ms e persistido","extra":null}
+{"ts":"2026-05-24T23:57:28.889Z","level":"INFO","source":"sessao","msg":"Finalizando #50","extra":{"kg":28.7,"etiquetas":1}}
+{"ts":"2026-05-24T23:57:28.897Z","level":"INFO","source":"bling","msg":"Sessão #50 — payload preparado","extra":{"tipo":"extrusao","fornecedor":null,"etiquetas":1,"grupos":1,"total_kg":28.7,"modo":"real"}}
+{"ts":"2026-05-24T23:57:28.903Z","level":"DEBUG","source":"bling","msg":"Sessão #50 — payload completo","extra":{"tipo_movimento":"extrusao","contato":{"id":"18007241951","nome":"Extrusão Turno C-1"},"sessao_id":50,"observacoes":"EXTRUSAO EXT-C1 - Op: ALEXANDRO - C1: 28,7 KG - Sessão #50","itens":[{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":28.7,"valor":1,"descricao_local":"Bobina #01 · Branca LEVE 1,60 · 28.7 kg · Op ALEXANDRO Maq C1 · Etiq E0000002","etiquetas_origem":["E0000002"],"seq_sessao":1}]}}
+{"ts":"2026-05-24T23:57:29.695Z","level":"INFO","source":"bling","msg":"Sessão #50 — ENVIADA (bling_id=25895060715) [/Api/v3/pedidos/compras]","extra":null}
+{"ts":"2026-05-25T00:12:06.243Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-25T00:12:09.831Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-25T00:12:23.396Z","level":"INFO","source":"sessao","msg":"Cancelada #47","extra":null}
+{"ts":"2026-05-25T00:12:51.836Z","level":"INFO","source":"sessao","msg":"Aberta sessão #53 (extrusao, turno=EXT-C1, op=AILTON)","extra":null}
+{"ts":"2026-05-25T00:12:51.849Z","level":"INFO","source":"print","msg":"Imprimindo E0000003 (extrusao, Bobina #1) → \"ZDesigner GC420t (EPL)\"","extra":{"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":10.7,"lote":"EXT-C1"}}
+{"ts":"2026-05-25T00:12:53.161Z","level":"DEBUG","source":"print","msg":"ps> Arquivo:    C:\\Users\\USURIO~2\\AppData\\Local\\Temp\\mp_etq_1779667972094.epl","extra":null}
+{"ts":"2026-05-25T00:12:53.167Z","level":"DEBUG","source":"print","msg":"ps> Tamanho:    421 bytes","extra":null}
+{"ts":"2026-05-25T00:12:53.175Z","level":"DEBUG","source":"print","msg":"ps> Impressora: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-25T00:12:53.181Z","level":"DEBUG","source":"print","msg":"ps> Enviando RAW...","extra":null}
+{"ts":"2026-05-25T00:12:53.187Z","level":"DEBUG","source":"print","msg":"ps> [OK] Enviado com sucesso!","extra":null}
+{"ts":"2026-05-25T00:12:53.193Z","level":"DEBUG","source":"print","msg":"ps> Verifique a impressora.","extra":null}
+{"ts":"2026-05-25T00:12:53.220Z","level":"INFO","source":"print","msg":"E0000003 impresso em 1312ms e persistido","extra":null}
+{"ts":"2026-05-25T00:13:03.861Z","level":"INFO","source":"print","msg":"Imprimindo E0000004 (extrusao, Bobina #2) → \"ZDesigner GC420t (EPL)\"","extra":{"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":13.600000000000001,"lote":"EXT-C1"}}
+{"ts":"2026-05-25T00:13:04.671Z","level":"DEBUG","source":"print","msg":"ps> Arquivo:    C:\\Users\\USURIO~2\\AppData\\Local\\Temp\\mp_etq_1779667983869.epl","extra":null}
+{"ts":"2026-05-25T00:13:04.677Z","level":"DEBUG","source":"print","msg":"ps> Tamanho:    421 bytes","extra":null}
+{"ts":"2026-05-25T00:13:04.683Z","level":"DEBUG","source":"print","msg":"ps> Impressora: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-25T00:13:04.691Z","level":"DEBUG","source":"print","msg":"ps> Enviando RAW...","extra":null}
+{"ts":"2026-05-25T00:13:04.697Z","level":"DEBUG","source":"print","msg":"ps> [OK] Enviado com sucesso!","extra":null}
+{"ts":"2026-05-25T00:13:04.703Z","level":"DEBUG","source":"print","msg":"ps> Verifique a impressora.","extra":null}
+{"ts":"2026-05-25T00:13:04.726Z","level":"INFO","source":"print","msg":"E0000004 impresso em 810ms e persistido","extra":null}
+{"ts":"2026-05-25T00:13:12.535Z","level":"INFO","source":"print","msg":"Imprimindo E0000005 (extrusao, Bobina #3) → \"ZDesigner GC420t (EPL)\"","extra":{"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C1","peso":15.7,"lote":"EXT-C1"}}
+{"ts":"2026-05-25T00:13:13.338Z","level":"DEBUG","source":"print","msg":"ps> Arquivo:    C:\\Users\\USURIO~2\\AppData\\Local\\Temp\\mp_etq_1779667992542.epl","extra":null}
+{"ts":"2026-05-25T00:13:13.345Z","level":"DEBUG","source":"print","msg":"ps> Tamanho:    421 bytes","extra":null}
+{"ts":"2026-05-25T00:13:13.351Z","level":"DEBUG","source":"print","msg":"ps> Impressora: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-25T00:13:13.358Z","level":"DEBUG","source":"print","msg":"ps> Enviando RAW...","extra":null}
+{"ts":"2026-05-25T00:13:13.364Z","level":"DEBUG","source":"print","msg":"ps> [OK] Enviado com sucesso!","extra":null}
+{"ts":"2026-05-25T00:13:13.370Z","level":"DEBUG","source":"print","msg":"ps> Verifique a impressora.","extra":null}
+{"ts":"2026-05-25T00:13:13.392Z","level":"INFO","source":"print","msg":"E0000005 impresso em 803ms e persistido","extra":null}
+{"ts":"2026-05-25T00:13:24.547Z","level":"INFO","source":"sessao","msg":"Finalizando #53","extra":{"kg":40,"etiquetas":3}}
+{"ts":"2026-05-25T00:13:24.557Z","level":"INFO","source":"bling","msg":"Sessão #53 — payload preparado","extra":{"tipo":"extrusao","fornecedor":null,"etiquetas":3,"grupos":3,"total_kg":40,"modo":"real"}}
+{"ts":"2026-05-25T00:13:24.563Z","level":"DEBUG","source":"bling","msg":"Sessão #53 — payload completo","extra":{"tipo_movimento":"extrusao","contato":{"id":"18007241951","nome":"Extrusão Turno C-1"},"sessao_id":53,"observacoes":"EXTRUSAO EXT-C1 - Op: AILTON - C1: 40,0 KG - Sessão #53","itens":[{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":10.7,"valor":1,"descricao_local":"Bobina #01 · Branca LEVE 1,60 · 10.7 kg · Op AILTON Maq C1 · Etiq E0000003","etiquetas_origem":["E0000003"],"seq_sessao":1},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":13.6,"valor":1,"descricao_local":"Bobina #02 · Branca LEVE 1,60 · 13.6 kg · Op AILTON Maq C1 · Etiq E0000004","etiquetas_origem":["E0000004"],"seq_sessao":2},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":15.7,"valor":1,"descricao_local":"Bobina #03 · Branca LEVE 1,60 · 15.7 kg · Op AILTON Maq C1 · Etiq E0000005","etiquetas_origem":["E0000005"],"seq_sessao":3}]}}
+{"ts":"2026-05-25T00:13:25.345Z","level":"INFO","source":"bling","msg":"Sessão #53 — ENVIADA (bling_id=25895147782) [/Api/v3/pedidos/compras]","extra":null}
+{"ts":"2026-05-25T00:26:21.988Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-05-25T00:26:24.871Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-25T00:27:11.644Z","level":"INFO","source":"sessao","msg":"Aberta sessão #56 (extrusao, turno=EXT-C1, op=AILTON)","extra":null}
+{"ts":"2026-05-25T00:27:11.656Z","level":"INFO","source":"print","msg":"Imprimindo E0000006 (extrusao, Bobina #1) → \"ZDesigner GC420t (EPL)\"","extra":{"codigo":"BOB.AM.LEV.1,60","fornecedor":"EXT-C1","peso":11.100000000000001,"lote":"EXT-C1"}}
+{"ts":"2026-05-25T00:27:12.521Z","level":"DEBUG","source":"print","msg":"ps> Arquivo:    C:\\Users\\USURIO~2\\AppData\\Local\\Temp\\mp_etq_1779668831704.epl","extra":null}
+{"ts":"2026-05-25T00:27:12.532Z","level":"DEBUG","source":"print","msg":"ps> Tamanho:    422 bytes","extra":null}
+{"ts":"2026-05-25T00:27:12.538Z","level":"DEBUG","source":"print","msg":"ps> Impressora: ZDesigner GC420t (EPL)","extra":null}
+{"ts":"2026-05-25T00:27:12.544Z","level":"DEBUG","source":"print","msg":"ps> Enviando RAW...","extra":null}
+{"ts":"2026-05-25T00:27:12.551Z","level":"DEBUG","source":"print","msg":"ps> [OK] Enviado com sucesso!","extra":null}
+{"ts":"2026-05-25T00:27:12.557Z","level":"DEBUG","source":"print","msg":"ps> Verifique a impressora.","extra":null}
+{"ts":"2026-05-25T00:27:12.579Z","level":"INFO","source":"print","msg":"E0000006 impresso em 865ms e persistido","extra":null}

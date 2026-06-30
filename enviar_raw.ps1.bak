@@ -1,0 +1,86 @@
+param(
+    [Parameter(Mandatory=$true)][string]$EplFile,
+    [Parameter(Mandatory=$true)][string]$PrinterName
+)
+
+# Win32 Spooler API — envio RAW sem passar pelo driver de renderizacao
+$source = @'
+using System;
+using System.Runtime.InteropServices;
+public class RawPrinter {
+  [StructLayout(LayoutKind.Sequential, CharSet=CharSet.Unicode)]
+  public struct DOCINFO {
+    [MarshalAs(UnmanagedType.LPWStr)] public string pDocName;
+    [MarshalAs(UnmanagedType.LPWStr)] public string pOutputFile;
+    [MarshalAs(UnmanagedType.LPWStr)] public string pDataType;
+  }
+  [DllImport("winspool.Drv", SetLastError=true, CharSet=CharSet.Unicode)]
+  public static extern bool OpenPrinter(string pn, out IntPtr hp, IntPtr pd);
+  [DllImport("winspool.Drv", SetLastError=true)]
+  public static extern bool ClosePrinter(IntPtr hp);
+  [DllImport("winspool.Drv", SetLastError=true, CharSet=CharSet.Unicode)]
+  public static extern bool StartDocPrinter(IntPtr hp, int lvl, ref DOCINFO di);
+  [DllImport("winspool.Drv", SetLastError=true)]
+  public static extern bool EndDocPrinter(IntPtr hp);
+  [DllImport("winspool.Drv", SetLastError=true)]
+  public static extern bool StartPagePrinter(IntPtr hp);
+  [DllImport("winspool.Drv", SetLastError=true)]
+  public static extern bool EndPagePrinter(IntPtr hp);
+  [DllImport("winspool.Drv", SetLastError=true)]
+  public static extern bool WritePrinter(IntPtr hp, IntPtr buf, int cnt, out int w);
+
+  public static bool Send(string pn, byte[] data) {
+    IntPtr hp;
+    if (!OpenPrinter(pn, out hp, IntPtr.Zero)) return false;
+    DOCINFO di = new DOCINFO();
+    di.pDocName = "Teste EPL";
+    di.pDataType = "RAW";
+    if (!StartDocPrinter(hp, 1, ref di)) { ClosePrinter(hp); return false; }
+    if (!StartPagePrinter(hp)) { EndDocPrinter(hp); ClosePrinter(hp); return false; }
+    IntPtr buf = Marshal.AllocCoTaskMem(data.Length);
+    Marshal.Copy(data, 0, buf, data.Length);
+    int written;
+    bool ok = WritePrinter(hp, buf, data.Length, out written);
+    Marshal.FreeCoTaskMem(buf);
+    EndPagePrinter(hp); EndDocPrinter(hp); ClosePrinter(hp);
+    return ok;
+  }
+}
+'@
+
+try {
+    Add-Type -TypeDefinition $source -Language CSharp -ErrorAction Stop
+} catch {
+    Write-Host "ERRO ao compilar codigo C#: $_" -ForegroundColor Red
+    exit 2
+}
+
+if (-not (Test-Path $EplFile)) {
+    Write-Host "ERRO: Arquivo nao encontrado: $EplFile" -ForegroundColor Red
+    exit 1
+}
+
+$bytes = [System.IO.File]::ReadAllBytes($EplFile)
+Write-Host ""
+Write-Host "  Arquivo:    $EplFile" -ForegroundColor Cyan
+Write-Host "  Tamanho:    $($bytes.Length) bytes"
+Write-Host "  Impressora: $PrinterName" -ForegroundColor Cyan
+Write-Host ""
+Write-Host "  Enviando RAW..." -ForegroundColor Yellow
+
+$result = [RawPrinter]::Send($PrinterName, $bytes)
+
+Write-Host ""
+if ($result) {
+    Write-Host "  [OK] Enviado com sucesso!" -ForegroundColor Green
+    Write-Host "  Verifique a impressora." -ForegroundColor Green
+    exit 0
+} else {
+    Write-Host "  [FALHA] Nao foi possivel enviar." -ForegroundColor Red
+    Write-Host ""
+    Write-Host "  Verifique:" -ForegroundColor Yellow
+    Write-Host "  - Nome exato da impressora: '$PrinterName'"
+    Write-Host "  - Impressora ligada e online"
+    Write-Host "  - Sem fila travada"
+    exit 1
+}

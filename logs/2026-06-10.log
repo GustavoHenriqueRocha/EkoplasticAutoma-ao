@@ -1,0 +1,81 @@
+[2026-06-10T11:00:29.541Z] [INFO] [db] Backup diário salvo: etiquetas-20260610.db
+[2026-06-10T11:00:29.556Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-06-10T11:00:29.642Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:00:29.645Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-01T05:55:24.841Z)
+[2026-06-10T11:00:29.673Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-10T11:00:29.678Z] [INFO] [print] enviar_raw.ps1 antigo encontrado — backup em enviar_raw.ps1.bak e atualizado para o método raw comprovado
+[2026-06-10T11:00:29.710Z] [INFO] [bling] Renovando access_token...
+[2026-06-10T11:00:29.750Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-10T11:00:29.812Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:00:30.212Z] [WARN] [bling] Renovação automática falhou | {"erro":"HTTP 400 — refresh_token expirado"}
+[2026-06-10T11:00:36.616Z] [INFO] [print] Impressora ATIVA: 4BARCODE 4B-2074B
+[2026-06-10T11:00:39.829Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:00:39.830Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:07:16.438Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-06-10T11:07:16.533Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:07:16.536Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-01T05:55:24.841Z)
+[2026-06-10T11:07:16.561Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-10T11:07:16.588Z] [INFO] [bling] Renovando access_token...
+[2026-06-10T11:07:16.615Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-10T11:07:16.634Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:07:16.971Z] [WARN] [bling] Renovação automática falhou | {"erro":"HTTP 400 — refresh_token expirado"}
+[2026-06-10T11:07:19.642Z] [INFO] [print] Impressora ATIVA: 4BARCODE 4B-2074B
+[2026-06-10T11:07:26.637Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:07:26.639Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:07:36.648Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:07:36.649Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:07:46.658Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:07:46.659Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:07:56.674Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:07:56.675Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:08:06.682Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:08:06.683Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:08:16.687Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:08:16.688Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:08:26.698Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:08:26.699Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:08:36.704Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:08:36.706Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:08:46.712Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:08:46.714Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:08:56.725Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:08:56.727Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:09:06.736Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:09:06.738Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:09:16.752Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:09:16.753Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:09:26.764Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:09:26.766Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:09:36.772Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:09:36.773Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:09:46.788Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:09:46.789Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:09:56.798Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:09:56.799Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:10:06.812Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:10:06.813Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:10:16.826Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:10:16.828Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:10:26.845Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:10:26.846Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:10:36.859Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:10:36.860Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T11:10:46.862Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T11:10:46.864Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T14:54:03.168Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-06-10T14:54:03.269Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T14:54:03.272Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-01T05:55:24.841Z)
+[2026-06-10T14:54:03.308Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-10T14:54:03.339Z] [INFO] [bling] Renovando access_token...
+[2026-06-10T14:54:03.358Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-10T14:54:03.378Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T14:54:05.481Z] [WARN] [bling] Renovação automática falhou | {"erro":"HTTP 400 — refresh_token expirado"}
+[2026-06-10T14:54:11.004Z] [INFO] [print] Impressora ATIVA: 4BARCODE 4B-2074B
+[2026-06-10T14:54:13.391Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T14:54:13.392Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T14:54:23.407Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T14:54:23.408Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T14:54:33.409Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T14:54:33.410Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-10T14:54:43.414Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-10T14:54:43.415Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}

@@ -1,0 +1,4 @@
+{"ts":"2026-06-09T22:47:15.806Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-09T22:47:20.806Z","level":"INFO","source":"print","msg":"Impressora ATIVA: 4BARCODE 4B-2074B","extra":null}
+{"ts":"2026-06-09T22:48:10.682Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-09T22:48:13.310Z","level":"INFO","source":"print","msg":"Impressora ATIVA: 4BARCODE 4B-2074B","extra":null}

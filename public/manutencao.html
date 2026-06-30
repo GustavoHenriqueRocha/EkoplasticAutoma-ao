@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Ekoplastic · Manutenção</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Nunito:wght@600;700;800;900&display=swap');
+
+:root {
+  --bg:       #0d0f14;
+  --surface:  #161a23;
+  --panel:    #1e2330;
+  --panel-hi: #252b3d;
+  --border:   #2a3045;
+  --text:     #e8eaf0;
+  --muted:    #6b7490;
+  --entrada:  #00d4ff;
+  --devol:    #00ff9d;
+  --danger:   #ff4466;
+  --warn:     #ffaa00;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+  min-height: 100vh;
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+header {
+  height: 56px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 28px;
+}
+.logo {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 18px; font-weight: 700; letter-spacing: 3px;
+  color: var(--entrada);
+}
+.sub { font-size: 11px; color: var(--muted); letter-spacing: 1.5px; margin-top: 2px; }
+.btn-icon {
+  background: transparent; border: 1px solid var(--border);
+  border-radius: 6px; width: 32px; height: 32px;
+  color: var(--muted); font-size: 14px; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.btn-icon:hover { color: var(--text); border-color: var(--panel-hi); }
+
+main {
+  padding: 40px 28px;
+  max-width: 980px;
+  margin: 0 auto;
+}
+h1 {
+  font-size: 22px; font-weight: 900;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+.h-sub { font-size: 12px; color: var(--muted); margin-bottom: 30px; letter-spacing: 1px; }
+.h2 {
+  font-size: 11px; letter-spacing: 3px; font-weight: 800;
+  color: var(--muted); text-transform: uppercase;
+  margin: 30px 0 12px;
+}
+
+.card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 14px;
+}
+.card-titulo {
+  font-size: 14px; font-weight: 800; letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+.card-desc {
+  font-size: 12px; color: var(--muted);
+  margin-bottom: 18px; line-height: 1.5;
+}
+.card-acoes { display: flex; gap: 10px; flex-wrap: wrap; }
+.btn {
+  background: var(--panel-hi);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 18px;
+  color: var(--text);
+  font-family: 'Nunito', sans-serif;
+  font-size: 12px; font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: all 0.15s;
+}
+.btn:hover { background: var(--border); border-color: var(--muted); }
+.btn-primary { background: var(--entrada); color: #002a35; border-color: var(--entrada); }
+.btn-primary:hover { background: #00b3d8; border-color: #00b3d8; }
+
+.diag-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+}
+.diag-item {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 14px 16px;
+  display: flex; align-items: center; gap: 12px;
+}
+.diag-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); flex-shrink: 0; }
+.diag-dot.on  { background: var(--devol); box-shadow: 0 0 6px var(--devol); }
+.diag-dot.off { background: var(--danger); }
+.diag-dot.warn{ background: var(--warn); }
+.diag-info { flex: 1; min-width: 0; }
+.diag-titulo { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: var(--muted); text-transform: uppercase; }
+.diag-valor  { font-size: 13px; font-weight: 700; margin-top: 2px;
+               font-family: 'IBM Plex Mono', monospace;
+               white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.json-raw {
+  margin-top: 10px;
+  background: #000;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 12px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: var(--devol);
+  max-height: 320px;
+  overflow: auto;
+  white-space: pre-wrap;
+}
+
+.rodape {
+  margin-top: 30px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--muted);
+}
+</style>
+</head>
+<body data-tela="Manutenção">
+
+<!-- Banner que aparece só quando a página é aberta via file:// (duplo-clique) -->
+<div id="banner-file" style="display:none; background:#ffaa00; color:#1a0f00; padding:14px 28px; font-weight:800; font-size:13px; letter-spacing:0.5px; text-align:center; border-bottom:2px solid #cc8800;">
+  ⚠ Esta página foi aberta direto do arquivo (file://). Para funcionar corretamente, acesse pelo navegador:
+  <code style="font-family:'IBM Plex Mono',monospace; background:rgba(0,0,0,0.15); padding:2px 8px; border-radius:4px; margin-left:6px;">http://localhost:3000/manutencao.html</code>
+  <span style="margin-left:8px; font-weight:600; opacity:0.7;">(usando URL absoluta como fallback)</span>
+</div>
+
+<header>
+  <div>
+    <div class="logo">EKOPLASTIC</div>
+    <div class="sub">Manutenção · uso administrativo</div>
+  </div>
+  <button class="btn-icon" onclick="location.href='/'" title="Voltar ao menu inicial">🏠</button>
+</header>
+
+<main>
+  <h1>Manutenção</h1>
+  <div class="h-sub">Diagnóstico, autenticação e ferramentas administrativas</div>
+
+  <div class="h2">Diagnóstico</div>
+  <div class="card">
+    <div class="card-desc">Status atualizado a cada 3 segundos. Use o botão para ver a resposta completa do servidor.</div>
+    <div class="diag-grid">
+      <div class="diag-item">
+        <span class="diag-dot" id="d-srv"></span>
+        <div class="diag-info">
+          <div class="diag-titulo">Servidor</div>
+          <div class="diag-valor" id="dv-srv">aguardando...</div>
+        </div>
+      </div>
+      <div class="diag-item">
+        <span class="diag-dot" id="d-bling"></span>
+        <div class="diag-info">
+          <div class="diag-titulo">Bling (OAuth)</div>
+          <div class="diag-valor" id="dv-bling">—</div>
+        </div>
+      </div>
+      <div class="diag-item">
+        <span class="diag-dot" id="d-bal"></span>
+        <div class="diag-info">
+          <div class="diag-titulo">Balança</div>
+          <div class="diag-valor" id="dv-bal">—</div>
+        </div>
+      </div>
+      <div class="diag-item">
+        <span class="diag-dot" id="d-impr"></span>
+        <div class="diag-info">
+          <div class="diag-titulo">Impressora</div>
+          <div class="diag-valor" id="dv-impr">—</div>
+        </div>
+      </div>
+      <div class="diag-item">
+        <span class="diag-dot on"></span>
+        <div class="diag-info">
+          <div class="diag-titulo">Banco SQLite</div>
+          <div class="diag-valor" id="dv-db">—</div>
+        </div>
+      </div>
+      <div class="diag-item">
+        <span class="diag-dot on"></span>
+        <div class="diag-info">
+          <div class="diag-titulo">Sessões abertas</div>
+          <div class="diag-valor" id="dv-sess">—</div>
+        </div>
+      </div>
+    </div>
+    <div class="card-acoes" style="margin-top:16px;">
+      <button class="btn" onclick="toggleRaw()" id="btn-raw">VER RESPOSTA COMPLETA</button>
+      <a class="btn" href="/healthcheck" target="_blank">ABRIR /healthcheck</a>
+    </div>
+    <pre class="json-raw" id="raw" style="display:none;"></pre>
+  </div>
+
+  <div class="h2">Bling (Pedidos / API)</div>
+  <div class="card">
+    <div class="card-titulo">Autenticação OAuth</div>
+    <div class="card-desc">
+      Refaz a autorização do servidor com sua conta Bling. Use quando o token expirar,
+      a integração reclamar de credenciais ou após trocar de conta. Uma nova aba será
+      aberta com a tela de login do Bling.
+    </div>
+    <div class="card-acoes">
+      <button class="btn btn-primary" onclick="autenticarBling()">🔑 AUTENTICAR BLING</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-titulo">↻ Reenviar ao Bling (pendentes)</div>
+    <div class="card-desc">
+      Sessões já finalizadas cujo envio ao Bling não foi concluído (fornecedor sem cadastro,
+      erro de conexão, etc). Corrija a causa e clique em <b>Reenviar</b> — as etiquetas já bipadas
+      são reaproveitadas, sem reimprimir nem rebipar.
+    </div>
+    <div id="pend-lista" style="display:flex; flex-direction:column; gap:10px;">
+      <div style="color:var(--muted); font-size:13px;">Carregando...</div>
+    </div>
+    <div class="card-acoes" style="margin-top:14px;">
+      <button class="btn" onclick="carregarPendentesBling()">↻ ATUALIZAR LISTA</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-titulo">↻ Reenviar sessão JÁ enviada (forçar)</div>
+    <div class="card-desc">
+      Para uma sessão que <b>já foi enviada com sucesso</b> mas precisou ser corrigida
+      (ex.: material escolhido errado). Fluxo: corrija as etiquetas na tela de recebimento
+      (botão ✎) → <b>exclua o pedido antigo no Bling manualmente</b> → clique em
+      <b>Reenviar (forçar)</b> aqui. Isso gera um <b>novo pedido</b> no Bling com os dados
+      já corrigidos. Lista as sessões enviadas nas últimas 48h.
+    </div>
+    <div id="rec-lista" style="display:flex; flex-direction:column; gap:10px;">
+      <div style="color:var(--muted); font-size:13px;">Carregando...</div>
+    </div>
+    <div class="card-acoes" style="margin-top:14px;">
+      <button class="btn" onclick="carregarRecentesBling()">↻ ATUALIZAR LISTA</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-titulo">🔒 Senha do supervisor</div>
+    <div class="card-desc">
+      Esta senha protege a saída do sistema (ESC) e o acesso a esta tela de
+      Manutenção. Use de 4 a 8 dígitos. Após trocar, a nova senha vale
+      imediatamente para todas as telas.
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;max-width:340px;margin-top:6px;">
+      <input id="snh-atual" type="password" inputmode="numeric" placeholder="Senha atual" autocomplete="off"
+             style="padding:11px 12px;border:1px solid #2a3550;border-radius:9px;background:#0e1524;color:#e8eefc;font-size:15px;" />
+      <input id="snh-nova" type="password" inputmode="numeric" placeholder="Nova senha (4 a 8 dígitos)" autocomplete="off"
+             style="padding:11px 12px;border:1px solid #2a3550;border-radius:9px;background:#0e1524;color:#e8eefc;font-size:15px;" />
+      <input id="snh-conf" type="password" inputmode="numeric" placeholder="Confirmar nova senha" autocomplete="off"
+             style="padding:11px 12px;border:1px solid #2a3550;border-radius:9px;background:#0e1524;color:#e8eefc;font-size:15px;" />
+      <div id="snh-msg" style="font-size:13px;min-height:18px;"></div>
+    </div>
+    <div class="card-acoes" style="margin-top:12px;">
+      <button class="btn btn-primary" onclick="trocarSenhaSupervisor()">💾 SALVAR NOVA SENHA</button>
+    </div>
+  </div>
+
+  <div class="rodape">
+    Esta página é destinada a uso administrativo. Operadores devem usar o menu principal.
+  </div>
+</main>
+
+<script src="/seguranca-saida.js"></script>
+
+<script>
+// Quando a página é servida pelo servidor (http://localhost:3000/manutencao.html),
+// URLs relativas funcionam normalmente. Quando aberta via file://
+// (duplo-clique no arquivo), precisamos de URL absoluta apontando pro servidor.
+// Detecta o caso e ajusta + mostra banner alertando o usuário.
+const URL_BASE = (location.protocol === 'file:' || location.protocol === 'about:')
+  ? 'http://localhost:3000'
+  : '';
+if (URL_BASE) {
+  document.getElementById('banner-file').style.display = 'block';
+}
+
+async function autenticarBling() {
+  try {
+    const r = await fetch(URL_BASE + '/bling/auth/start');
+    const d = await r.json();
+    if (d.authUrl) window.open(d.authUrl, '_blank');
+    else alert('Resposta inesperada do servidor.');
+  } catch(e) { alert('Erro ao iniciar autenticação: ' + e.message); }
+}
+
+function toggleRaw() {
+  const raw = document.getElementById('raw');
+  const btn = document.getElementById('btn-raw');
+  if (raw.style.display === 'none') {
+    raw.style.display = 'block';
+    btn.textContent = 'OCULTAR RESPOSTA';
+  } else {
+    raw.style.display = 'none';
+    btn.textContent = 'VER RESPOSTA COMPLETA';
+  }
+}
+
+async function atualizarDiagnostico() {
+  try {
+    const r = await fetch(URL_BASE + '/healthcheck');
+    const d = await r.json();
+
+    document.getElementById('raw').textContent = JSON.stringify(d, null, 2);
+
+    // Servidor
+    document.getElementById('d-srv').className = 'diag-dot on';
+    document.getElementById('dv-srv').textContent = 'online';
+
+    // Bling
+    const dotBling = document.getElementById('d-bling');
+    const valBling = document.getElementById('dv-bling');
+    if (d.bling && d.bling.autenticado) {
+      const min = d.bling.token_expira_em_s ? Math.round(d.bling.token_expira_em_s/60) : '?';
+      if (d.bling.simulacao) {
+        dotBling.className = 'diag-dot warn';
+        valBling.textContent = 'SIMULAÇÃO — não envia ao Bling';
+      } else {
+        dotBling.className = 'diag-dot on';
+        valBling.textContent = `OK (real) · renova em ${min}min`;
+      }
+    } else {
+      dotBling.className = 'diag-dot off';
+      valBling.textContent = 'NÃO AUTENTICADO';
+    }
+
+    // Balança
+    const dotBal = document.getElementById('d-bal');
+    const valBal = document.getElementById('dv-bal');
+    if (d.balanca && d.balanca.portaAberta) {
+      dotBal.className = 'diag-dot on';
+      valBal.textContent = `${d.balanca.porta || ''} · ${d.balanca.ultimoPeso !== null ? d.balanca.ultimoPeso.toFixed(1)+' kg' : 'aguardando'}`;
+    } else {
+      dotBal.className = 'diag-dot off';
+      valBal.textContent = `desconectada (${d.balanca?.porta || '?'})`;
+    }
+
+    // Impressora
+    const dotImp = document.getElementById('d-impr');
+    const valImp = document.getElementById('dv-impr');
+    if (d.impressora) {
+      dotImp.className = 'diag-dot on';
+      valImp.textContent = d.impressora;
+    } else if (d.impressao_simulada) {
+      dotImp.className = 'diag-dot warn';
+      valImp.textContent = 'nenhuma (modo simulação)';
+    } else {
+      dotImp.className = 'diag-dot off';
+      valImp.textContent = 'nenhuma';
+    }
+
+    // Banco
+    if (d.banco) {
+      document.getElementById('dv-db').textContent =
+        `${d.banco.etiquetas} etiq · ${d.banco.sessoes} sessões`;
+    }
+
+  } catch(e) {
+    document.getElementById('d-srv').className = 'diag-dot off';
+    document.getElementById('dv-srv').textContent = 'OFFLINE — ' + e.message;
+  }
+}
+
+async function atualizarSessoes() {
+  try {
+    const r = await fetch(URL_BASE + '/sessoes/abertas');
+    const d = await r.json();
+    if (!d.ok) return;
+    const ab = d.sessoes || [];
+    if (ab.length === 0) {
+      document.getElementById('dv-sess').textContent = 'nenhuma';
+    } else {
+      const resumo = ab.map(s => `#${s.id} ${s.tipo}`).join(' · ');
+      document.getElementById('dv-sess').textContent = resumo;
+    }
+  } catch(e) { /* silencioso */ }
+}
+
+atualizarDiagnostico();
+atualizarSessoes();
+setInterval(atualizarDiagnostico, 3000);
+setInterval(atualizarSessoes, 5000);
+
+// ── Reenviar ao Bling: lista sessões pendentes e reenvia com 1 clique ──
+async function carregarPendentesBling() {
+  const cont = document.getElementById('pend-lista');
+  if (!cont) return;
+  cont.innerHTML = '<div style="color:var(--muted); font-size:13px;">Carregando...</div>';
+  try {
+    const r = await fetch(URL_BASE + '/sessoes/pendentes-bling');
+    const d = await r.json();
+    if (!d.ok) throw new Error('resposta inesperada');
+    const ss = d.sessoes || [];
+    if (!ss.length) {
+      cont.innerHTML = '<div style="color:var(--devol); font-size:13px;">✓ Nenhuma sessão pendente — tudo enviado.</div>';
+      return;
+    }
+    cont.innerHTML = ss.map(s => {
+      const data = s.fim || s.inicio;
+      const dataFmt = data ? new Date(data).toLocaleString('pt-BR') : '—';
+      const statusLabel = s.bling_status === 'pendente_config' ? 'config faltando'
+                        : s.bling_status === 'erro' ? 'erro no envio' : 'pendente';
+      const corStatus = s.bling_status === 'erro' ? 'var(--danger)' : 'var(--warn)';
+      const detalhe = [
+        s.fornecedor ? 'Forn: ' + s.fornecedor : '',
+        s.total_etiquetas ? s.total_etiquetas + (s.total_etiquetas === 1 ? ' item' : ' itens') : '',
+        s.total_kg != null ? Number(s.total_kg).toFixed(1).replace('.', ',') + ' kg' : '',
+      ].filter(Boolean).join(' · ');
+      const erroSeguro = s.bling_erro ? String(s.bling_erro).replace(/</g, '&lt;') : '';
+      return `<div class="diag-item" style="flex-direction:column; align-items:stretch; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+          <div style="min-width:0;">
+            <div style="font-size:13px; font-weight:800;">Sessão #${s.id} · ${s.tipo} <span style="color:${corStatus}; font-weight:700;">(${statusLabel})</span></div>
+            <div style="font-size:11px; color:var(--muted); font-family:'IBM Plex Mono',monospace; margin-top:3px;">${dataFmt}${detalhe ? ' · ' + detalhe : ''}</div>
+          </div>
+          <button class="btn btn-primary" id="rb-${s.id}" onclick="reenviarBling(${s.id})">↻ REENVIAR</button>
+        </div>
+        ${erroSeguro ? `<div style="font-size:11px; color:var(--muted); background:var(--bg); border:1px solid var(--border); border-radius:6px; padding:8px 10px; word-break:break-word;">${erroSeguro}</div>` : ''}
+        <div id="rb-msg-${s.id}" style="font-size:12px; min-height:0;"></div>
+      </div>`;
+    }).join('');
+  } catch(e) {
+    cont.innerHTML = '<div style="color:var(--danger); font-size:13px;">Erro ao carregar: ' + e.message + '</div>';
+  }
+}
+
+async function reenviarBling(id) {
+  const btn = document.getElementById('rb-' + id);
+  const msg = document.getElementById('rb-msg-' + id);
+  if (btn) { btn.disabled = true; btn.textContent = 'ENVIANDO...'; }
+  if (msg) { msg.style.color = 'var(--muted)'; msg.textContent = 'Reenviando ao Bling...'; }
+  try {
+    const r = await fetch(URL_BASE + '/sessoes/' + id + '/reenviar-bling', { method: 'POST' });
+    const d = await r.json();
+    const b = (d && d.bling) || {};
+    if (b.ok) {
+      if (msg) {
+        msg.style.color = '#16a34a';
+        msg.textContent = b.modo === 'simulacao' ? `✓ Enviado (simulação · ${b.bling_id})`
+                        : b.modo === 'sem_itens_bling' ? '✓ Concluído (sem itens p/ Bling)'
+                        : b.ja_enviado ? '✓ Já estava enviado'
+                        : `✓ Enviado ao Bling (pedido ${b.bling_id})`;
+      }
+      setTimeout(carregarPendentesBling, 1500);   // atualiza a lista (sessão sai dos pendentes)
+    } else {
+      if (msg) { msg.style.color = '#ff6b6b'; msg.textContent = '✗ ' + (b.erro || b.status || 'falhou'); }
+      if (btn) { btn.disabled = false; btn.textContent = '↻ REENVIAR'; }
+    }
+  } catch(e) {
+    if (msg) { msg.style.color = '#ff6b6b'; msg.textContent = 'Erro: ' + e.message; }
+    if (btn) { btn.disabled = false; btn.textContent = '↻ REENVIAR'; }
+  }
+}
+async function carregarRecentesBling() {
+  const cont = document.getElementById('rec-lista');
+  if (!cont) return;
+  cont.innerHTML = '<div style="color:var(--muted); font-size:13px;">Carregando...</div>';
+  try {
+    const r = await fetch(URL_BASE + '/sessoes/finalizadas-recentes?horas=48');
+    const d = await r.json();
+    if (!d.ok) throw new Error('resposta inesperada');
+    const ss = (d.sessoes || []).filter(s => s.bling_status === 'enviado');
+    if (!ss.length) {
+      cont.innerHTML = '<div style="color:var(--muted); font-size:13px;">Nenhuma sessão enviada nas últimas 48h.</div>';
+      return;
+    }
+    cont.innerHTML = ss.map(s => {
+      const data = s.fim || s.inicio;
+      const dataFmt = data ? new Date(data).toLocaleString('pt-BR') : '—';
+      const detalhe = [
+        s.fornecedor ? 'Forn: ' + s.fornecedor : (s.turno_codigo ? 'Turno: ' + s.turno_codigo : ''),
+        s.total_etiquetas ? s.total_etiquetas + (s.total_etiquetas === 1 ? ' item' : ' itens') : '',
+        s.total_kg != null ? Number(s.total_kg).toFixed(1).replace('.', ',') + ' kg' : '',
+      ].filter(Boolean).join(' · ');
+      const idTxt = s.bling_id ? ('pedido ' + s.bling_id) : '';
+      return `<div class="diag-item" style="flex-direction:column; align-items:stretch; gap:8px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:10px;">
+          <div style="min-width:0;">
+            <div style="font-size:13px; font-weight:800;">Sessão #${s.id} · ${s.tipo} <span style="color:var(--devol); font-weight:700;">(enviada${idTxt ? ' · ' + idTxt : ''})</span></div>
+            <div style="font-size:11px; color:var(--muted); font-family:'IBM Plex Mono',monospace; margin-top:3px;">${dataFmt}${detalhe ? ' · ' + detalhe : ''}</div>
+          </div>
+          <button class="btn btn-primary" id="rf-${s.id}" onclick="reenviarBlingForcar(${s.id})">↻ REENVIAR (FORÇAR)</button>
+        </div>
+        <div id="rf-msg-${s.id}" style="font-size:12px; min-height:0;"></div>
+      </div>`;
+    }).join('');
+  } catch(e) {
+    cont.innerHTML = '<div style="color:var(--danger); font-size:13px;">Erro ao carregar: ' + e.message + '</div>';
+  }
+}
+
+async function reenviarBlingForcar(id) {
+  if (!confirm('Reenviar a sessão #' + id + ' ao Bling?\n\nUse APENAS depois de excluir o pedido antigo no Bling.\nIsso cria um NOVO pedido com os dados corrigidos.')) return;
+  const btn = document.getElementById('rf-' + id);
+  const msg = document.getElementById('rf-msg-' + id);
+  if (btn) { btn.disabled = true; btn.textContent = 'ENVIANDO...'; }
+  if (msg) { msg.style.color = 'var(--muted)'; msg.textContent = 'Reenviando ao Bling...'; }
+  try {
+    const r = await fetch(URL_BASE + '/sessoes/' + id + '/reenviar-bling', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ forcar: true }),
+    });
+    const d = await r.json();
+    const b = (d && d.bling) || {};
+    if (b.ok && !b.ja_enviado) {
+      if (msg) {
+        msg.style.color = '#16a34a';
+        msg.textContent = b.modo === 'simulacao' ? `✓ Novo pedido (simulação · ${b.bling_id})`
+                        : `✓ Reenviado ao Bling (novo pedido ${b.bling_id})`;
+      }
+      setTimeout(carregarRecentesBling, 1500);
+    } else if (b.ja_enviado) {
+      if (msg) { msg.style.color = '#ff6b6b'; msg.textContent = '✗ Continua marcada como enviada (não forçou)'; }
+      if (btn) { btn.disabled = false; btn.textContent = '↻ REENVIAR (FORÇAR)'; }
+    } else {
+      if (msg) { msg.style.color = '#ff6b6b'; msg.textContent = '✗ ' + (b.erro || b.status || 'falhou'); }
+      if (btn) { btn.disabled = false; btn.textContent = '↻ REENVIAR (FORÇAR)'; }
+    }
+  } catch(e) {
+    if (msg) { msg.style.color = '#ff6b6b'; msg.textContent = 'Erro: ' + e.message; }
+    if (btn) { btn.disabled = false; btn.textContent = '↻ REENVIAR (FORÇAR)'; }
+  }
+}
+carregarPendentesBling();
+carregarRecentesBling();
+
+// ── Troca da senha de supervisor ──
+async function trocarSenhaSupervisor() {
+  const msg = document.getElementById('snh-msg');
+  const atual = document.getElementById('snh-atual').value.trim();
+  const nova  = document.getElementById('snh-nova').value.trim();
+  const conf  = document.getElementById('snh-conf').value.trim();
+  msg.style.color = '#ff6b6b';
+  if (!atual || !nova) { msg.textContent = 'Preencha a senha atual e a nova.'; return; }
+  if (!/^\d{4,8}$/.test(nova)) { msg.textContent = 'A nova senha deve ter de 4 a 8 dígitos.'; return; }
+  if (nova !== conf) { msg.textContent = 'A confirmação não confere com a nova senha.'; return; }
+  try {
+    const r = await fetch(URL_BASE + '/seguranca/definir-senha', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ senhaAtual: atual, novaSenha: nova }),
+    });
+    const d = await r.json();
+    if (r.ok && d.ok) {
+      msg.style.color = '#16a34a';
+      msg.textContent = '✓ Senha alterada com sucesso. A nova senha já vale.';
+      document.getElementById('snh-atual').value = '';
+      document.getElementById('snh-nova').value = '';
+      document.getElementById('snh-conf').value = '';
+    } else {
+      msg.textContent = d.error || 'Não foi possível trocar a senha (a senha atual está correta?).';
+    }
+  } catch (e) {
+    msg.textContent = 'Erro de conexão ao trocar a senha.';
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"ok":true,"porta_configurada":"COM1","baud":9600,"portas":[{"porta":"COM1","fabricante":"(Tipos de porta padrão)","numeroSerie":null,"pnpId":"ACPI\\PNP0501\\0","configurada":true},{"porta":"COM2","fabricante":"(Tipos de porta padrão)","numeroSerie":null,"pnpId":"ACPI\\PNP0501\\1","configurada":false}]}

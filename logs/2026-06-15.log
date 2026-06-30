@@ -1,0 +1,31 @@
+[2026-06-16T00:08:58.608Z] [INFO] [db] Backup diário salvo: etiquetas-20260615.db
+[2026-06-16T00:08:58.629Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\ekoplastic-etiquetas\etiquetas.db
+[2026-06-16T00:08:58.762Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-16T00:08:58.767Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-01T05:55:24.841Z)
+[2026-06-16T00:08:58.812Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-16T00:08:58.851Z] [INFO] [bling] Renovando access_token...
+[2026-06-16T00:08:58.876Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-16T00:08:58.894Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-16T00:08:59.282Z] [WARN] [bling] Renovação automática falhou | {"erro":"HTTP 400 — refresh_token expirado"}
+[2026-06-16T00:09:04.786Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-16T00:09:08.911Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-16T00:09:08.935Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-16T00:09:18.944Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-16T00:09:18.948Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-16T00:09:28.963Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-16T00:09:28.967Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-16T00:09:38.980Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-16T00:09:38.982Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-16T00:23:42.732Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-16T00:23:42.862Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-16T00:23:42.873Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-01T05:55:24.841Z)
+[2026-06-16T00:23:42.913Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-16T00:23:42.948Z] [INFO] [bling] Renovando access_token...
+[2026-06-16T00:23:42.974Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-16T00:23:42.991Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-16T00:23:44.260Z] [WARN] [bling] Renovação automática falhou | {"erro":"HTTP 400 — refresh_token expirado"}
+[2026-06-16T00:23:50.096Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-16T00:23:53.012Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-16T00:23:53.016Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-06-16T00:24:03.036Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-06-16T00:24:03.038Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}

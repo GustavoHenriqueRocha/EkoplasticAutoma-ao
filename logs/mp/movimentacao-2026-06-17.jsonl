@@ -1,0 +1,109 @@
+{"ts":"2026-06-17T11:29:55.406Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T11:30:11.664Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T12:25:20.954Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T12:25:31.317Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T12:27:09.874Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T12:27:14.593Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T12:33:05.765Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T12:33:09.942Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T12:35:17.162Z","level":"INFO","source":"sessao","msg":"Aberta sessão #232 (recebimento)","extra":null}
+{"ts":"2026-06-17T12:35:17.192Z","level":"INFO","source":"print","msg":"Imprimindo R0000028 (recebimento, Pesagem #1) → \"ELGIN L42-DT\"","extra":{"codigo":"COL4","fornecedor":"Tupaciguara","peso":70.5,"lote":"170626"}}
+{"ts":"2026-06-17T12:35:18.826Z","level":"DEBUG","source":"print","msg":"ps> OK 484 bytes","extra":null}
+{"ts":"2026-06-17T12:35:18.835Z","level":"INFO","source":"print","msg":"R0000028 impresso em 1634ms e persistido","extra":null}
+{"ts":"2026-06-17T12:36:02.709Z","level":"INFO","source":"print","msg":"Imprimindo R0000029 (recebimento, Pesagem #2) → \"ELGIN L42-DT\"","extra":{"codigo":"COL4","fornecedor":"Tupaciguara","peso":8,"lote":"170626"}}
+{"ts":"2026-06-17T12:36:03.782Z","level":"DEBUG","source":"print","msg":"ps> OK 482 bytes","extra":null}
+{"ts":"2026-06-17T12:36:03.791Z","level":"INFO","source":"print","msg":"R0000029 impresso em 1072ms e persistido","extra":null}
+{"ts":"2026-06-17T12:42:42.273Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T12:42:45.808Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T12:43:05.480Z","level":"INFO","source":"print","msg":"Imprimindo R0000030 (recebimento, Pesagem #3) → \"ELGIN L42-DT\"","extra":{"codigo":"COL4","fornecedor":"Tupaciguara","peso":83.5,"lote":"170626"}}
+{"ts":"2026-06-17T12:43:06.943Z","level":"DEBUG","source":"print","msg":"ps> OK 484 bytes","extra":null}
+{"ts":"2026-06-17T12:43:06.953Z","level":"INFO","source":"print","msg":"R0000030 impresso em 1463ms e persistido","extra":null}
+{"ts":"2026-06-17T12:43:20.279Z","level":"INFO","source":"sessao","msg":"Finalizando #232","extra":{"kg":162,"etiquetas":3,"pendentes_canceladas":0}}
+{"ts":"2026-06-17T12:43:20.297Z","level":"INFO","source":"bling","msg":"Sessão #232 — payload preparado","extra":{"tipo":"recebimento","fornecedor":"Tupaciguara","etiquetas":3,"grupos":3,"total_kg":162,"modo":"real"}}
+{"ts":"2026-06-17T12:43:20.301Z","level":"DEBUG","source":"bling","msg":"Sessão #232 — payload completo","extra":{"tipo_movimento":"recebimento","contato":{"id":"17880604037","nome":"Tupaciguara"},"sessao_id":232,"observacoes":"","itens":[{"produto":{"id":"16595228451","codigo_extrusao":"COL4"},"chave_produto":"GBD:Colorido:Tupaciguara","quantidade":70.5,"valor":1,"descricao_local":"Big Bag #01 · BAIXA DENSIDADE · Colorido · Fornecedor: Tupaciguara · Lote: 170626 · Etiq R0000028","etiquetas_origem":["R0000028"],"seq_sessao":1},{"produto":{"id":"16595228451","codigo_extrusao":"COL4"},"chave_produto":"GBD:Colorido:Tupaciguara","quantidade":8,"valor":1,"descricao_local":"Big Bag #02 · BAIXA DENSIDADE · Colorido · Fornecedor: Tupaciguara · Lote: 170626 · Etiq R0000029","etiquetas_origem":["R0000029"],"seq_sessao":2},{"produto":{"id":"16595228451","codigo_extrusao":"COL4"},"chave_produto":"GBD:Colorido:Tupaciguara","quantidade":83.5,"valor":1,"descricao_local":"Big Bag #03 · BAIXA DENSIDADE · Colorido · Fornecedor: Tupaciguara · Lote: 170626 · Etiq R0000030","etiquetas_origem":["R0000030"],"seq_sessao":3}]}}
+{"ts":"2026-06-17T12:43:21.208Z","level":"INFO","source":"bling","msg":"Sessão #232 — ENVIADA (bling_id=26104115524) [/Api/v3/pedidos/compras]","extra":null}
+{"ts":"2026-06-17T12:44:31.418Z","level":"INFO","source":"sessao","msg":"Aberta sessão #235 (extrusao, turno=EXT-A2, op=WALLISON)","extra":null}
+{"ts":"2026-06-17T12:44:31.434Z","level":"INFO","source":"print","msg":"Imprimindo E0000007 (extrusao, Bobina #1) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":500,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T12:44:32.543Z","level":"DEBUG","source":"print","msg":"ps> OK 428 bytes","extra":null}
+{"ts":"2026-06-17T12:44:32.563Z","level":"INFO","source":"print","msg":"E0000007 impresso em 1109ms e persistido","extra":null}
+{"ts":"2026-06-17T12:54:30.820Z","level":"INFO","source":"print","msg":"Imprimindo E0000008 (extrusao, Bobina #2) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.AM.LEV.1,68","fornecedor":"EXT-A2","peso":136.5,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T12:54:31.911Z","level":"DEBUG","source":"print","msg":"ps> OK 429 bytes","extra":null}
+{"ts":"2026-06-17T12:54:31.937Z","level":"INFO","source":"print","msg":"E0000008 impresso em 1092ms e persistido","extra":null}
+{"ts":"2026-06-17T12:55:32.055Z","level":"INFO","source":"sessao","msg":"Aberta sessão #236 (recebimento)","extra":null}
+{"ts":"2026-06-17T12:55:32.073Z","level":"INFO","source":"print","msg":"Imprimindo R0000031 (recebimento, Pesagem #1) → \"ELGIN L42-DT\"","extra":{"codigo":"COL1","fornecedor":"Cedro","peso":161.5,"lote":"170626"}}
+{"ts":"2026-06-17T12:55:34.410Z","level":"DEBUG","source":"print","msg":"ps> OK 479 bytes","extra":null}
+{"ts":"2026-06-17T12:55:34.420Z","level":"INFO","source":"print","msg":"R0000031 impresso em 2337ms e persistido","extra":null}
+{"ts":"2026-06-17T12:55:53.661Z","level":"INFO","source":"sessao","msg":"Cancelada #236","extra":null}
+{"ts":"2026-06-17T13:06:56.390Z","level":"INFO","source":"sessao","msg":"Aberta sessão #237 (recebimento)","extra":null}
+{"ts":"2026-06-17T13:06:56.449Z","level":"INFO","source":"print","msg":"Imprimindo R0000032 (recebimento, Pesagem #1) → \"ELGIN L42-DT\"","extra":{"codigo":"COL1","fornecedor":"Cedro","peso":152,"lote":"170626"}}
+{"ts":"2026-06-17T13:06:58.424Z","level":"DEBUG","source":"print","msg":"ps> OK 479 bytes","extra":null}
+{"ts":"2026-06-17T13:06:58.446Z","level":"INFO","source":"print","msg":"R0000032 impresso em 1976ms e persistido","extra":null}
+{"ts":"2026-06-17T13:07:16.899Z","level":"INFO","source":"sessao","msg":"Cancelada #237","extra":null}
+{"ts":"2026-06-17T13:48:08.608Z","level":"INFO","source":"print","msg":"Imprimindo E0000009 (extrusao, Bobina #3) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":545.5,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T13:48:10.418Z","level":"DEBUG","source":"print","msg":"ps> OK 430 bytes","extra":null}
+{"ts":"2026-06-17T13:48:10.442Z","level":"INFO","source":"print","msg":"E0000009 impresso em 1810ms e persistido","extra":null}
+{"ts":"2026-06-17T13:57:43.771Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T13:57:52.892Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T14:14:04.592Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T14:14:09.836Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T14:15:20.274Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T14:15:26.039Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T14:17:34.331Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T14:17:39.026Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T14:58:40.719Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T14:58:48.368Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T15:14:59.587Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T15:15:03.622Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T16:11:03.552Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T16:11:17.568Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T16:12:28.282Z","level":"INFO","source":"print","msg":"Imprimindo E0000010 (extrusao, Bobina #4) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":546.5,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T16:12:32.592Z","level":"DEBUG","source":"print","msg":"ps> OK 430 bytes","extra":null}
+{"ts":"2026-06-17T16:12:32.624Z","level":"INFO","source":"print","msg":"E0000010 impresso em 4310ms e persistido","extra":null}
+{"ts":"2026-06-17T17:44:56.078Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T17:45:03.879Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T17:56:44.825Z","level":"INFO","source":"print","msg":"Imprimindo E0000011 (extrusao, Bobina #5) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":523.5,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T17:56:46.039Z","level":"DEBUG","source":"print","msg":"ps> OK 430 bytes","extra":null}
+{"ts":"2026-06-17T17:56:46.058Z","level":"INFO","source":"print","msg":"E0000011 impresso em 1214ms e persistido","extra":null}
+{"ts":"2026-06-17T18:00:31.759Z","level":"INFO","source":"sessao","msg":"Aberta sessão #254 (recebimento)","extra":null}
+{"ts":"2026-06-17T18:00:31.778Z","level":"INFO","source":"print","msg":"Imprimindo R0000033 (recebimento, Pesagem #1) → \"ELGIN L42-DT\"","extra":{"codigo":"C1","fornecedor":"Cristal Master","peso":1000,"lote":"170626"}}
+{"ts":"2026-06-17T18:00:32.852Z","level":"DEBUG","source":"print","msg":"ps> OK 470 bytes","extra":null}
+{"ts":"2026-06-17T18:00:32.861Z","level":"INFO","source":"print","msg":"R0000033 impresso em 1074ms e persistido","extra":null}
+{"ts":"2026-06-17T18:00:52.197Z","level":"INFO","source":"sessao","msg":"Cancelada #254","extra":null}
+{"ts":"2026-06-17T18:02:30.020Z","level":"INFO","source":"sessao","msg":"Aberta sessão #255 (retirada)","extra":null}
+{"ts":"2026-06-17T18:02:45.862Z","level":"INFO","source":"sessao","msg":"Cancelada #255","extra":null}
+{"ts":"2026-06-17T18:49:15.320Z","level":"INFO","source":"sessao","msg":"Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)","extra":null}
+{"ts":"2026-06-17T18:49:20.385Z","level":"INFO","source":"print","msg":"Impressora ATIVA: ELGIN L42-DT","extra":null}
+{"ts":"2026-06-17T19:05:53.440Z","level":"INFO","source":"sessao","msg":"Aberta sessão #258 (recebimento)","extra":null}
+{"ts":"2026-06-17T19:05:53.466Z","level":"INFO","source":"print","msg":"Imprimindo R0000034 (recebimento, Pesagem #1) → \"ELGIN L42-DT\"","extra":{"codigo":"COL1","fornecedor":"Cedro","peso":71,"lote":"170626"}}
+{"ts":"2026-06-17T19:05:54.882Z","level":"DEBUG","source":"print","msg":"ps> OK 477 bytes","extra":null}
+{"ts":"2026-06-17T19:05:54.890Z","level":"INFO","source":"print","msg":"R0000034 impresso em 1416ms e persistido","extra":null}
+{"ts":"2026-06-17T19:08:03.055Z","level":"INFO","source":"sessao","msg":"Cancelada #258","extra":null}
+{"ts":"2026-06-17T20:11:49.254Z","level":"INFO","source":"print","msg":"Imprimindo E0000012 (extrusao, Bobina #6) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":63,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T20:11:50.504Z","level":"DEBUG","source":"print","msg":"ps> OK 430 bytes","extra":null}
+{"ts":"2026-06-17T20:11:50.522Z","level":"INFO","source":"print","msg":"E0000012 impresso em 1250ms e persistido","extra":null}
+{"ts":"2026-06-17T20:53:50.358Z","level":"INFO","source":"print","msg":"Imprimindo E0000013 (extrusao, Bobina #7) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":62.5,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T20:53:51.457Z","level":"DEBUG","source":"print","msg":"ps> OK 430 bytes","extra":null}
+{"ts":"2026-06-17T20:53:51.471Z","level":"INFO","source":"print","msg":"E0000013 impresso em 1099ms e persistido","extra":null}
+{"ts":"2026-06-17T20:56:28.440Z","level":"INFO","source":"print","msg":"Imprimindo E0000014 (extrusao, Bobina #8) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":461.5,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T20:56:29.626Z","level":"DEBUG","source":"print","msg":"ps> OK 430 bytes","extra":null}
+{"ts":"2026-06-17T20:56:29.638Z","level":"INFO","source":"print","msg":"E0000014 impresso em 1186ms e persistido","extra":null}
+{"ts":"2026-06-17T20:57:05.820Z","level":"INFO","source":"sessao","msg":"Finalizando #235","extra":{"kg":2839,"etiquetas":8,"pendentes_canceladas":0}}
+{"ts":"2026-06-17T20:57:05.827Z","level":"INFO","source":"bling","msg":"Sessão #235 — payload preparado","extra":{"tipo":"extrusao","fornecedor":null,"etiquetas":8,"grupos":8,"total_kg":2839,"modo":"real"}}
+{"ts":"2026-06-17T20:57:05.833Z","level":"DEBUG","source":"bling","msg":"Sessão #235 — payload completo","extra":{"tipo_movimento":"extrusao","contato":{"id":"18007242562","nome":"Extrusão Turno A-2"},"sessao_id":235,"observacoes":"EXTRUSAO EXT-A2 - Op: WALLISON - C1: 636,5 KG · C2: 2202,5 KG - Sessão #235","itens":[{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":500,"valor":1,"descricao_local":"Bobina #01 · Branca LEVE 1,60 · 500.0 kg · Op WALLISON Maq C1 · Etiq E0000007","etiquetas_origem":["E0000007"],"seq_sessao":1},{"produto":{"id":"16653916156","codigo_extrusao":"BOB.AM.LEV.1,68"},"chave_produto":"AMARELA|LEVE|1,68","quantidade":136.5,"valor":1,"descricao_local":"Bobina #02 · Amarela LEVE 1,68 · 136.5 kg · Op WALLISON Maq C1 · Etiq E0000008","etiquetas_origem":["E0000008"],"seq_sessao":2},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":545.5,"valor":1,"descricao_local":"Bobina #03 · Colorida LEVE 1,60 · 545.5 kg · Op WALLISON Maq C2 · Etiq E0000009","etiquetas_origem":["E0000009"],"seq_sessao":3},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":546.5,"valor":1,"descricao_local":"Bobina #04 · Colorida LEVE 1,60 · 546.5 kg · Op WALLISON Maq C2 · Etiq E0000010","etiquetas_origem":["E0000010"],"seq_sessao":4},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":523.5,"valor":1,"descricao_local":"Bobina #05 · Colorida LEVE 1,60 · 523.5 kg · Op WALLISON Maq C2 · Etiq E0000011","etiquetas_origem":["E0000011"],"seq_sessao":5},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":63,"valor":1,"descricao_local":"Bobina #06 · Colorida LEVE 1,60 · 63.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000012","etiquetas_origem":["E0000012"],"seq_sessao":6},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":62.5,"valor":1,"descricao_local":"Bobina #07 · Colorida LEVE 1,60 · 62.5 kg · Op ALEXANDRO Maq C2 · Etiq E0000013","etiquetas_origem":["E0000013"],"seq_sessao":7},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":461.5,"valor":1,"descricao_local":"Bobina #08 · Colorida LEVE 1,60 · 461.5 kg · Op WALLISON Maq C2 · Etiq E0000014","etiquetas_origem":["E0000014"],"seq_sessao":8}]}}
+{"ts":"2026-06-17T20:57:07.476Z","level":"INFO","source":"bling","msg":"Sessão #235 — ENVIADA (bling_id=26109475751) [/Api/v3/pedidos/compras]","extra":null}
+{"ts":"2026-06-17T20:58:05.929Z","level":"INFO","source":"sessao","msg":"Aberta sessão #1549 (extrusao, turno=EXT-A2, op=ALEXANDRO)","extra":null}
+{"ts":"2026-06-17T20:58:05.942Z","level":"INFO","source":"print","msg":"Imprimindo E0000015 (extrusao, Bobina #1) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":62.5,"lote":"EXT-A2"}}
+{"ts":"2026-06-17T20:58:07.028Z","level":"DEBUG","source":"print","msg":"ps> OK 430 bytes","extra":null}
+{"ts":"2026-06-17T20:58:07.041Z","level":"INFO","source":"print","msg":"E0000015 impresso em 1086ms e persistido","extra":null}
+{"ts":"2026-06-17T21:34:15.983Z","level":"WARN","source":"sessao","msg":"Sessão #1549 (EXT-A2, op=ALEXANDRO) será auto-finalizada em 26min se não houver finalização manual","extra":null}
+{"ts":"2026-06-17T22:04:16.243Z","level":"INFO","source":"sessao","msg":"Sessão #1549 (EXT-A2, op=ALEXANDRO) auto-FINALIZADA por limite_horario_excedido — 1 bobinas bipadas, 62.5 kg","extra":null}
+{"ts":"2026-06-17T22:04:16.256Z","level":"INFO","source":"bling","msg":"Sessão #1549 — payload preparado","extra":{"tipo":"extrusao","fornecedor":null,"etiquetas":1,"grupos":1,"total_kg":62.5,"modo":"real"}}
+{"ts":"2026-06-17T22:04:16.263Z","level":"DEBUG","source":"bling","msg":"Sessão #1549 — payload completo","extra":{"tipo_movimento":"extrusao","contato":{"id":"18007242562","nome":"Extrusão Turno A-2"},"sessao_id":1549,"observacoes":"EXTRUSAO EXT-A2 - Op: ALEXANDRO - C1: 62,5 KG - Sessão #1549","itens":[{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":62.5,"valor":1,"descricao_local":"Bobina #01 · Colorida LEVE 1,60 · 62.5 kg · Op ALEXANDRO Maq C1 · Etiq E0000015","etiquetas_origem":["E0000015"],"seq_sessao":1}]}}
+{"ts":"2026-06-17T22:04:16.831Z","level":"INFO","source":"bling","msg":"Sessão #1549 — ENVIADA (bling_id=26109881640) [/Api/v3/pedidos/compras]","extra":null}
+{"ts":"2026-06-17T23:13:39.195Z","level":"INFO","source":"sessao","msg":"Aberta sessão #4802 (extrusao, turno=EXT-C2, op=ALEXANDRO)","extra":null}
+{"ts":"2026-06-17T23:13:39.216Z","level":"INFO","source":"print","msg":"Imprimindo E0000016 (extrusao, Bobina #1) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C2","peso":561,"lote":"EXT-C2"}}
+{"ts":"2026-06-17T23:13:41.014Z","level":"DEBUG","source":"print","msg":"ps> OK 431 bytes","extra":null}
+{"ts":"2026-06-17T23:13:41.035Z","level":"INFO","source":"print","msg":"E0000016 impresso em 1798ms e persistido","extra":null}
+{"ts":"2026-06-18T01:50:13.847Z","level":"INFO","source":"print","msg":"Imprimindo E0000017 (extrusao, Bobina #2) → \"ELGIN L42-DT\"","extra":{"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C2","peso":580,"lote":"EXT-C2"}}
+{"ts":"2026-06-18T01:50:15.074Z","level":"DEBUG","source":"print","msg":"ps> OK 431 bytes","extra":null}
+{"ts":"2026-06-18T01:50:15.088Z","level":"INFO","source":"print","msg":"E0000017 impresso em 1227ms e persistido","extra":null}

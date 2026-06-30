@@ -1,0 +1,528 @@
+[2026-05-25T16:39:48.704Z] [INFO] [db] Backup diário salvo: etiquetas-20260525.db
+[2026-05-25T16:39:48.713Z] [INFO] [db] Patch: fornecedor MP "WT DOS SANTOS" adicionado ao mapa (id=18159304251)
+[2026-05-25T16:39:48.719Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-05-25T16:39:48.792Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:39:48.795Z] [INFO] [bling] Tokens carregados (expiresAt=2026-05-25T05:12:43.829Z)
+[2026-05-25T16:39:48.816Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-05-25T16:39:48.841Z] [INFO] [bling] Renovando access_token...
+[2026-05-25T16:39:48.856Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-05-25T16:39:48.886Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:39:52.390Z] [INFO] [bling] Token renovado — próxima em 6h
+[2026-05-25T16:39:53.873Z] [INFO] [sessao] Sessão #56 (EXT-C1, op=AILTON) auto-FINALIZADA por limite_horario_excedido — 1 bobinas, 11.1 kg
+[2026-05-25T16:39:55.755Z] [INFO] [print] Impressora ATIVA: ZDesigner GC420t (EPL)
+[2026-05-25T16:39:58.889Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:39:58.896Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:40:08.900Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:40:08.902Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:40:18.909Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:40:18.911Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:40:28.920Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:40:28.925Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:40:38.927Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:40:38.934Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:40:48.956Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:40:48.957Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:40:58.967Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:40:58.970Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:41:08.980Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:41:08.982Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:41:18.992Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:41:18.994Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:41:29.006Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:41:29.008Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:41:39.028Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:41:39.032Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:41:49.044Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:41:49.047Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:41:59.053Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:41:59.057Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:42:09.073Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:42:09.076Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:42:19.085Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:42:19.088Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:42:29.092Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:42:29.095Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:42:39.103Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:42:39.106Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:42:49.118Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:42:49.122Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:42:59.130Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:42:59.134Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:43:09.147Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:43:09.150Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:43:19.159Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:43:19.164Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:43:29.170Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:43:29.176Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:43:39.192Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:43:39.196Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:43:49.205Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:43:49.210Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:43:59.219Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:43:59.223Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:44:09.239Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:44:09.243Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:44:19.253Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:44:19.256Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:44:29.265Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:44:29.269Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:44:39.288Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:44:39.292Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:44:49.306Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:44:49.310Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:44:59.316Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:44:59.321Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:45:09.336Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:45:09.340Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:45:19.342Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:45:19.347Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:45:29.355Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:45:29.358Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:45:39.373Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:45:39.378Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:45:49.383Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:45:49.387Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:45:59.403Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:45:59.406Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:46:09.411Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:46:09.415Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:46:19.425Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:46:19.430Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:46:29.434Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:46:29.437Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:46:39.447Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:46:39.451Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:46:49.463Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:46:49.467Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:46:59.476Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:46:59.480Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:47:09.488Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:47:09.493Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:47:19.500Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:47:19.503Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:47:29.510Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:47:29.513Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:47:39.517Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:47:39.520Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:47:49.536Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:47:49.540Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:47:59.558Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:47:59.561Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:48:09.572Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:48:09.575Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:48:19.592Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:48:19.595Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:48:29.606Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:48:29.610Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:48:39.613Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:48:39.617Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:48:49.634Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:48:49.637Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:48:59.643Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:48:59.647Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:49:09.655Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:49:09.659Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:49:19.670Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:49:19.673Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:49:29.683Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:49:29.684Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:49:39.686Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:49:39.691Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:49:49.696Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:49:49.701Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:49:59.719Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:49:59.724Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:50:09.733Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:50:09.737Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:50:19.756Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:50:19.759Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:50:29.773Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:50:29.778Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:50:39.789Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:50:39.794Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:50:49.801Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:50:49.805Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:50:59.814Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:50:59.817Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:51:09.826Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:51:09.830Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:51:19.834Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:51:19.837Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:51:29.845Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:51:29.849Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:51:39.860Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:51:39.863Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:51:49.873Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:51:49.878Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:51:59.889Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:51:59.893Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:52:09.896Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:52:09.899Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:52:19.912Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:52:19.914Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:52:29.928Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:52:29.932Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:52:39.943Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:52:39.949Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:52:49.960Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:52:49.964Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:52:59.975Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:52:59.979Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:53:09.995Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:53:09.999Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:53:20.002Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:53:20.004Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:53:30.021Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:53:30.025Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:53:40.031Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:53:40.037Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:53:50.053Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:53:50.057Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:54:00.065Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:54:00.069Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:54:10.073Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:54:10.077Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:54:20.093Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:54:20.096Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:54:30.111Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:54:30.114Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:54:40.123Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:54:40.127Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:54:50.141Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:54:50.145Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:55:00.152Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:55:00.156Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:55:10.163Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:55:10.167Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:55:20.171Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:55:20.175Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:55:30.188Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:55:30.192Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:55:40.201Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:55:40.205Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:55:50.211Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:55:50.216Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:56:00.233Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:56:00.236Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:56:10.252Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:56:10.259Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:56:20.267Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:56:20.272Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:56:30.285Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:56:30.289Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:56:40.300Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:56:40.305Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:56:50.311Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:56:50.315Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:57:00.328Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:57:00.332Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:57:10.342Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:57:10.346Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:57:20.360Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:57:20.362Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:57:30.367Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:57:30.370Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:57:40.385Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:57:40.389Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:57:50.397Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:57:50.402Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:58:00.412Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:58:00.415Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:58:10.429Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:58:10.433Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:58:20.437Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:58:20.441Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:58:30.455Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:58:30.459Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:58:40.469Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:58:40.474Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:58:50.492Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:58:50.497Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:59:00.511Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:59:00.515Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:59:10.521Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:59:10.525Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:59:20.537Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:59:20.541Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:59:30.552Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:59:30.556Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:59:40.570Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:59:40.574Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T16:59:50.580Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T16:59:50.583Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:00:00.598Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:00:00.601Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:00:10.604Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:00:10.605Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:00:20.609Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:00:20.612Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:00:30.618Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:00:30.622Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:00:40.626Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:00:40.629Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:00:50.643Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:00:50.647Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:01:00.662Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:01:00.666Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:01:10.670Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:01:10.674Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:01:20.683Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:01:20.687Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:01:30.690Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:01:30.694Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:01:40.698Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:01:40.700Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:01:50.707Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:01:50.710Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:02:00.728Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:02:00.731Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:02:10.742Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:02:10.745Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:02:20.753Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:02:20.757Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:02:30.770Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:02:30.772Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:02:40.777Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:02:40.780Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:02:50.783Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:02:50.787Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:03:00.791Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:03:00.794Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:03:10.802Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:03:10.806Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:03:20.822Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:03:20.825Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:03:30.829Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:03:30.832Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:03:40.847Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:03:40.850Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:03:50.859Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:03:50.862Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:04:00.869Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:04:00.872Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:04:10.886Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:04:10.889Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:04:20.894Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:04:20.897Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:04:30.901Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:04:30.904Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:04:40.908Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:04:40.912Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:04:50.928Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:04:50.932Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:05:00.946Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:05:00.949Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:05:10.959Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:05:10.963Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:05:20.968Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:05:20.972Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:05:30.978Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:05:30.981Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:05:40.992Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:05:40.994Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:05:51.010Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:05:51.014Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:06:01.022Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:06:01.026Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:06:11.041Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:06:11.044Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:06:21.049Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:06:21.052Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:06:31.059Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:06:31.063Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:06:41.079Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:06:41.082Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:06:51.100Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:06:51.102Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:07:01.105Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:07:01.108Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:07:11.115Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:07:11.119Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T17:07:21.129Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T17:07:21.130Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:54:32.845Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:54:33.467Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:54:43.802Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:54:43.872Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:54:53.979Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:54:53.981Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:55:04.046Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:55:04.128Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:55:14.165Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:55:14.166Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:55:24.173Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:55:24.175Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:55:34.187Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:55:34.189Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:55:44.198Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:55:44.200Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:55:54.202Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:55:54.204Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:56:04.214Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:56:04.218Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:56:14.229Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:56:14.232Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:56:24.242Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:56:24.248Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:56:34.257Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:56:34.261Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:56:44.272Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:56:44.276Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:56:54.287Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:56:54.291Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:57:04.298Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:57:04.302Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:57:14.305Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:57:14.308Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:57:24.317Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:57:24.321Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:57:34.339Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:57:34.346Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:57:44.356Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:57:44.359Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:58:41.844Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-05-25T19:58:41.979Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:58:41.982Z] [INFO] [bling] Tokens carregados (expiresAt=2026-05-25T22:38:52.389Z)
+[2026-05-25T19:58:42.010Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-05-25T19:58:42.040Z] [INFO] [bling] Pronto — access_token válido
+[2026-05-25T19:58:42.047Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-05-25T19:58:42.107Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T19:58:45.460Z] [INFO] [print] Impressora ATIVA: ZDesigner GC420t (EPL)
+[2026-05-25T19:58:52.112Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T19:58:52.120Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T23:35:50.278Z] [INFO] [db] Patch: fornecedor MP "WT dos Santos" adicionado ao mapa (id=18159304251)
+[2026-05-25T23:35:50.282Z] [INFO] [db] Patch: fornecedor MP alias antigo "WT DOS SANTOS" removido (renomeado)
+[2026-05-25T23:35:50.289Z] [INFO] [db] Patch: produto "GBD:Canela:WT dos Santos" adicionado ao mapa (id=16654163409)
+[2026-05-25T23:35:50.290Z] [INFO] [db] Patch: produto "GBD:Colorido:WT dos Santos" adicionado ao mapa (id=16654163401)
+[2026-05-25T23:35:50.295Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-05-25T23:35:50.377Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T23:35:50.380Z] [INFO] [bling] Tokens carregados (expiresAt=2026-05-25T22:38:52.389Z)
+[2026-05-25T23:35:50.401Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-05-25T23:35:50.425Z] [INFO] [bling] Renovando access_token...
+[2026-05-25T23:35:50.439Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-05-25T23:35:50.464Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T23:35:52.051Z] [INFO] [bling] Token renovado — próxima em 6h
+[2026-05-25T23:35:56.795Z] [INFO] [print] Impressora ATIVA: ZDesigner GC420t (EPL)
+[2026-05-25T23:36:00.471Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T23:36:00.475Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T23:36:10.482Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T23:36:10.483Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T23:36:20.494Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T23:36:20.498Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T23:36:30.504Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T23:36:30.508Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-25T23:36:40.524Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-25T23:36:40.525Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T00:34:44.090Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-05-26T00:34:44.255Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T00:34:44.258Z] [INFO] [bling] Tokens carregados (expiresAt=2026-05-26T05:34:52.049Z)
+[2026-05-26T00:34:44.282Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-05-26T00:34:44.303Z] [INFO] [bling] Pronto — access_token válido
+[2026-05-26T00:34:44.304Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-05-26T00:34:44.319Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T00:34:46.227Z] [INFO] [print] Impressora ATIVA: ZDesigner GC420t (EPL)
+[2026-05-26T00:34:54.326Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T00:34:54.331Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T00:35:03.650Z] [INFO] [bling] OAuth iniciado — state=a147202d...
+[2026-05-26T00:35:04.345Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T00:35:04.348Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T00:35:04.915Z] [INFO] [bling] OAuth concluído — tokens salvos
+[2026-05-26T00:35:04.917Z] [INFO] [bling] OAuth concluído via callback :8888
+[2026-05-26T00:35:14.355Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T00:35:14.361Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:01:40.026Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-05-26T01:01:40.204Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:01:40.207Z] [INFO] [bling] Tokens carregados (expiresAt=2026-05-26T06:34:04.914Z)
+[2026-05-26T01:01:40.231Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-05-26T01:01:40.256Z] [INFO] [bling] Pronto — access_token válido
+[2026-05-26T01:01:40.257Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-05-26T01:01:40.276Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:01:42.565Z] [INFO] [print] Impressora ATIVA: ZDesigner GC420t (EPL)
+[2026-05-26T01:01:50.278Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:01:50.281Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:02:00.295Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:02:00.300Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:02:10.318Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:02:10.322Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:02:20.338Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:02:20.345Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:02:30.362Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:02:30.366Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:02:40.390Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:02:40.392Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:02:50.403Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:02:50.407Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:03:00.413Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:03:00.420Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:03:10.424Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:03:10.428Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:03:20.437Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:03:20.441Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:03:30.459Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:03:30.464Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:03:40.477Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:03:40.481Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:03:50.497Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:03:50.501Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:04:00.516Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:04:00.519Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:04:10.533Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:04:10.538Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:04:20.557Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:04:20.560Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:04:30.564Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:04:30.579Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:04:40.588Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:04:40.592Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:04:50.602Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:04:50.606Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:05:00.623Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:05:00.626Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:05:10.635Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:05:10.638Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:05:20.651Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:05:20.655Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:05:30.671Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:05:30.674Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:05:40.682Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:05:40.686Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:05:50.692Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:05:50.694Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:06:00.701Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:06:00.705Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:06:10.708Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:06:10.712Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:06:20.714Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:06:20.716Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:06:30.724Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:06:30.728Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:06:40.743Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:06:40.748Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:06:50.751Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:06:50.756Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:07:00.766Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:07:00.768Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:07:10.772Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:07:10.774Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:07:20.787Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:07:20.790Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:07:30.798Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:07:30.800Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:07:40.804Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:07:40.808Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:07:50.823Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:07:50.827Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:23:18.919Z] [INFO] [db] SQLite inicializado em C:\Users\Usuário\Downloads\Projeto Automação\ekoplastic-etiquetas\ekoplastic-etiquetas\etiquetas.db
+[2026-05-26T01:23:19.078Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:23:19.081Z] [INFO] [bling] Tokens carregados (expiresAt=2026-05-26T06:34:04.914Z)
+[2026-05-26T01:23:19.106Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-05-26T01:23:19.126Z] [INFO] [bling] Pronto — access_token válido
+[2026-05-26T01:23:19.127Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-05-26T01:23:19.134Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:23:21.035Z] [INFO] [print] Impressora ATIVA: ZDesigner GC420t (EPL)
+[2026-05-26T01:23:29.143Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:23:29.148Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:23:39.169Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:23:39.173Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}
+[2026-05-26T01:23:49.182Z] [INFO] [balanca] Conectando em COM3 @ 9600 baud (8N1)
+[2026-05-26T01:23:49.187Z] [WARN] [balanca] Falha ao abrir COM3 | {"erro":"Opening COM3: File not found"}

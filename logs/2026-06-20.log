@@ -1,0 +1,82 @@
+[2026-06-20T03:04:57.733Z] [INFO] [print] Imprimindo E0000050 (extrusao, Bobina #3) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C1","peso":522,"lote":"EXT-C1"}
+[2026-06-20T03:04:59.198Z] [DEBUG] [print] ps> OK 431 bytes
+[2026-06-20T03:04:59.214Z] [INFO] [print] E0000050 impresso em 1465ms e persistido
+[2026-06-20T04:32:18.023Z] [INFO] [print] Imprimindo E0000051 (extrusao, Bobina #4) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C1","peso":570,"lote":"EXT-C1"}
+[2026-06-20T04:32:21.364Z] [DEBUG] [print] ps> OK 431 bytes
+[2026-06-20T04:32:21.381Z] [INFO] [print] E0000051 impresso em 3341ms e persistido
+[2026-06-20T05:25:32.175Z] [INFO] [print] Imprimindo E0000052 (extrusao, Bobina #5) → "ELGIN L42-DT" | {"codigo":"BOB.BC.REF.1,60","fornecedor":"EXT-C1","peso":589.5,"lote":"EXT-C1"}
+[2026-06-20T05:25:33.448Z] [DEBUG] [print] ps> OK 434 bytes
+[2026-06-20T05:25:33.471Z] [INFO] [print] E0000052 impresso em 1273ms e persistido
+[2026-06-20T07:11:18.100Z] [INFO] [print] Imprimindo E0000053 (extrusao, Bobina #6) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C1","peso":587,"lote":"EXT-C1"}
+[2026-06-20T07:11:19.551Z] [DEBUG] [print] ps> OK 431 bytes
+[2026-06-20T07:11:19.567Z] [INFO] [print] E0000053 impresso em 1451ms e persistido
+[2026-06-20T07:12:12.930Z] [INFO] [db] Backup diário salvo: etiquetas-20260620.db
+[2026-06-20T08:50:59.668Z] [INFO] [print] Imprimindo E0000054 (extrusao, Bobina #7) → "ELGIN L42-DT" | {"codigo":"BOB.BC.REF.1,60","fornecedor":"EXT-C1","peso":474,"lote":"EXT-C1"}
+[2026-06-20T08:51:01.166Z] [DEBUG] [print] ps> OK 434 bytes
+[2026-06-20T08:51:01.191Z] [INFO] [print] E0000054 impresso em 1498ms e persistido
+[2026-06-20T09:01:07.904Z] [INFO] [print] Imprimindo E0000055 (extrusao, Bobina #8) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C1","peso":460,"lote":"EXT-C1"}
+[2026-06-20T09:01:09.204Z] [DEBUG] [print] ps> OK 431 bytes
+[2026-06-20T09:01:09.219Z] [INFO] [print] E0000055 impresso em 1300ms e persistido
+[2026-06-20T09:01:22.319Z] [INFO] [sessao] Finalizando #30779 | {"kg":4370,"etiquetas":8,"pendentes_canceladas":0}
+[2026-06-20T09:01:22.349Z] [INFO] [bling] Sessão #30779 — payload preparado | {"tipo":"extrusao","fornecedor":null,"etiquetas":8,"grupos":8,"total_kg":4370,"modo":"real"}
+[2026-06-20T09:01:22.357Z] [DEBUG] [bling] Sessão #30779 — payload completo | {"tipo_movimento":"extrusao","contato":{"id":"18007241951","nome":"Extrusão Turno C-1"},"sessao_id":30779,"data_producao":"2026-06-19","observacoes":"OPERADOR: ALEXANDRO\nC1: 1628,0 KG\nC2: 2742,0 KG","itens":[{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":603,"valor":1,"descricao_local":"Bobina #01 · Colorida LEVE 1,60 · 603.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000048","etiquetas_origem":["E0000048"],"seq_sessao":1},{"produto":{"id":"16653916151","codigo_extrusao":"BOB.BC.REF.1,60"},"chave_produto":"BRANCA|REFORCADA|1,60","quantidade":564.5,"valor":1,"descricao_local":"Bobina #02 · Branca REFORCADA 1,60 · 564.5 kg · Op ALEXANDRO Maq C1 · Etiq E0000049","etiquetas_origem":["E0000049"],"seq_sessao":2},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":522,"valor":1,"descricao_local":"Bobina #03 · Colorida LEVE 1,60 · 522.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000050","etiquetas_origem":["E0000050"],"seq_sessao":3},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":570,"valor":1,"descricao_local":"Bobina #04 · Colorida LEVE 1,60 · 570.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000051","etiquetas_origem":["E0000051"],"seq_sessao":4},{"produto":{"id":"16653916151","codigo_extrusao":"BOB.BC.REF.1,60"},"chave_produto":"BRANCA|REFORCADA|1,60","quantidade":589.5,"valor":1,"descricao_local":"Bobina #05 · Branca REFORCADA 1,60 · 589.5 kg · Op ALEXANDRO Maq C1 · Etiq E0000052","etiquetas_origem":["E0000052"],"seq_sessao":5},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":587,"valor":1,"descricao_local":"Bobina #06 · Colorida LEVE 1,60 · 587.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000053","etiquetas_origem":["E0000053"],"seq_sessao":6},{"produto":{"id":"16653916151","codigo_extrusao":"BOB.BC.REF.1,60"},"chave_produto":"BRANCA|REFORCADA|1,60","quantidade":474,"valor":1,"descricao_local":"Bobina #07 · Branca REFORCADA 1,60 · 474.0 kg · Op ALEXANDRO Maq C1 · Etiq E0000054","etiquetas_origem":["E0000054"],"seq_sessao":7},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":460,"valor":1,"descricao_local":"Bobina #08 · Colorida LEVE 1,60 · 460.0 kg · Op ALEXANDRO Maq C2 · Etiq E0000055","etiquetas_origem":["E0000055"],"seq_sessao":8}]}
+[2026-06-20T09:01:22.362Z] [INFO] [bling] Renovando access_token...
+[2026-06-20T09:01:23.246Z] [INFO] [bling] Token renovado — próxima em 6h
+[2026-06-20T09:01:23.459Z] [INFO] [resumo] Resumo da sessão #30779 (extrusao) impresso — 8 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-20T09:01:24.388Z] [INFO] [bling] Sessão #30779 — ENVIADA (bling_id=26129271198) [/Api/v3/pedidos/compras]
+[2026-06-20T10:25:10.133Z] [INFO] [sessao] Aberta sessão #30780 (extrusao, turno=EXT-A2, op=DAVI)
+[2026-06-20T10:25:10.150Z] [INFO] [print] Imprimindo E0000056 (extrusao, Bobina #1) → "ELGIN L42-DT" | {"codigo":"BOB.BC.REF.1,60","fornecedor":"EXT-A2","peso":142,"lote":"EXT-A2"}
+[2026-06-20T10:25:11.649Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-20T10:25:11.666Z] [INFO] [print] E0000056 impresso em 1499ms e persistido
+[2026-06-20T11:21:11.759Z] [INFO] [print] Imprimindo E0000057 (extrusao, Bobina #2) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":544.5,"lote":"EXT-A2"}
+[2026-06-20T11:21:13.060Z] [DEBUG] [print] ps> OK 426 bytes
+[2026-06-20T11:21:13.075Z] [INFO] [print] E0000057 impresso em 1301ms e persistido
+[2026-06-20T13:28:30.453Z] [INFO] [print] Imprimindo E0000058 (extrusao, Bobina #3) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":511,"lote":"EXT-A2"}
+[2026-06-20T13:28:31.835Z] [DEBUG] [print] ps> OK 426 bytes
+[2026-06-20T13:28:31.848Z] [INFO] [print] E0000058 impresso em 1382ms e persistido
+[2026-06-20T15:52:06.158Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-20T15:52:08.144Z] [INFO] [bling] OAuth iniciado — state=b3239e6d...
+[2026-06-20T15:52:15.704Z] [INFO] [bling] OAuth concluído — tokens salvos
+[2026-06-20T15:52:15.707Z] [INFO] [bling] OAuth concluído via callback :8888
+[2026-06-20T15:57:24.301Z] [INFO] [print] Imprimindo E0000059 (extrusao, Bobina #4) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":454.5,"lote":"EXT-A2"}
+[2026-06-20T15:57:26.301Z] [DEBUG] [print] ps> OK 426 bytes
+[2026-06-20T15:57:26.318Z] [INFO] [print] E0000059 impresso em 2000ms e persistido
+[2026-06-20T17:28:01.655Z] [INFO] [print] Imprimindo E0000060 (extrusao, Bobina #5) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":219.5,"lote":"EXT-A2"}
+[2026-06-20T17:28:03.880Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-20T17:28:03.895Z] [INFO] [print] E0000060 impresso em 2225ms e persistido
+[2026-06-20T18:39:22.447Z] [INFO] [print] Imprimindo E0000061 (extrusao, Bobina #6) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":635.5,"lote":"EXT-A2"}
+[2026-06-20T18:39:23.962Z] [DEBUG] [print] ps> OK 426 bytes
+[2026-06-20T18:39:23.974Z] [INFO] [print] E0000061 impresso em 1515ms e persistido
+[2026-06-20T19:20:27.243Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-20T19:20:28.629Z] [INFO] [sistema] Encerramento solicitado pela tela — fechando navegador e servidor.
+[2026-06-20T19:20:39.619Z] [INFO] [db] SQLite inicializado em C:\Users\usuario\Desktop\PROJETO AUTOMAÇÃO\etiquetas.db
+[2026-06-20T19:20:40.147Z] [INFO] [balanca] Conectando em COM1 @ 9600 baud (8N1)
+[2026-06-20T19:20:40.162Z] [INFO] [bling] Tokens carregados (expiresAt=2026-06-20T21:51:15.702Z)
+[2026-06-20T19:20:40.223Z] [INFO] [http] Callback OAuth escutando em http://localhost:8888/callback
+[2026-06-20T19:20:40.283Z] [INFO] [bling] Pronto — access_token válido
+[2026-06-20T19:20:40.291Z] [INFO] [sessao] Auto-finalização de turnos de Extrusão ativada (verificação a cada 5min)
+[2026-06-20T19:20:40.305Z] [INFO] [balanca] Porta COM1 aberta — aguardando dados da balança. (Porta serial nativa abre mesmo sem aparelho; só há comunicação de fato quando os bytes começarem a chegar — confira cabo/pinagem e rS1-04 = StrEAn)
+[2026-06-20T19:20:40.312Z] [INFO] [balanca] Balança transmitindo em COM1 — primeiros 21 bytes recebidos (comunicação OK)
+[2026-06-20T19:20:49.195Z] [INFO] [print] Impressora ATIVA: ELGIN L42-DT
+[2026-06-20T19:56:59.102Z] [INFO] [seguranca] Saída autorizada em Menu
+[2026-06-20T20:53:42.552Z] [INFO] [print] Imprimindo E0000062 (extrusao, Bobina #7) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-A2","peso":514,"lote":"EXT-A2"}
+[2026-06-20T20:53:44.108Z] [DEBUG] [print] ps> OK 424 bytes
+[2026-06-20T20:53:44.120Z] [INFO] [print] E0000062 impresso em 1556ms e persistido
+[2026-06-20T21:00:32.419Z] [INFO] [print] Imprimindo E0000063 (extrusao, Bobina #8) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-A2","peso":586,"lote":"EXT-A2"}
+[2026-06-20T21:00:34.291Z] [DEBUG] [print] ps> OK 426 bytes
+[2026-06-20T21:00:34.311Z] [INFO] [print] E0000063 impresso em 1872ms e persistido
+[2026-06-20T21:00:56.772Z] [INFO] [sessao] Finalizando #30780 | {"kg":3607,"etiquetas":8,"pendentes_canceladas":0}
+[2026-06-20T21:00:56.819Z] [INFO] [bling] Sessão #30780 — payload preparado | {"tipo":"extrusao","fornecedor":null,"etiquetas":8,"grupos":8,"total_kg":3607,"modo":"real"}
+[2026-06-20T21:00:56.824Z] [DEBUG] [bling] Sessão #30780 — payload completo | {"tipo_movimento":"extrusao","contato":{"id":"18007242562","nome":"Extrusão Turno A-2"},"sessao_id":30780,"data_producao":"2026-06-20","observacoes":"OPERADOR: DAVI\nC1: 875,5 KG\nC2: 2731,5 KG","itens":[{"produto":{"id":"16653916151","codigo_extrusao":"BOB.BC.REF.1,60"},"chave_produto":"BRANCA|REFORCADA|1,60","quantidade":142,"valor":1,"descricao_local":"Bobina #01 · Branca REFORCADA 1,60 · 142.0 kg · Op DAVI Maq C1 · Etiq E0000056","etiquetas_origem":["E0000056"],"seq_sessao":1},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":544.5,"valor":1,"descricao_local":"Bobina #02 · Colorida LEVE 1,60 · 544.5 kg · Op DAVI Maq C2 · Etiq E0000057","etiquetas_origem":["E0000057"],"seq_sessao":2},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":511,"valor":1,"descricao_local":"Bobina #03 · Colorida LEVE 1,60 · 511.0 kg · Op DAVI Maq C2 · Etiq E0000058","etiquetas_origem":["E0000058"],"seq_sessao":3},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":454.5,"valor":1,"descricao_local":"Bobina #04 · Colorida LEVE 1,60 · 454.5 kg · Op DAVI Maq C2 · Etiq E0000059","etiquetas_origem":["E0000059"],"seq_sessao":4},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":219.5,"valor":1,"descricao_local":"Bobina #05 · Branca LEVE 1,60 · 219.5 kg · Op DAVI Maq C1 · Etiq E0000060","etiquetas_origem":["E0000060"],"seq_sessao":5},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":635.5,"valor":1,"descricao_local":"Bobina #06 · Colorida LEVE 1,60 · 635.5 kg · Op DAVI Maq C2 · Etiq E0000061","etiquetas_origem":["E0000061"],"seq_sessao":6},{"produto":{"id":"16653916147","codigo_extrusao":"BOB.BC.LEV.1,60"},"chave_produto":"BRANCA|LEVE|1,60","quantidade":514,"valor":1,"descricao_local":"Bobina #07 · Branca LEVE 1,60 · 514.0 kg · Op DAVI Maq C1 · Etiq E0000062","etiquetas_origem":["E0000062"],"seq_sessao":7},{"produto":{"id":"16653916138","codigo_extrusao":"BOB.COL.LEV.1,60"},"chave_produto":"COLORIDA|LEVE|1,60","quantidade":586,"valor":1,"descricao_local":"Bobina #08 · Colorida LEVE 1,60 · 586.0 kg · Op DAVI Maq C2 · Etiq E0000063","etiquetas_origem":["E0000063"],"seq_sessao":8}]}
+[2026-06-20T21:00:58.076Z] [INFO] [bling] Sessão #30780 — ENVIADA (bling_id=26132586313) [/Api/v3/pedidos/compras]
+[2026-06-20T21:00:58.420Z] [INFO] [resumo] Resumo da sessão #30780 (extrusao) impresso — 8 itens, 1 pág. | {"printer":"ELGIN L42-DT"}
+[2026-06-20T23:43:14.917Z] [INFO] [sessao] Aberta sessão #30783 (extrusao, turno=EXT-C2, op=MARLITO)
+[2026-06-20T23:43:14.934Z] [INFO] [print] Imprimindo E0000064 (extrusao, Bobina #1) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C2","peso":608.5,"lote":"EXT-C2"}
+[2026-06-20T23:43:16.381Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-20T23:43:16.396Z] [INFO] [print] E0000064 impresso em 1447ms e persistido
+[2026-06-21T01:11:57.595Z] [INFO] [print] Imprimindo E0000065 (extrusao, Bobina #2) → "ELGIN L42-DT" | {"codigo":"BOB.BC.LEV.1,60","fornecedor":"EXT-C2","peso":637,"lote":"EXT-C2"}
+[2026-06-21T01:11:58.993Z] [DEBUG] [print] ps> OK 427 bytes
+[2026-06-21T01:11:59.008Z] [INFO] [print] E0000065 impresso em 1398ms e persistido
+[2026-06-21T02:38:09.612Z] [INFO] [print] Imprimindo E0000066 (extrusao, Bobina #3) → "ELGIN L42-DT" | {"codigo":"BOB.COL.LEV.1,60","fornecedor":"EXT-C2","peso":615.5,"lote":"EXT-C2"}
+[2026-06-21T02:38:11.046Z] [DEBUG] [print] ps> OK 429 bytes
+[2026-06-21T02:38:11.061Z] [INFO] [print] E0000066 impresso em 1434ms e persistido
